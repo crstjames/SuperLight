@@ -1028,8 +1028,10 @@ function updateMobileTab(tabName) {
 
 function initializeMobileTabs() {
   // Set initial tab indicator position
+  // Shared docs open on the Preview tab so recipients see the rendered notes;
+  // the Markdown tab stays one tap away for editing.
   setTimeout(() => {
-    updateMobileTab("code");
+    updateMobileTab(openedFromShareLink ? "preview" : "code");
   }, 100);
 
   // Mobile tab click handlers
@@ -1633,7 +1635,7 @@ if ("serviceWorker" in navigator) {
       currentMd = decodedContent;
       textarea.value = currentMd;
       renderAll();
-      setLayout("preview");
+      setLayout("split"); // Side by side: markdown + rendered preview
     }
     history.replaceState(null, "", location.pathname + location.search);
   } catch (e) {

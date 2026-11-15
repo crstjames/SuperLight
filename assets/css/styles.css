@@ -731,19 +731,19 @@ body {
 }
 
 /* Layout states */
-.container[data-layout="code"] .preview-panel {
+.container[data-layout="code"] .editor-container .preview-panel {
   display: none;
 }
 
-.container[data-layout="code"] .editor-wrapper {
+.container[data-layout="code"] .editor-container .editor-wrapper {
   flex: 1;
 }
 
-.container[data-layout="preview"] .editor-wrapper {
+.container[data-layout="preview"] .editor-container .editor-wrapper {
   display: none;
 }
 
-.container[data-layout="preview"] .preview-panel {
+.container[data-layout="preview"] .editor-container .preview-panel {
   flex: 1;
 }
 
