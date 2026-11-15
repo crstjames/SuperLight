@@ -36,18 +36,52 @@ const bytesFromB64url = (b64u) => {
   return arr;
 };
 
-async function gzipString(str) {
+async function compressString(str, format = "deflate-raw") {
   const enc = new TextEncoder().encode(str);
-  const cs = new CompressionStream("gzip");
+  const cs = new CompressionStream(format);
   const stream = new Blob([enc]).stream().pipeThrough(cs);
   const buf = await new Response(stream).arrayBuffer();
   return new Uint8Array(buf);
 }
-async function gunzipBytes(bytes) {
-  const ds = new DecompressionStream("gzip");
+async function decompressBytes(bytes, format = "deflate-raw") {
+  const ds = new DecompressionStream(format);
   const stream = new Blob([bytes]).stream().pipeThrough(ds);
   const buf = await new Response(stream).arrayBuffer();
   return new Uint8Array(buf);
+}
+
+// =================== Share link format ===================
+// Links look like  #z1.<base64url>  — only URL-safe characters, so chat apps
+// (Slack, Teams, Outlook, SMS) don't cut the link or percent-encode it.
+//   z1. = deflate-raw + base64url (default)
+//   u1. = plain UTF-8 + base64url (fallback when CompressionStream is missing)
+// Legacy links (#MDLITE:v1|gz-b64url|... and #MDLITE:v1|b64|...) still open.
+const SHARE_DEFLATE = "z1.";
+const SHARE_PLAIN = "u1.";
+
+async function encodeShare(str) {
+  if ("CompressionStream" in window && "DecompressionStream" in window) {
+    return SHARE_DEFLATE + b64urlFromBytes(await compressString(str));
+  }
+  return SHARE_PLAIN + b64urlFromBytes(new TextEncoder().encode(str));
+}
+
+function isSharePayload(s) {
+  return s.startsWith(SHARE_DEFLATE) || s.startsWith(SHARE_PLAIN) || s.startsWith("MDLITE:");
+}
+
+// Pull the payload out of a full URL or bare payload, undoing any
+// percent-encoding a messenger may have applied (e.g. | → %7C).
+function extractSharePayload(content) {
+  let s = content.trim();
+  const hashIndex = s.indexOf("#");
+  if (hashIndex !== -1) s = s.slice(hashIndex + 1);
+  try {
+    s = decodeURIComponent(s);
+  } catch {
+    // Not percent-encoded, or malformed — use as-is
+  }
+  return isSharePayload(s) ? s : null;
 }
 
 // Enhanced GitHub-compatible Markdown renderer
@@ -694,32 +728,30 @@ function setActiveTab(tabName) {
 }
 
 async function tryDecodeContent(content) {
-  // Handle full URLs - extract the hash part
-  if (content.includes("#MDLITE:")) {
-    const hashPart = content.split("#")[1];
-    if (hashPart && hashPart.startsWith("MDLITE:")) {
-      return await tryDecodeContent(hashPart);
-    }
-  }
+  // Accepts a full share URL or a bare payload; anything else is plain markdown
+  const payload = extractSharePayload(content);
+  if (!payload) return content;
 
-  // Try to decode if it looks like encoded content
-  if (content.startsWith("MDLITE:")) {
-    try {
-      const [tag, rest] = content.split("|", 2);
-      const restAll = content.slice(tag.length + 1);
-      if (restAll.startsWith("b64|")) {
-        const data = restAll.slice("b64|".length);
-        return b64dec(data);
-      } else if (restAll.startsWith("gz-b64url|")) {
-        // Handle gzip decompression
-        const data = restAll.slice("gz-b64url|".length);
-        const bytes = bytesFromB64url(data);
-        const decompressed = await gunzipBytes(bytes);
-        return new TextDecoder().decode(decompressed);
-      }
-    } catch (e) {
-      console.warn("Failed to decode content", e);
+  try {
+    if (payload.startsWith(SHARE_DEFLATE)) {
+      const bytes = bytesFromB64url(payload.slice(SHARE_DEFLATE.length));
+      return new TextDecoder().decode(await decompressBytes(bytes, "deflate-raw"));
     }
+    if (payload.startsWith(SHARE_PLAIN)) {
+      return new TextDecoder().decode(bytesFromB64url(payload.slice(SHARE_PLAIN.length)));
+    }
+
+    // Legacy format: MDLITE:v1|gz-b64url|...  or  MDLITE:v1|b64|...
+    const restAll = payload.slice(payload.indexOf("|") + 1);
+    if (restAll.startsWith("gz-b64url|")) {
+      const bytes = bytesFromB64url(restAll.slice("gz-b64url|".length));
+      return new TextDecoder().decode(await decompressBytes(bytes, "gzip"));
+    }
+    if (restAll.startsWith("b64|")) {
+      return b64dec(restAll.slice("b64|".length));
+    }
+  } catch (e) {
+    console.warn("Failed to decode content", e);
   }
   return content;
 }
@@ -743,14 +775,7 @@ async function generateShareOptions() {
   try {
     // Option 1: Direct URL (best case)
     let directUrl = "";
-    let directPayload = "";
-
-    if ("CompressionStream" in window && "DecompressionStream" in window) {
-      const gz = await gzipString(contentToShare);
-      directPayload = `MDLITE:v1|gz-b64url|` + b64urlFromBytes(gz);
-    } else {
-      directPayload = `MDLITE:v1|b64|` + b64enc(contentToShare);
-    }
+    const directPayload = await encodeShare(contentToShare);
 
     directUrl = location.origin + location.pathname + "#" + directPayload;
 
@@ -1348,6 +1373,10 @@ document.querySelectorAll(".btn, .nav-btn").forEach((btn) => {
   });
 });
 
+// Captured before initFromHash clears the hash, so a shared doc isn't
+// overwritten when the README fetch finishes after it.
+const openedFromShareLink = !!extractSharePayload(location.hash);
+
 // Load README.md dynamically
 async function loadReadme() {
   try {
@@ -1422,8 +1451,8 @@ function initializeApp() {
   textarea.value = currentMd;
   renderAll();
 
-  // Load README content
-  loadReadme();
+  // Load README content, unless we were opened from a share link
+  if (!openedFromShareLink) loadReadme();
 
   // Ensure preview is updated after a short delay
   setTimeout(() => {
@@ -1595,8 +1624,8 @@ if ("serviceWorker" in navigator) {
 
 // Load from hash if present
 (async function initFromHash() {
-  const h = location.hash.slice(1);
-  if (!h || !h.startsWith("MDLITE:")) return;
+  const h = location.hash;
+  if (!h || !extractSharePayload(h)) return;
 
   try {
     const decodedContent = await tryDecodeContent(h);

@@ -27,7 +27,7 @@ SūperLight is a markdown editor that fits in a single HTML file. It's smaller t
 
 ### Sharing & Import
 
-- **URL compression** – Share documents via link (with gzip magic)
+- **URL compression** – Share documents via link (compressed, chat-app safe)
 - **File import** – Drag, drop, or browse
 - **Export ready** – Download as .md instantly
 - **Paste anything** – Text, links, encoded content
@@ -59,7 +59,7 @@ That's it. No npm install. No build process. No waiting.
 - **Vanilla everything** – HTML5, CSS3, ES6+
 - **Service Worker** – For caching and offline capability
 - **PWA Manifest** – Full app installation support
-- **Base64 + Gzip** – Smart compression for sharing
+- **Deflate + Base64URL** – Compact, URL-safe share links
 
 ### Browser Support
 
@@ -133,13 +133,14 @@ No webpack. No babel. No complexity.
 
 ## Sharing & Encoding
 
-SūperLight uses smart compression for sharing:
+The whole document lives in the link's `#` fragment, which browsers never send to the server.
 
-1. **Small docs** → Direct URL encoding
-2. **Large docs** → Gzip + Base64URL
-3. **Huge docs** → Encoded text for manual sharing
+- **Format**: `#z1.<payload>` – deflate-raw compressed (native `CompressionStream`), then Base64URL. Only URL-safe characters, so Slack, Teams, Outlook and SMS don't cut or mangle the link.
+- **Fallback**: `#u1.<payload>` – uncompressed Base64URL for browsers without `CompressionStream`.
+- **Legacy links**: older `#MDLITE:v1|...` links still open, including ones a messenger percent-encoded.
+- **Huge docs**: past ~8,000 characters, copy the encoded text instead; recipients paste it into the Import dialog.
 
-All handled automatically. Recipients just paste into the Import dialog.
+Recipients just open the link, or paste it into the Import dialog.
 
 ## PWA Installation
 

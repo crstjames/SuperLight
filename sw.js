@@ -1,5 +1,5 @@
 // SūperLight Service Worker
-const CACHE_NAME = "superlight-v1.0.13";
+const CACHE_NAME = "superlight-v1.0.14";
 const STATIC_CACHE_URLS = [
   "./index.html",
   "./manifest.json",
