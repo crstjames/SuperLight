@@ -1,0 +1,502 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1430" role="img" aria-label="Live map of MBTA Commuter Rail trains">
+<title>MBTA Commuter Rail, live</title>
+<style><![CDATA[
+svg{background:#1c0b28;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+text{fill:#cdb9dc}
+#rings circle{fill:none;stroke:#fff;stroke-opacity:.09}
+#ringLabels text{font-size:10px;fill:#9a80ad;text-anchor:middle;paint-order:stroke;stroke:#2a1239;stroke-width:7px}
+#tracks path{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#stops path{stroke:#1c0b28;stroke-width:6.4;stroke-linecap:round;fill:none}
+#stops .in{stroke:#f6ecfb;stroke-width:3.6}
+#names text{font-size:10.5px;paint-order:stroke;stroke:#230e31;stroke-width:3px;stroke-linejoin:round}
+#names .end{font-size:14px;font-weight:700;fill:#fff}
+#hubs circle{fill:#1c0b28;stroke:#fff;stroke-width:3.5}
+#hubs text{font-size:19px;font-weight:700;fill:#fff;paint-order:stroke;stroke:#2a1239;stroke-width:4px}
+.train{cursor:pointer;outline:none;transition:transform 5s linear;color:#ffc94d}
+.train.out{color:#a6f0ff}
+.train.jump{transition:none}
+.train .lamp{fill:currentColor;stroke:#1c0b28;stroke-width:1.4}
+.train .tail{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.26}
+.train text{fill:currentColor;font-size:11px;font-weight:700;paint-order:stroke;stroke:#1c0b28;stroke-width:3.4px;stroke-linejoin:round;font-variant-numeric:tabular-nums}
+.train .pick{fill:none;stroke:none}
+.train.on .pick,.train:focus-visible .pick{stroke:#fff;stroke-width:1.8}
+#h1{font-size:44px;font-weight:700;fill:#fff;letter-spacing:-1.2px}
+.sub{font-size:18px;fill:#e4d5ee}
+.note{font-size:13px;fill:#b79fc8}
+#dNum{font-size:30px;font-weight:700;fill:#fff;letter-spacing:-.5px}
+@media (prefers-reduced-motion:reduce){.train{transition:none}}
+]]></style>
+<defs>
+<radialGradient id="ground" gradientUnits="userSpaceOnUse" cx="640" cy="690" r="800"><stop offset="0" stop-color="#4a2163"/><stop offset=".45" stop-color="#2d133e"/><stop offset="1" stop-color="#1c0b28"/></radialGradient>
+<radialGradient id="haloIn"><stop offset="0" stop-color="#ffc94d" stop-opacity=".6"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient>
+<radialGradient id="haloOut"><stop offset="0" stop-color="#a6f0ff" stop-opacity=".55"/><stop offset="1" stop-color="#a6f0ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect id="bg" x="-3000" y="-3000" width="7000" height="7400" fill="url(#ground)"/>
+<g id="rings">
+<circle cx="640" cy="690" r="173.4"/>
+<circle cx="640" cy="690" r="262.8"/>
+<circle cx="640" cy="690" r="398.3"/>
+<circle cx="640" cy="690" r="603.6"/>
+</g><g id="ringLabels">
+<text x="811.7" y="714.1">5 mi</text>
+<text x="900.2" y="726.6">10 mi</text>
+<text x="1034.4" y="745.4">20 mi</text>
+<text x="941.8" y="1212.8">40 mi</text>
+</g><g id="tracks">
+<path data-r="CR-Providence" stroke="#e79be0" d="M654.6 736.9L642.2 738.1L618 739.4L606.4 740.5L600.9 741.5L595.5 742.7L590.2 744.2L583.2 746.7L580.7 748L578.4 749.8L576.5 752.2L574.8 754.9L571.6 760.7L563.4 777.6L556.2 794.1L553 802.5L550.1 810.9L547.6 819.5L546.3 825.2L543.6 839.4L542.3 848.1L541.9 854.1L541.9 860.1L543.1 878.3L543.4 887.5L543.3 896.7L542.8 900.3L542.1 903.8L537.9 917L536.6 920.2L531.3 928.8L530.1 931.8L528 938L526.5 944.2L526.1 947.5L525.9 950.6L526.2 956.8L527 963.1L529.6 978.7L530.2 984.9L530.1 991.1L529.7 994.1L529.1 997.1L528.1 1000.1L526.7 1002.9L524.9 1005.6L520.7 1010.5L513.7 1017.5L509.2 1022.4L507.3 1024.9L505.6 1027.6L504.3 1030.5L501.5 1039.1L499.3 1047.9L497.7 1056.8L494 1080.8L491.6 1092.7L490 1098.5L488.1 1104.2L483.4 1115.4L479.5 1123.8L475.3 1132.1L470.7 1140.1L465.8 1148L460.5 1155.5L454.8 1162.7L448.7 1169.6L444.3 1173.9L442 1175.8L436.9 1179.3L431.5 1182.2L425.9 1184.8L408.2 1191.7L396.5 1196.4L386.4 1198.7L383.1 1199.5L380.1 1200.7L377.5 1202.3L375.3 1204.6L373.6 1207.1L372.3 1209.8L371.3 1212.7L370.6 1215.6L369.6 1221.8L368.7 1234.3L367.5 1246.8L366.7 1259.3L365.5 1287.5L364.2 1303.2L360.8 1330.5L352.4 1388"/>
+<path data-r="CR-Providence" stroke="#e79be0" d="M529.1 997.1L529.2 998.9L530.4 1000.2L532.2 1001.3L536.7 1003.3L538.6 1004.3L590 1039.7"/>
+<path data-r="CR-Franklin" stroke="#c98bff" d="M654.1 732.6L641.9 733.7L614.7 735.2L605.8 736.2L597.2 737.7L588.8 740.1L580.4 743.3L577.6 744.9L575 747L572.9 749.7L569.3 755.6L566.1 761.8L559.4 775.7L554.4 786.9L551 795.3L547.8 803.9L545 812.5L542.7 821.3L541.3 827.2L538.7 842.1L537.9 848.1L537.5 854.2L537.6 860.3L539 884.5L539 890.5L538.9 896.4L538.5 899.6L536.9 905.9L533.1 917.5L532 918.9L529.8 920.1L526.8 920.5L523.4 920L512.3 917.7L508.8 917.2L505.7 917.3L500.1 918.2L494.7 919.6L485.9 922.6L482.6 924.2L481.3 925.3L480.3 926.6L479 929.7L477 936.1L473.9 952.8L473.7 954.3L473.9 958.8L473.7 960.2L473.1 961.4L469.2 966L464.7 970.2L443.3 987.3L435.9 992.5L430.6 995.4L427.8 996.6L421.9 998.7L415.8 1000.3L409.6 1001.6L387.6 1005.5L381.5 1007L375.4 1009L369.8 1011.4L364.4 1014.5L348.6 1025L343.3 1028.1L337.8 1030.6L334.9 1031.6L332 1032.4L329 1032.9L326 1033L323.1 1032.6L320.3 1031.9L317.5 1030.8L312.1 1028L301.3 1021.3L295.8 1018.5"/>
+<path data-r="CR-Franklin" stroke="#c98bff" d="M427.8 996.6L425.4 998L423.7 999.9L422.7 1002.1L422.3 1004.7L422.5 1007.5L423.1 1010.6L424.2 1014L427 1021.1L433.7 1035.8L436.3 1042.7L437.1 1045.9"/>
+<path data-r="CR-Needham" stroke="#f08cc0" d="M653.5 728.2L641.6 729.3L614.3 730.8L605.2 731.8L599.2 732.8L590.3 735L581.1 738.3L577.7 739.8L574.5 741.8L571.6 744.2L569.3 747.2L567.3 750.3L562.2 759.8L552.9 779.5L549.2 788L545.8 796.6L542.7 805.4L540.8 811.3L537.7 823.3L536.4 829.4L536.9 834.9L536.2 838.3L534.1 840.8L531.4 842.9L528.6 844.7L525.6 846.2L522.6 847.4L519.4 848L516 847.7L512.7 846.9L505.8 844.7L500.8 843.9L495.7 843.6L492.4 844.1L491.3 844.6L488.5 847.3L487.5 847.9L486.4 848.1L483.3 848L467.8 846.7L437.1 842.8L427.8 841.8L424.7 841.7L418.3 842.2L415.1 842.2L412.1 841.8L409.3 840.7L407.8 839.3L406.7 837.4L406.1 835.2L404 821.6L402.7 808.1"/>
+<path data-r="CR-Worcester" stroke="#a99bff" d="M653 723.8L641.4 724.9L613.9 726.4L607.7 727.1L601.5 727.9L592.1 729.9L586 731.7L582.9 732.8L580.9 733.8L576.6 736.5L574 737.8L571 738.7L567.9 739L564.8 738.7L561.9 737.7L555.9 735.3L536 725.9L533.3 724.4L525.6 719.4L506 704.3L501 700.9L495.8 698L490.3 695.7L487.5 694.8L481.6 693.7L475.6 693.2L472.6 693.2L466.6 693.6L457.7 695L448.7 697L427.7 702.6L415.6 705.3L397 711L394.1 711.4L388 711.3L385.1 711.5L382.6 712.2L380.6 713.8L378.7 716.3L375.6 721.6L372.9 727.3L369.8 736.1L365.4 751.2L364.8 754.2L364.6 757.3L364.8 766.7L364.5 769.8L363.8 772.8L361.8 778.7L360.5 781.6L359.1 784.4L357.3 787L355.2 789.2L352.8 790.9L350 792.5L344.1 795.1L341 796.1L334.7 797.9L325.1 799.8L315.3 801.1L312.3 801.3L306.1 801.1L290.8 799.1L284.6 799.2L281.6 799.7L278.6 800.6L275.7 801.7L269.9 804.2L261.3 807.5L250 812.2L244.4 814.4L238.6 816.2L235.7 816.8L232.8 817.2L229.8 817.4L226.7 817.1L223.7 816.3L220.9 815L209.6 808.6L206.7 807.2L203.7 806.2L174.2 797.8L162.2 794.9L153.3 793.5L144.3 792.9L138.3 793.1L135.3 793.4L132.4 794.5L130.3 796.7L128.5 799.8L124.3 810.7L122.5 813.6L120.3 815.7L117.5 816.4L114.5 816.3L108.6 815.5L102.9 813.9L97.2 811.8L89 807.9L69.9 797.4L61.5 793.5"/>
+<path data-r="CR-Fairmount" stroke="#f3a6c8" d="M653.8 730.4L632.7 772.1L621.9 794.6L620.9 797.1L617.9 807.6L616.9 810.1L613.6 816L607.9 824.4L606.1 827.2L604.6 830.2L603.5 833.3L603 836.6L603.2 839.9L604.2 846.7L604.4 850.1L604 853.4L603 856.3L601.6 859L597.9 864.1L593.8 868.8L591.7 871L587 875L576.9 882.2L560.5 892.4L555.2 895.9L550.1 899.8L545.1 903.9L540.5 908.4L538.5 910.9L536.9 913.5L535.8 916.4"/>
+<path data-r="CR-NewBedford" stroke="#b18cf5" d="M649.4 730.4L649.2 736.4L648.8 742.5L645.7 770.9L645.3 777.4L645.2 783.8L645.4 790.2L646.1 796.7L647.4 803L649.4 809.4L651.8 815.2L656 823.7L659.3 829.1L664.5 836.9L674 849.3L695.6 875.4L701.1 882.6L706 890L709 895L711.7 900.2L715.1 908L717.1 913.2L717.9 915.9L719.1 921.8L719.2 924.8L718.7 930.9L717 940L715.3 946L713.4 951.8L711.2 957.3L708.8 962.7L704.5 970.6L701 975.7L699.1 978.2L687 992.3L681.6 999.7L678.6 1005L677.3 1007.7L676.2 1010.5L675.4 1013.4L674.8 1016.3L674.4 1019.3L674.3 1025.3L675.3 1034.4L678.1 1049.8L679.4 1059L683.3 1074.4L685.3 1087.7L686.2 1090.9L687.5 1094L690.5 1099.4L693.8 1104.6L699 1112.3L715.2 1135.2L720.3 1143.1L726.3 1153.9L729.9 1159.6L745.2 1180.8L751.1 1189.9L754.1 1195.8L755.3 1198.7L756.2 1201.6L756.8 1204.4L757.1 1207.1L756.9 1209.7L756.4 1212.2L755.5 1214.6L754 1216.9L752.1 1219.1L749.8 1221.1L747.3 1222.8L744.6 1224.2L741.8 1225.3L738.7 1226.2L735.6 1226.9L732.3 1227.4L725.3 1227.9L721.7 1227.8L714.2 1227.4L702.6 1226L675.8 1222L665.2 1221.1L658.8 1221.1L655.8 1221.3L650.3 1222.3L647.9 1223.1L645.6 1224.2L643.6 1225.5L641.8 1227.1L640.3 1228.9L639 1231.1L637.9 1233.6L637.2 1236.4L636.4 1242.3L636.3 1245.1L636.6 1250.7L637 1253.4L638.3 1258.8L639.2 1261.4L641.4 1266.6L645.6 1274.1L650.8 1281.4L656.8 1288.5L665.9 1297.7L675.8 1306.8L701.5 1329.2L708.8 1336.1L715.7 1343.1L721.9 1350.2L725.6 1355.1L727.3 1357.8L730.1 1363.6L734 1372.4"/>
+<path data-r="CR-NewBedford" stroke="#b18cf5" d="M637.2 1236.4L634.7 1248.6L632.4 1257.7L629.8 1266.6L627.7 1272.5L624.2 1281.1L621.5 1286.7L618.5 1292L615.1 1297.1L613.3 1299.6L609.3 1304L607.1 1306.1L602.5 1310L595 1315.3L576.8 1327L569.3 1332.2"/>
+<path data-r="CR-Kingston" stroke="#d99af2" d="M653.8 730.4L653.6 736.6L653.2 742.9L650.1 771.3L649.7 777.6L649.6 783.8L649.8 789.9L650.5 796L651.7 802L653.5 807.8L655.8 813.4L658.4 818.9L661.4 824.2L666.3 831.8L669.9 836.8L675.5 844.1L695.3 867.9L702.8 877.6L709.7 887.7L712.8 892.9L715.7 898.3L719.3 906.6L721.4 912.4L723 918.5L723.5 921.7L723.6 925L723.1 931.4L721.3 941L719.5 947.3L715.7 958.6L715.3 960.7L715.3 962.9L715.7 965.1L716.6 967.3L717.8 969.7L719.5 971.9L721.6 974.2L724.1 976.3L729.7 980.3L745.1 990.3L750.9 994.5L755.9 999L757.9 1001.4L759.7 1004L761.2 1006.7L762.5 1009.6L764.5 1015.5L766.4 1024.9L768.7 1040.9L772 1056.3L773.7 1062.3L774.9 1065.1L776.5 1067.6L782.3 1074.6L786.5 1079L793.1 1085.2L797.8 1089L805.2 1094.2L810.5 1097.3L816.2 1100.2L822 1102.7L828 1104.9L837.1 1107.9L849.4 1111.3L861.6 1114.5L879.9 1118.5L925.8 1127.4"/>
+<path data-r="CR-Greenbush" stroke="#f19ad2" d="M658.2 730.4L658 736.9L657.5 743.3L654.5 771.7L654.1 777.8L654 783.7L654.4 792.5L655.3 798.1L656.7 803.6L658.7 809L661 814.3L663.7 819.4L666.7 824.4L671.6 831.8L680.8 843.7L696.7 862.7L702.6 870L708.2 877.5L711.8 882.7L716.7 890.7L719.6 896.3L722.2 902.1L725.1 910.4L726.3 913.3L727.8 916.2L729.7 918.9L732 921.3L734.6 923.3L740.3 926.8L743.2 928.4L749.3 931.1L752.4 932.2L758.5 934L764.7 935.1L771 935.6L774.2 935.6L780.5 935.1L790.1 933.5L799.4 930.9L805.5 928.8L811.4 926.4L814 925L816.4 923.3L818.7 921.3L820.7 919.1L830.2 906.7L834.3 902.1L836.7 900.1L841.8 896.3L847.1 892.7L852.5 889.4L858.1 886.2L866.7 881.9L881.7 875.5L888.1 873.4L891.3 872.7L894.5 872.4L897.6 872.5L900.8 873L906.7 874.9L909.5 876.2L915.1 879.1L917.8 880.8L922.9 884.5L927.7 888.6L932.2 893.1L936.2 897.8L938 900.3L939.7 902.9L942.8 908.3L946.8 916.7L953.1 931L955.9 936.6"/>
+<path data-r="CR-Fitchburg" stroke="#d694f5" d="M626.5 649.4L609.6 642.9L575.9 629.3L559 622.8L541.9 616.9L533.2 614.2L524.5 611.9L515.7 609.9L509.7 608.8L500.7 607.6L494.6 607.1L485.5 606.8L479.4 606.9L470.3 607.5L464.3 608.2L458.3 609.2L452.4 610.5L449.5 611.7L447.1 613.6L445.1 616.1L439.7 625L437.8 627.8L435.5 630.1L430.7 634L425.7 637.7L402.7 653.4L397.8 657.1L393 661L390.8 663.4L388.8 666.2L383.6 676L381.8 678.9L379.9 681.5L377.7 683.4L375.2 684.5L372.4 684.6L369.6 683.8L367.3 682.3L365.4 680.2L363.9 677.7L362.5 674.8L361.4 671.6L358.3 661.6L357.1 658.5L355.8 655.6L342.4 629.5L332.1 612.5L329.1 606.7L326.9 600.6L325.4 594.4L324.2 588.1L322 572L320.2 562.6L318.4 556.7L317.3 553.8L314.4 548.3L312.7 545.7L310.5 544L307.8 543.5L304.8 544L301.5 545.2L294.6 548.3L291.1 549.7L281.6 551.8L265.2 557.1L258.9 558.4L255.9 558.6L253.1 558.4L250.4 557.7L247.9 556.5L245.7 554.7L243.7 552.4L242 549.9L240.5 547.3L239.4 544.6L238.4 541.8L237.6 538.8L236.5 532.7L235.8 526.3L234.4 510L233.5 503.6L231.9 497.6L230.9 494.7L229.6 491.9L228.1 489.2L224.6 484.1L218.5 476.9L214 472.4L211.5 470.3L206.5 466.4L203.8 464.7L198.3 461.6L195.5 460.4L189.7 458.4L183.7 457.3L180.8 457.2L177.9 457.7L175.2 458.6L172.6 460L170 461.7L165.1 465.7L155.3 474.7L150.1 478.4L141.7 482.6L127.4 490.4L121.5 493.2L118.6 494.4L112.7 496.2L109.7 496.8L106.8 497.2L103.8 497.2L100.9 496.9L97.9 496.3L95.1 494.9L92.9 492.8L91.2 490L89.9 486.7L88.8 483L86.1 471.5L84.9 468L83.6 465L81.8 462.5L79.5 460.8L76.6 460.1L73.6 460.2L70.7 460.9L68.2 462.3L65.7 464.1L63.5 466.3L59.4 471.7L49.7 487L47.6 489.8L45.5 492.2"/>
+<path data-r="CR-Lowell" stroke="#a5a4ff" d="M626.5 649.4L608.3 633.5L566.2 598.7L548 582.8L537 572.5L526.5 561.7L516.5 550.4L514.6 548.1L512.9 545.5L511.8 542.6L511.2 539.5L511.1 536.3L511.3 533L512.4 526.1L514.6 515.9L515.1 512.6L515.6 510.9L516.5 509.3L518.9 506.2L519.9 504.6L520.5 502.9L522.3 493.9L529 463.7L530.7 454.6L531.9 445.5L532.3 439.4L532.5 433.4L532.2 427.3L531.6 421.3L530.9 418.2L529.8 415.3L528.2 412.6L526.4 409.9L524.2 407.5L521.8 405.2L516.4 401L513.5 399.1L507.7 395.8L499.2 392.1L490.7 389.1L481.9 386.6L473 384.5L446.2 378.7L434.5 375.6L428.8 373.7L423.2 371.6L417.7 369.2L412.4 366.4L409.9 364.7L407.8 362.7L406 360.4L404.4 357.9L401.8 352.3L396.5 337.2L394 331.5"/>
+<path data-r="CR-Haverhill" stroke="#e592d6" d="M626.5 649.4L615.5 567.2L613.1 545.8L611.4 524.4L611.7 521.8L612.6 519.3L617 512.1L618 509.6L619.8 502.8L621.2 496L622.3 489.1L622.3 486.1L622 481.6L622.5 477.8L626.9 458.7L627.4 456L627.5 453.3L627.2 450.6L625.5 443.9L624.3 440.6L622.9 437.4L621.2 434.4L619.2 431.7L616.7 429.4L614.2 427.5L611.5 425.9L605.9 423.1L587.9 416.2L582.1 413.6L579.3 412.1L571.4 407.1L549.6 393.7L544.4 390.1L539.4 386.3L534.9 382.2L530.8 377.7L527.3 372.8L525.8 370.2L524.5 367.5L523.4 364.6L522.7 361.6L522.3 358.6L522.2 355.5L522.8 349.3L523.5 346.2L525.2 339.9L528.7 330.4L536.2 312.4L537.8 309.8L539.7 307.3L548.1 297.8L550.1 295.4L551.8 292.9L553.2 290.2L554.2 287.3L554.7 284.2L554.5 281L553.9 277.7L550.2 264.6L549.7 261.4L549.7 258.4L550.2 255.5L551.6 252.8L553.4 250.3L557.3 245.5L561.5 241.1L566 236.9L570.7 232.9L578.1 227.2L598.6 212.7L608.6 205.1L613.9 200.5L615.4 196.4"/>
+<path data-r="CR-Newburyport" stroke="#b9a0ff" d="M626.5 649.4L634.8 636.6L652.3 607.9L657.2 600.3L662.4 592.8L668 585.6L673.9 578.8L680.3 572.3L689.3 564.2L696.2 558.4L703.4 552.8L710.7 547.3L720.6 540.3L735.8 530.2L774.1 505.5L782.1 501.3L801.6 493L804.6 492L811.2 490.6L814.3 489.7L816.8 488.3L818.5 486L820.8 480.2L822.6 474.3L824.6 465.2L826 455.9L829.3 431.1L830.6 424.7L832.9 414.8L833.4 411.5L833.7 408.2L833.7 404.8L832.9 398.4L831.5 392.1L827.2 376.4L826 370L825.4 363.5L825.7 356.8L826.1 353.4L827.3 346.8L828.8 340.5L829.7 337.6L831.8 331.7L839.9 311.3L842.6 302.5L843.7 296.6L844 293.6L843.9 287.6L843.5 284.5L842.7 281.5L841.7 278.6L840.4 275.8L839 273L835.6 267.6L823.9 251.9L820.4 246.5L818.9 243.8L809.4 224.4L792.7 187.9"/>
+<path data-r="CR-Newburyport" stroke="#b9a0ff" d="M833.7 404.8L834 401.9L835.2 399L837.1 396.3L839.5 394.1L842.3 392.6L845.1 392L851.4 392.4L857.6 393.5L866.7 396.1L884.9 402.1L891.1 403.6L894.2 404.1L900.4 404.8L906.8 404.8L909.9 404.5L916.2 403.6L922.3 402.1L928.2 399.8L933.5 397L936 395.3L940.9 391.7L952.6 381.9L957.4 378.2L962.5 375L967.9 372.4L971 371.7L974.2 372L977.6 372.8L984.3 374.8L987.5 375.4L990.6 375.3L993.4 374.2L995.8 372.5L997.9 370.4L999.8 368.1L1001.5 365.7L1004.5 360.3L1009.8 349L1012.8 343.7"/>
+</g><g id="stops">
+<path d="M582.9 732.8L587.64 745.16"/><path class="in" d="M582.9 732.8L587.64 745.16"/>
+<path d="M560.7 762.8L568.61 766.70"/><path class="in" d="M560.7 762.8L568.61 766.70"/>
+<path d="M536.4 829.4L545.11 830.95"/><path class="in" d="M536.4 829.4L545.11 830.95"/>
+<path d="M538.9 896.4L543.25 896.66"/><path class="in" d="M538.9 896.4L543.25 896.66"/>
+<path d="M533.6 915.8L537.86 917.05"/><path class="in" d="M533.6 915.8L537.86 917.05"/>
+<path d="M526.1 947.5L526.08 947.46"/><path class="in" d="M526.1 947.5L526.08 947.46"/>
+<path d="M529.1 997.1L529.11 997.15"/><path class="in" d="M529.1 997.1L529.11 997.15"/>
+<path d="M538.6 1004.3L538.57 1004.34"/><path class="in" d="M538.6 1004.3L538.57 1004.34"/>
+<path d="M590 1039.7L590.04 1039.72"/><path class="in" d="M590 1039.7L590.04 1039.72"/>
+<path d="M504.3 1030.5L504.30 1030.53"/><path class="in" d="M504.3 1030.5L504.30 1030.53"/>
+<path d="M487 1107L487.05 1106.96"/><path class="in" d="M487 1107L487.05 1106.96"/>
+<path d="M446.6 1171.8L446.58 1171.80"/><path class="in" d="M446.6 1171.8L446.58 1171.80"/>
+<path d="M399.6 1195.3L399.59 1195.25"/><path class="in" d="M399.6 1195.3L399.59 1195.25"/>
+<path d="M375.3 1204.6L375.27 1204.60"/><path class="in" d="M375.3 1204.6L375.27 1204.60"/>
+<path d="M368.4 1237.4L368.41 1237.39"/><path class="in" d="M368.4 1237.4L368.41 1237.39"/>
+<path d="M364.2 1303.2L364.24 1303.19"/><path class="in" d="M364.2 1303.2L364.24 1303.19"/>
+<path d="M352.4 1388L352.39 1388.04"/><path class="in" d="M352.4 1388L352.39 1388.04"/>
+<path d="M621.9 794.6L621.88 794.55"/><path class="in" d="M621.9 794.6L621.88 794.55"/>
+<path d="M616.9 810.1L616.92 810.13"/><path class="in" d="M616.9 810.1L616.92 810.13"/>
+<path d="M603.5 833.3L603.50 833.34"/><path class="in" d="M603.5 833.3L603.50 833.34"/>
+<path d="M604 853.4L604.01 853.39"/><path class="in" d="M604 853.4L604.01 853.39"/>
+<path d="M593.8 868.8L593.84 868.80"/><path class="in" d="M593.8 868.8L593.84 868.80"/>
+<path d="M579.6 880.4L579.58 880.42"/><path class="in" d="M579.6 880.4L579.58 880.42"/>
+<path d="M550.1 899.8L550.07 899.77"/><path class="in" d="M550.1 899.8L550.07 899.77"/>
+<path d="M505.7 917.3L505.67 917.25"/><path class="in" d="M505.7 917.3L505.67 917.25"/>
+<path d="M489.3 921.4L489.35 921.38"/><path class="in" d="M489.3 921.4L489.35 921.38"/>
+<path d="M480.3 926.6L480.33 926.64"/><path class="in" d="M480.3 926.6L480.33 926.64"/>
+<path d="M473.9 952.8L473.88 952.80"/><path class="in" d="M473.9 952.8L473.88 952.80"/>
+<path d="M473.1 961.4L473.07 961.41"/><path class="in" d="M473.1 961.4L473.07 961.41"/>
+<path d="M457.5 975.9L457.54 975.85"/><path class="in" d="M457.5 975.9L457.54 975.85"/>
+<path d="M427.8 996.6L427.86 996.63"/><path class="in" d="M427.8 996.6L427.86 996.63"/>
+<path d="M437.1 1045.9L437.06 1045.92"/><path class="in" d="M437.1 1045.9L437.06 1045.92"/>
+<path d="M375.4 1009L375.45 1008.96"/><path class="in" d="M375.4 1009L375.45 1008.96"/>
+<path d="M329 1032.9L329.00 1032.86"/><path class="in" d="M329 1032.9L329.00 1032.86"/>
+<path d="M295.8 1018.5L295.84 1018.47"/><path class="in" d="M295.8 1018.5L295.84 1018.47"/>
+<path d="M45.5 492.2L45.47 492.22"/><path class="in" d="M45.5 492.2L45.47 492.22"/>
+<path d="M76.6 460.1L76.62 460.09"/><path class="in" d="M76.6 460.1L76.62 460.09"/>
+<path d="M97.9 496.3L97.93 496.28"/><path class="in" d="M97.9 496.3L97.93 496.28"/>
+<path d="M147.4 479.9L147.38 479.87"/><path class="in" d="M147.4 479.9L147.38 479.87"/>
+<path d="M183.7 457.3L183.74 457.27"/><path class="in" d="M183.7 457.3L183.74 457.27"/>
+<path d="M228.1 489.2L228.13 489.22"/><path class="in" d="M228.1 489.2L228.13 489.22"/>
+<path d="M245.7 554.7L245.68 554.67"/><path class="in" d="M245.7 554.7L245.68 554.67"/>
+<path d="M287.9 550.5L287.88 550.47"/><path class="in" d="M287.9 550.5L287.88 550.47"/>
+<path d="M312.7 545.7L312.69 545.74"/><path class="in" d="M312.7 545.7L312.69 545.74"/>
+<path d="M327.9 603.6L327.86 603.61"/><path class="in" d="M327.9 603.6L327.86 603.61"/>
+<path d="M342.4 629.5L342.41 629.50"/><path class="in" d="M342.4 629.5L342.41 629.50"/>
+<path d="M355.8 655.6L355.78 655.61"/><path class="in" d="M355.8 655.6L355.78 655.61"/>
+<path d="M372.4 684.6L372.38 684.63"/><path class="in" d="M372.4 684.6L372.38 684.63"/>
+<path d="M393 661L393.00 661.03"/><path class="in" d="M393 661L393.00 661.03"/>
+<path d="M435.5 630.1L435.49 630.13"/><path class="in" d="M435.5 630.1L435.49 630.13"/>
+<path d="M452.4 610.5L452.43 610.47"/><path class="in" d="M452.4 610.5L452.43 610.47"/>
+<path d="M518.6 610.5L518.61 610.49"/><path class="in" d="M518.6 610.5L518.61 610.49"/>
+<path d="M61.5 793.5L61.56 793.55"/><path class="in" d="M61.5 793.5L61.56 793.55"/>
+<path d="M117.5 816.4L117.51 816.42"/><path class="in" d="M117.5 816.4L117.51 816.42"/>
+<path d="M135.3 793.4L135.28 793.37"/><path class="in" d="M135.3 793.4L135.28 793.37"/>
+<path d="M203.7 806.2L203.72 806.19"/><path class="in" d="M203.7 806.2L203.72 806.19"/>
+<path d="M229.8 817.4L229.81 817.36"/><path class="in" d="M229.8 817.4L229.81 817.36"/>
+<path d="M266.9 805.3L266.95 805.34"/><path class="in" d="M266.9 805.3L266.95 805.34"/>
+<path d="M284.6 799.2L284.64 799.17"/><path class="in" d="M284.6 799.2L284.64 799.17"/>
+<path d="M315.3 801.1L315.35 801.13"/><path class="in" d="M315.3 801.1L315.35 801.13"/>
+<path d="M352.8 790.9L352.83 790.95"/><path class="in" d="M352.8 790.9L352.83 790.95"/>
+<path d="M363.8 772.8L363.86 772.77"/><path class="in" d="M363.8 772.8L363.86 772.77"/>
+<path d="M365.4 751.2L365.42 751.18"/><path class="in" d="M365.4 751.2L365.42 751.18"/>
+<path d="M380.6 713.8L380.59 713.84"/><path class="in" d="M380.6 713.8L380.59 713.84"/>
+<path d="M397 711L396.97 711.01"/><path class="in" d="M397 711L396.97 711.01"/>
+<path d="M418.8 704.6L418.77 704.62"/><path class="in" d="M418.8 704.6L418.77 704.62"/>
+<path d="M484.6 694.1L484.57 694.14"/><path class="in" d="M484.6 694.1L484.57 694.14"/>
+<path d="M538.7 727.2L538.71 727.17"/><path class="in" d="M538.7 727.2L538.71 727.17"/>
+<path d="M1012.8 343.7L1012.78 343.65"/><path class="in" d="M1012.8 343.7L1012.78 343.65"/>
+<path d="M993.4 374.2L993.44 374.23"/><path class="in" d="M993.4 374.2L993.44 374.23"/>
+<path d="M967.9 372.4L967.92 372.36"/><path class="in" d="M967.9 372.4L967.92 372.36"/>
+<path d="M928.2 399.8L928.21 399.85"/><path class="in" d="M928.2 399.8L928.21 399.85"/>
+<path d="M897.3 404.5L897.33 404.53"/><path class="in" d="M897.3 404.5L897.33 404.53"/>
+<path d="M845.1 392L845.15 392.02"/><path class="in" d="M845.1 392L845.15 392.02"/>
+<path d="M792.7 187.9L792.71 187.89"/><path class="in" d="M792.7 187.9L792.71 187.89"/>
+<path d="M818.9 243.8L818.90 243.76"/><path class="in" d="M818.9 243.8L818.90 243.76"/>
+<path d="M843.9 287.6L843.93 287.60"/><path class="in" d="M843.9 287.6L843.93 287.60"/>
+<path d="M828 343.5L828.04 343.49"/><path class="in" d="M828 343.5L828.04 343.49"/>
+<path d="M825.6 366.8L825.59 366.81"/><path class="in" d="M825.6 366.8L825.59 366.81"/>
+<path d="M833.7 404.8L833.72 404.83"/><path class="in" d="M833.7 404.8L833.72 404.83"/>
+<path d="M829.9 428L829.88 428.02"/><path class="in" d="M829.9 428L829.88 428.02"/>
+<path d="M818.5 486L818.56 485.96"/><path class="in" d="M818.5 486L818.56 485.96"/>
+<path d="M801.6 493L801.58 492.98"/><path class="in" d="M801.6 493L801.58 492.98"/>
+<path d="M771.6 507.1L771.60 507.05"/><path class="in" d="M771.6 507.1L771.60 507.05"/>
+<path d="M678.1 574.4L678.12 574.44"/><path class="in" d="M678.1 574.4L678.12 574.44"/>
+<path d="M615.4 196.4L615.39 196.39"/><path class="in" d="M615.4 196.4L615.39 196.39"/>
+<path d="M613.3 201.1L613.30 201.14"/><path class="in" d="M613.3 201.1L613.30 201.14"/>
+<path d="M551.6 252.8L551.60 252.81"/><path class="in" d="M551.6 252.8L551.60 252.81"/>
+<path d="M554.2 287.3L554.20 287.31"/><path class="in" d="M554.2 287.3L554.20 287.31"/>
+<path d="M534.9 315.2L534.95 315.20"/><path class="in" d="M534.9 315.2L534.95 315.20"/>
+<path d="M524.5 367.5L524.52 367.46"/><path class="in" d="M524.5 367.5L524.52 367.46"/>
+<path d="M576.6 410.4L576.66 410.42"/><path class="in" d="M576.6 410.4L576.66 410.42"/>
+<path d="M616.7 429.4L616.76 429.40"/><path class="in" d="M616.7 429.4L616.76 429.40"/>
+<path d="M627.2 450.6L627.24 450.63"/><path class="in" d="M627.2 450.6L627.24 450.63"/>
+<path d="M625.1 466.7L625.07 466.73"/><path class="in" d="M625.1 466.7L625.07 466.73"/>
+<path d="M622.1 480.1L622.13 480.07"/><path class="in" d="M622.1 480.1L622.13 480.07"/>
+<path d="M622.3 489.1L622.26 489.10"/><path class="in" d="M622.3 489.1L622.26 489.10"/>
+<path d="M618 509.6L618.04 509.58"/><path class="in" d="M618 509.6L618.04 509.58"/>
+<path d="M611.4 524.4L611.40 524.44"/><path class="in" d="M611.4 524.4L611.40 524.44"/>
+<path d="M394 331.5L394.03 331.49"/><path class="in" d="M394 331.5L394.03 331.49"/>
+<path d="M412.4 366.4L412.37 366.37"/><path class="in" d="M412.4 366.4L412.37 366.37"/>
+<path d="M504.8 394.4L504.78 394.44"/><path class="in" d="M504.8 394.4L504.78 394.44"/>
+<path d="M531.6 421.3L531.59 421.29"/><path class="in" d="M531.6 421.3L531.59 421.29"/>
+<path d="M520.5 502.9L520.51 502.87"/><path class="in" d="M520.5 502.9L520.51 502.87"/>
+<path d="M515.1 512.6L515.09 512.62"/><path class="in" d="M515.1 512.6L515.09 512.62"/>
+<path d="M514.6 548.1L514.64 548.09"/><path class="in" d="M514.6 548.1L514.64 548.09"/>
+<path d="M402.7 808.1L402.71 808.07"/><path class="in" d="M402.7 808.1L402.71 808.07"/>
+<path d="M405 828.3L404.99 828.28"/><path class="in" d="M405 828.3L404.99 828.28"/>
+<path d="M409.3 840.7L409.36 840.67"/><path class="in" d="M409.3 840.7L409.36 840.67"/>
+<path d="M427.8 841.8L427.84 841.77"/><path class="in" d="M427.8 841.8L427.84 841.77"/>
+<path d="M486.4 848.1L486.39 848.14"/><path class="in" d="M486.4 848.1L486.39 848.14"/>
+<path d="M492.4 844.1L492.45 844.11"/><path class="in" d="M492.4 844.1L492.45 844.11"/>
+<path d="M502.4 844L502.42 844.03"/><path class="in" d="M502.4 844L502.42 844.03"/>
+<path d="M522.6 847.4L522.63 847.42"/><path class="in" d="M522.6 847.4L522.63 847.42"/>
+<path d="M734 1372.4L734.02 1372.44"/><path class="in" d="M734 1372.4L734.02 1372.44"/>
+<path d="M725.6 1355.1L725.57 1355.08"/><path class="in" d="M725.6 1355.1L725.57 1355.08"/>
+<path d="M569.3 1332.2L569.33 1332.24"/><path class="in" d="M569.3 1332.2L569.33 1332.24"/>
+<path d="M615.1 1297.1L615.10 1297.14"/><path class="in" d="M615.1 1297.1L615.10 1297.14"/>
+<path d="M637.2 1236.4L637.21 1236.43"/><path class="in" d="M637.2 1236.4L637.21 1236.43"/>
+<path d="M752.1 1219.1L752.13 1219.10"/><path class="in" d="M752.1 1219.1L752.13 1219.10"/>
+<path d="M724.8 1151.2L724.84 1151.17"/><path class="in" d="M724.8 1151.2L724.84 1151.17"/>
+<path d="M687.5 1094L687.48 1093.96"/><path class="in" d="M687.5 1094L687.48 1093.96"/>
+<path d="M683.3 1074.4L683.35 1074.44"/><path class="in" d="M683.3 1074.4L683.35 1074.44"/>
+<path d="M679 1055.8L678.96 1055.81"/><path class="in" d="M679 1055.8L678.96 1055.81"/>
+<path d="M676.2 1010.5L676.24 1010.53"/><path class="in" d="M676.2 1010.5L676.24 1010.53"/>
+<path d="M712.3 954.6L716.40 956.23"/><path class="in" d="M712.3 954.6L716.40 956.23"/>
+<path d="M714.1 905.5L722.23 902.12"/><path class="in" d="M714.1 905.5L722.23 902.12"/>
+<path d="M649.4 809.4L657.61 806.30"/><path class="in" d="M649.4 809.4L657.61 806.30"/>
+<path d="M925.8 1127.4L925.85 1127.42"/><path class="in" d="M925.8 1127.4L925.85 1127.42"/>
+<path d="M852.5 1112.2L852.51 1112.17"/><path class="in" d="M852.5 1112.2L852.51 1112.17"/>
+<path d="M807.7 1095.8L807.73 1095.76"/><path class="in" d="M807.7 1095.8L807.73 1095.76"/>
+<path d="M776.5 1067.6L776.55 1067.62"/><path class="in" d="M776.5 1067.6L776.55 1067.62"/>
+<path d="M770.1 1047.1L770.10 1047.10"/><path class="in" d="M770.1 1047.1L770.10 1047.10"/>
+<path d="M759.7 1004L759.70 1003.96"/><path class="in" d="M759.7 1004L759.70 1003.96"/>
+<path d="M955.9 936.6L955.89 936.63"/><path class="in" d="M955.9 936.6L955.89 936.63"/>
+<path d="M934.2 895.4L934.25 895.42"/><path class="in" d="M934.2 895.4L934.25 895.42"/>
+<path d="M900.8 873L900.77 873.00"/><path class="in" d="M900.8 873L900.77 873.00"/>
+<path d="M872.5 879.3L872.56 879.30"/><path class="in" d="M872.5 879.3L872.56 879.30"/>
+<path d="M836.7 900.1L836.66 900.12"/><path class="in" d="M836.7 900.1L836.66 900.12"/>
+<path d="M811.4 926.4L811.38 926.41"/><path class="in" d="M811.4 926.4L811.38 926.41"/>
+<path d="M758.5 934L758.53 934.02"/><path class="in" d="M758.5 934L758.53 934.02"/>
+</g><g id="names">
+<text x="591.4" y="755.8">Back Bay</text>
+<text x="577.1" y="768.4">Ruggles</text>
+<text x="549.8" y="827.2">Forest Hills</text>
+<text x="531.1" y="899.5" text-anchor="end">Hyde Park</text>
+<text x="546" y="920">Readville</text>
+<text x="534.1" y="951.1">Route 128</text>
+<text x="521.1" y="1000.7" text-anchor="end">Canton Junction</text>
+<text x="541.9" y="1000.7">Canton Center</text>
+<text class="end" x="598" y="1044.6">Stoughton</text>
+<text x="512.3" y="1034.1">Sharon</text>
+<text x="495" y="1110.6">Mansfield</text>
+<text x="454.6" y="1175.4">Attleboro</text>
+<text x="406.1" y="1203.4">South Attleboro</text>
+<text x="367.3" y="1208.2" text-anchor="end">Pawtucket/Central Falls</text>
+<text x="376.4" y="1241">Providence</text>
+<text x="372.2" y="1306.8">TF Green Airport</text>
+<text class="end" x="360.4" y="1392.9">Wickford Junction</text>
+<text x="613.9" y="798.6" text-anchor="end">Newmarket</text>
+<text x="609.9" y="814.1" text-anchor="end">Uphams Corner</text>
+<text x="610.5" y="837.3">Four Corners</text>
+<text x="607.4" y="864.2">Talbot Avenue</text>
+<text x="600.4" y="877">Morton Street</text>
+<text x="586.1" y="888.6">Blue Hill Avenue</text>
+<text x="558.1" y="903.4">Fairmount</text>
+<text x="505.7" y="912.9" text-anchor="middle">Endicott</text>
+<text x="480.3" y="918.4" text-anchor="end">Dedham Corporate Center</text>
+<text x="471.3" y="929.6" text-anchor="end">Islington</text>
+<text x="464.9" y="954.8" text-anchor="end">Norwood Depot</text>
+<text x="465.1" y="967.4" text-anchor="end">Norwood Central</text>
+<text x="445.5" y="979.5" text-anchor="end">Windsor Gardens</text>
+<text x="421.3" y="995.6" text-anchor="end">Walpole</text>
+<text class="end" x="429.1" y="1050.8" text-anchor="end">Foxboro</text>
+<text x="382" y="1017.2">Norfolk</text>
+<text x="329" y="1047.5" text-anchor="middle">Franklin</text>
+<text class="end" x="287.8" y="1023.3" text-anchor="end">Forge Park/495</text>
+<text class="end" x="53.5" y="511.2">Wachusett</text>
+<text x="83.2" y="459.1">Fitchburg</text>
+<text x="97.9" y="481.9" text-anchor="middle">North Leominster</text>
+<text x="153.9" y="488.1">Shirley</text>
+<text x="183.7" y="471.9" text-anchor="middle">Ayer</text>
+<text x="236.1" y="492.8">Littleton/Route 495</text>
+<text x="237.7" y="558.3" text-anchor="end">South Acton</text>
+<text x="287.9" y="536.1" text-anchor="middle">West Concord</text>
+<text x="320.7" y="549.3">Concord</text>
+<text x="335.9" y="607.2">Lincoln</text>
+<text x="350.4" y="633.1">Silver Hill</text>
+<text x="347.8" y="659.2" text-anchor="end">Kendal Green</text>
+<text x="365.8" y="692.8" text-anchor="end">Brandeis/Roberts</text>
+<text x="399.5" y="669.2">Waltham</text>
+<text x="443.5" y="633.7">Waverley</text>
+<text x="444.4" y="614.1" text-anchor="end">Belmont</text>
+<text x="518.6" y="625.1" text-anchor="middle">Porter</text>
+<text class="end" x="61.5" y="786.4" text-anchor="middle">Worcester</text>
+<text x="117.5" y="831" text-anchor="middle">Grafton</text>
+<text x="135.3" y="789" text-anchor="middle">Westborough</text>
+<text x="197.2" y="814.4" text-anchor="end">Southborough</text>
+<text x="229.8" y="832" text-anchor="middle">Ashland</text>
+<text x="252.2" y="798.6" text-anchor="end">Framingham</text>
+<text x="284.6" y="794.8" text-anchor="middle">West Natick</text>
+<text x="315.3" y="815.7" text-anchor="middle">Natick Center</text>
+<text x="360.8" y="794.5">Wellesley Square</text>
+<text x="371.8" y="776.4">Wellesley Hills</text>
+<text x="373.4" y="754.8">Wellesley Farms</text>
+<text x="372.6" y="717.4" text-anchor="end">Auburndale</text>
+<text x="403.5" y="719.2">West Newton</text>
+<text x="418.8" y="690.2" text-anchor="middle">Newtonville</text>
+<text x="487.9" y="690.5">Boston Landing</text>
+<text x="532.1" y="735.4" text-anchor="end">Lansdowne</text>
+<text class="end" x="1004.8" y="348.5" text-anchor="end">Rockport</text>
+<text x="1001.4" y="377.8">Gloucester</text>
+<text x="961.4" y="371.4" text-anchor="end">West Gloucester</text>
+<text x="934.8" y="408">Manchester</text>
+<text x="897.3" y="419.1" text-anchor="middle">Beverly Farms</text>
+<text x="848.5" y="388.4">Montserrat</text>
+<text class="end" x="800.7" y="192.7">Newburyport</text>
+<text x="826.9" y="247.4">Rowley</text>
+<text x="851.9" y="291.2">Ipswich</text>
+<text x="836" y="347.1">Hamilton/Wenham</text>
+<text x="817.6" y="370.4" text-anchor="end">North Beverly</text>
+<text x="825.7" y="408.4" text-anchor="end">Beverly</text>
+<text x="837.9" y="431.6">Salem</text>
+<text x="826.5" y="489.6">Swampscott</text>
+<text x="808.1" y="501.2">Lynn Interim</text>
+<text x="778.1" y="515.2">River Works</text>
+<text x="686.1" y="578">Chelsea</text>
+<text class="end" x="607.4" y="201.2" text-anchor="end">Haverhill</text>
+<text x="621.3" y="204.7">Bradford</text>
+<text x="559.6" y="256.4">Lawrence</text>
+<text x="562.2" y="290.9">Andover</text>
+<text x="542.9" y="318.8">Ballardvale</text>
+<text x="532.5" y="371.1">North Wilmington</text>
+<text x="583.2" y="409.4">Reading</text>
+<text x="624.7" y="433">Wakefield</text>
+<text x="635.2" y="454.2">Greenwood</text>
+<text x="633.1" y="470.3">Melrose Highlands</text>
+<text x="630.1" y="483.7">Melrose/Cedar Park</text>
+<text x="614.3" y="492.7" text-anchor="end">Wyoming Hill</text>
+<text x="626" y="513.2">Oak Grove</text>
+<text x="619.4" y="528">Malden Center</text>
+<text class="end" x="402" y="336.3">Lowell</text>
+<text x="404.4" y="370" text-anchor="end">North Billerica</text>
+<text x="498.2" y="402.6" text-anchor="end">Wilmington</text>
+<text x="523.6" y="424.9" text-anchor="end">Anderson/Woburn</text>
+<text x="512.5" y="506.5" text-anchor="end">Winchester Center</text>
+<text x="523.1" y="516.2">Wedgemere</text>
+<text x="522.6" y="551.7">West Medford</text>
+<text class="end" x="412.7" y="812.6">Needham Heights</text>
+<text x="397" y="831.9" text-anchor="end">Needham Center</text>
+<text x="401.3" y="844.3" text-anchor="end">Needham Junction</text>
+<text x="427.8" y="856.4" text-anchor="middle">Hersey</text>
+<text x="481.4" y="841.1" text-anchor="end">West Roxbury</text>
+<text transform="translate(487.4 850.1) rotate(-50)" y="4" text-anchor="end">Highland</text>
+<text x="492.4" y="837">Bellevue</text>
+<text transform="translate(517.6 853.4) rotate(-50)" y="4" text-anchor="end">Roslindale</text>
+<text class="end" x="742" y="1377.3">New Bedford</text>
+<text x="733.6" y="1358.7">Church Street</text>
+<text class="end" x="561.3" y="1337.1" text-anchor="end">Fall River Depot</text>
+<text x="607.1" y="1300.7" text-anchor="end">Freetown</text>
+<text x="645.2" y="1240">East Taunton</text>
+<text x="760.1" y="1222.7">Middleborough</text>
+<text x="732.8" y="1154.8">Bridgewater</text>
+<text x="695.5" y="1097.6">Campello</text>
+<text x="691.3" y="1078">Brockton</text>
+<text x="687" y="1059.4">Montello</text>
+<text x="668.2" y="1014.1" text-anchor="end">Holbrook/Randolph</text>
+<text x="704.2" y="959" text-anchor="end">Braintree</text>
+<text x="730.6" y="907.4">Quincy Center</text>
+<text x="667.5" y="812.8">JFK/UMass</text>
+<text class="end" x="933.8" y="1132.3">Kingston</text>
+<text x="846" y="1120.4" text-anchor="end">Halifax</text>
+<text x="814.3" y="1094.8">Hanson</text>
+<text x="784.5" y="1071.2">Whitman</text>
+<text x="778.1" y="1050.7">Abington</text>
+<text x="767.7" y="1007.6">South Weymouth</text>
+<text class="end" x="963.9" y="941.5">Greenbush</text>
+<text x="942.2" y="899">North Scituate</text>
+<text x="904.1" y="869.4">Cohasset</text>
+<text x="866" y="878.3" text-anchor="end">Nantasket Junction</text>
+<text x="844.7" y="903.7">West Hingham</text>
+<text x="819.4" y="930">East Weymouth</text>
+<text x="763.6" y="948.5">Weymouth Landing</text>
+</g><g id="hubs">
+<circle cx="626.5" cy="649.4" r="8"/><text x="642.5" y="654.4">North Station</text>
+<circle cx="653.8" cy="730.4" r="8"/><text x="669.8" y="735.4">South Station</text>
+</g>
+<g id="trains"/>
+<g transform="translate(40 74)"><text id="h1">MBTA Commuter Rail</text><text id="status" class="sub" y="32">Waiting for live train positions</text></g>
+<g id="detail" transform="translate(40 172)"><text id="dNum"/><text id="d1" class="sub" y="28"/><text id="d2" class="sub" y="52"/><text id="d3" class="sub" y="76"/></g>
+<g transform="translate(40 1294)">
+<g style="color:#ffc94d"><path d="M0-5H22" stroke="#ffc94d" stroke-width="5" stroke-linecap="round" opacity=".35"/><rect x="18" y="-8.6" width="14" height="7.2" rx="3.6" fill="#ffc94d"/><text class="note" x="44">Toward Boston</text></g>
+<g transform="translate(0 24)"><path d="M0-5H22" stroke="#a6f0ff" stroke-width="5" stroke-linecap="round" opacity=".35"/><rect x="18" y="-8.6" width="14" height="7.2" rx="3.6" fill="#a6f0ff"/><text class="note" x="44">Away from Boston</text></g>
+<g transform="translate(0 48)"><circle cx="20" cy="-5" r="4.6" fill="#ffc94d"/><circle cx="31" cy="-5" r="4.6" fill="#a6f0ff"/><text class="note" x="44">Stopped at a station</text></g>
+<text class="note" y="80">Rings mark miles from downtown.</text><text class="note" y="98">Distances shrink as you move out.</text>
+</g>
+<script><![CDATA[
+(() => {
+const EVERY = 5000;      // refresh interval, ms
+const KEY = '';          // optional free MBTA key; without one the limit is 20 requests a minute per network
+const URL_ = 'https://api-v3.mbta.com/vehicles?filter[route_type]=2&include=trip,stop'
+  + '&fields[vehicle]=latitude,longitude,direction_id,current_status,speed,updated_at,label'
+  + '&fields[trip]=name,headsign&fields[stop]=name' + (KEY && '&api_key=' + KEY);
+const M = {"lat": 42.3589, "lon": -71.0583, "k": 66, "exp": 0.6, "cx": 640, "cy": 690, "hubs": {"ns": [626.5, 649.4], "ss": [653.8, 730.4]}};
+const root = document.currentScript ? document.currentScript.ownerSVGElement : document.documentElement;
+const $ = s => root.querySelector(s), NS = 'http://www.w3.org/2000/svg';
+const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (p) p.append(e); return e; };
+
+// every track as evenly spaced points, running outward from Boston
+const STEP = 2, tracks = [...root.querySelectorAll('#tracks path')].map(p => {
+  const n = Math.ceil(p.getTotalLength() / STEP), pts = [];
+  for (let i = 0; i <= n; i++) { const q = p.getPointAtLength(i * STEP); pts.push([q.x, q.y]); }
+  return { route: p.dataset.r, pts };
+});
+const extra = { 'CR-Franklin': ['CR-Fairmount'], 'CR-Providence': ['CR-Fairmount'], 'CR-Foxboro': ['CR-Franklin', 'CR-Providence', 'CR-Fairmount'] };
+const nameBoxes = [...root.querySelectorAll('#names text, #hubs text')].map(t => {
+  const b = t.getBBox(), m = t.transform.baseVal.consolidate()?.matrix; if (!m) return b;
+  const xs = [], ys = []; for (const x of [b.x, b.x + b.width]) for (const y of [b.y, b.y + b.height]) { xs.push(m.a * x + m.c * y + m.e); ys.push(m.b * x + m.d * y + m.f); }
+  return { x: Math.min(...xs), y: Math.min(...ys), width: Math.max(...xs) - Math.min(...xs), height: Math.max(...ys) - Math.min(...ys) };
+});
+
+function warp(lat, lon) {
+  const x = (lon - M.lon) * 69.17 * Math.cos(M.lat * Math.PI / 180), y = -(lat - M.lat) * 69.05;
+  const f = M.k * Math.pow(Math.hypot(x, y) || 1e-9, M.exp - 1);
+  return [M.cx + x * f, M.cy + y * f];
+}
+function snap(route, x, y) {
+  const own = tracks.filter(t => t.route === route), alt = tracks.filter(t => (extra[route] || []).includes(t.route));
+  const find = list => { let b = null; for (const t of list) t.pts.forEach((p, i) => { const d = Math.hypot(p[0] - x, p[1] - y); if (!b || d < b.d) b = { d, t, i }; }); return b; };
+  const a = find(own), b = find(alt);          // some trains detour over the Fairmount tracks
+  return a && b ? (b.d + 6 < a.d ? b : a) : a || b || find(tracks);
+}
+
+const live = new Map(); let picked = null, last = 0, failed = 0, timer;
+
+function place(list) {
+  const used = [], q = { ns: 0, ss: 0 };
+  for (const t of list) {
+    const s = snap(t.route, ...warp(t.lat, t.lon)), P = s.t.pts, [x, y] = P[s.i];
+    const a = P[Math.max(0, s.i - 2)], b = P[Math.min(P.length - 1, s.i + 2)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+    const dir = t.out ? 1 : -1; t.ux = (b[0] - a[0]) / l * dir; t.uy = (b[1] - a[1]) / l * dir;
+    t.x = x; t.y = y; t.tail = null; t.hub = false;
+    const h = t.stopped && Object.keys(M.hubs).find(k => Math.hypot(M.hubs[k][0] - x, M.hubs[k][1] - y) < 22);
+    if (h) {                                   // trains waiting at a terminal line up beside it
+      const i = q[h]++; t.hub = true;
+      t.x = M.hubs[h][0] + 23 + (i % 4) * 46; t.y = M.hubs[h][1] + 21 + Math.floor(i / 4) * 15;
+    } else {
+      const clear = o => !nameBoxes.some(b => x - t.uy * o > b.x - 5 && x - t.uy * o < b.x + b.width + 5 && y + t.ux * o > b.y - 3 && y + t.ux * o < b.y + b.height + 3);
+      const side = clear(11) || !clear(-11) ? 1 : -1;
+      for (let n = 1; n < 8 && used.some(u => Math.hypot(u.x - t.x, u.y - t.y) < 10); n++) {
+        const o = (n % 2 ? side : -side) * Math.ceil(n / 2) * 11; t.x = x - t.uy * o; t.y = y + t.ux * o;
+      }
+      if (!t.stopped && t.x === x) {
+        t.tail = []; for (let j = 0; j <= 18; j++) { const p = P[s.i - dir * j]; if (!p) break; t.tail.push([p[0] - x, p[1] - y]); }
+      }
+    }
+    used.push(t);
+  }
+  const boxes = nameBoxes.map(b => [b.x, b.y, b.x + b.width, b.y + b.height]);
+  for (const t of list) boxes.push([t.x - 7, t.y - 7, t.x + 7, t.y + 7]);
+  for (const t of list) {
+    const w = t.num.length * 6.4;
+    if (t.hub) { t.lx = 8; t.ly = 4; continue; }
+    let best = null;
+    for (const r of [10, 16, 24]) for (const [i, g] of [0, 180, -90, 90, -40, 40, -140, 140].entries()) {
+      const c = Math.cos(g * Math.PI / 180), s = Math.sin(g * Math.PI / 180);
+      const lx = c * r - (c < -.1 ? w : c > .1 ? 0 : w / 2), ly = s * r + 4 + (s > .9 ? 3 : 0);
+      const B = [t.x + lx - 1, t.y + ly - 9, t.x + lx + w + 1, t.y + ly + 2];
+      let cost = (r - 10) * 2.2 + i * .5;
+      for (const b of boxes) cost += Math.max(0, Math.min(B[2], b[2]) - Math.max(B[0], b[0])) * Math.max(0, Math.min(B[3], b[3]) - Math.max(B[1], b[1]));
+      if (t.tail) for (const p of t.tail) if (t.x + p[0] > B[0] && t.x + p[0] < B[2] && t.y + p[1] > B[1] && t.y + p[1] < B[3]) cost += 6;
+      if (B[0] < 6 || B[2] > 1074) cost += 500;
+      if (!best || cost < best.cost) best = { cost, lx, ly, B };
+    }
+    t.lx = best.lx; t.ly = best.ly; boxes.push(best.B);
+  }
+}
+
+function draw(list) {
+  const seen = new Set();
+  for (const t of list) {
+    seen.add(t.id);
+    let g = live.get(t.id)?.g; const old = live.get(t.id);
+    if (!g) {
+      g = el('g', { tabindex: 0, role: 'button' }, $('#trains'));
+      const pick = () => { picked = picked === t.id ? null : t.id; detail(); };
+      g.addEventListener('click', e => { e.stopPropagation(); pick(); });
+      g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+    }
+    const jump = !old || Math.hypot(old.x - t.x, old.y - t.y) > 40;
+    g.setAttribute('class', 'train ' + (t.out ? 'out' : 'in') + (jump ? ' jump' : ''));
+    g.setAttribute('aria-label', `Train ${t.num} to ${t.dest}`);
+    g.style.transform = `translate(${t.x.toFixed(2)}px,${t.y.toFixed(2)}px)`;
+    g.replaceChildren();
+    el('circle', { r: 16, fill: 'transparent' }, g);
+    if (!t.hub) el('circle', { r: t.stopped ? 12 : 17, fill: `url(#halo${t.out ? 'Out' : 'In'})` }, g);
+    if (t.tail) for (const n of [19, 13, 7]) el('path', { class: 'tail', d: 'M' + t.tail.slice(0, n).map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') }, g);
+    if (t.stopped) el('circle', { class: 'lamp', r: t.hub ? 4.4 : 5.2 }, g);
+    else el('rect', { class: 'lamp', x: -8, y: -4.4, width: 16, height: 8.8, rx: 4.4, transform: `rotate(${(Math.atan2(t.uy, t.ux) * 180 / Math.PI).toFixed(1)})` }, g);
+    el('circle', { class: 'pick', r: 11 }, g);
+    el('text', { x: t.lx.toFixed(1), y: t.ly.toFixed(1) }, g).textContent = t.num;
+    t.g = g; live.set(t.id, t);
+  }
+  for (const [id, t] of live) if (!seen.has(id)) { t.g.remove(); live.delete(id); if (picked === id) picked = null; }
+}
+
+function detail() {
+  for (const [id, t] of live) t.g.classList.toggle('on', id === picked);
+  const t = live.get(picked), set = (a, b, c, d) => { $('#dNum').textContent = a; $('#d1').textContent = b; $('#d2').textContent = c; $('#d3').textContent = d; };
+  if (!t) return set('', live.size ? 'Tap a train for details' : '', '', '');
+  set('Train ' + t.num, 'To ' + t.dest, t.stop ? ({ STOPPED_AT: 'At ', INCOMING_AT: 'Arriving at ' }[t.status] || 'Next stop ') + t.stop : '',
+    t.stopped || t.speed == null ? '' : Math.round(t.speed * 2.23694) + ' mph');
+}
+
+const clock = ms => new Date(ms).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', second: '2-digit', timeZone: 'America/New_York' });
+async function tick() {
+  clearTimeout(timer); let wait = EVERY;
+  if (!document.hidden) try {
+    const r = await fetch(URL_, { signal: AbortSignal.timeout(10000) });
+    if (!r.ok) throw Object.assign(new Error(), { code: r.status });
+    const j = await r.json(), inc = new Map((j.included || []).map(i => [i.type + i.id, i.attributes]));
+    const list = j.data.filter(v => v.attributes.latitude && v.attributes.longitude).map(v => {
+      const a = v.attributes, R = v.relationships, trip = inc.get('trip' + R.trip?.data?.id) || {}, stop = inc.get('stop' + R.stop?.data?.id) || {};
+      return { id: v.id, route: R.route?.data?.id, lat: a.latitude, lon: a.longitude, out: a.direction_id === 0, status: a.current_status,
+        stopped: a.current_status === 'STOPPED_AT', speed: a.speed, num: trip.name || a.label || v.id, dest: trip.headsign || 'unknown', stop: stop.name };
+    }).sort((a, b) => a.id < b.id ? -1 : 1);
+    place(list); draw(list); detail(); last = Date.now(); failed = 0;
+    $('#status').textContent = `${list.length} train${list.length === 1 ? '' : 's'} at ${clock(last)}`;
+  } catch (e) {
+    failed++; wait = e.code === 429 ? 20000 : Math.min(30000, EVERY * failed);
+    $('#status').textContent = (last ? `Last update ${clock(last)}. ` : '') + (e.code === 429 ? 'MBTA limit reached, retrying shortly' : 'Can’t reach the MBTA, retrying');
+  }
+  timer = setTimeout(tick, wait);
+}
+root.addEventListener('click', () => { picked = null; detail(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > EVERY) tick(); });
+tick();
+})();
+]]></script>
+</svg>
