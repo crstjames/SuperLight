@@ -1,0 +1,1245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2640 2640" role="img" aria-label="Live wheel of transit connections in eastern Massachusetts and Rhode Island">
+<title>Transit connection wheel, live</title>
+<style><![CDATA[
+svg{background:#1c0b28;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+text{fill:#cdb9dc}
+#bus path{fill:none;stroke-width:2.2;stroke-opacity:.2;stroke-linecap:round;cursor:pointer}
+#rim path{fill:none;stroke-width:15;stroke-linecap:round}#miles path{stroke-width:5;stroke-opacity:.5}
+#xfer path{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:3 9;stroke-linecap:round;stroke-opacity:.9}
+#st g{cursor:pointer;outline:none}#st circle{fill:#fff;stroke:#1c0b28;stroke-width:1.6}#st .hit{fill:transparent;stroke:none}
+#st text{font-size:14px;fill:#dccdea}#st .big{font-size:16px;font-weight:700;fill:#fff}#st .dup text{fill:#8d74a0;font-size:12px}#st .dup circle:not(.hit){fill:#1c0b28;stroke:#fff;stroke-width:1.5}
+#ln text{font-size:19px;font-weight:700}
+.foc #bus path{stroke-opacity:.035}.foc #bus .hi{stroke-opacity:.95;stroke-width:4}
+.foc #st g{opacity:.34}.foc #st .hi{opacity:1}.foc #st .hi text{font-weight:700;fill:#fff}.foc #st .me text{font-size:23px}.foc #st .me circle:not(.hit){r:9px}
+.foc .bus{opacity:.12}.foc .bus.hi,.foc .bus.on{opacity:1}
+.v{transition:transform 1.2s linear;cursor:pointer;outline:none}.v.jump{transition:none}.hit{fill:transparent}
+.bus .d{stroke:#1c0b28;stroke-width:1.6}.bus.past .d{fill-opacity:.12;stroke:currentColor;stroke-width:2}.bus text{display:none;font-size:8px;font-weight:700;text-anchor:middle;fill:#1c0b28}
+.near .bus text,.foc .bus.hi text{display:inline}.near .bus .d,.foc .bus.hi .d{r:8.6px}.near .bus.past .d,.foc .bus.past.hi .d{fill-opacity:1;stroke:#fff}
+.sub rect{fill:#fff;stroke:#1c0b28;stroke-width:1.8}
+.train rect,.train .dot{fill:currentColor;stroke:#1c0b28;stroke-width:2}.train{color:#ffc94d}.train.out{color:#a6f0ff}
+.train text{fill:currentColor;font-size:14px;font-weight:700;paint-order:stroke;stroke:#1c0b28;stroke-width:4px;stroke-linejoin:round}
+.pick{fill:none}.v.on .pick,.v:focus-visible .pick{stroke:#fff;stroke-width:2.6}
+#h1{font-size:70px;font-weight:700;fill:#fff;letter-spacing:-2px}.s1{font-size:26px;fill:#e4d5ee}.s2{font-size:20px;fill:#b79fc8}
+#dT{font-size:44px;font-weight:700;fill:#fff;letter-spacing:-.8px}
+.k{font-size:19px;fill:#e4d5ee}.b{font-weight:700;fill:#fff}.ag{cursor:pointer}.ag:focus-visible,.ag.on{outline:2px solid #fff;outline-offset:5px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){.v{transition:none}}
+]]></style>
+<defs><radialGradient id="ground" gradientUnits="userSpaceOnUse" cx="1320" cy="1320" r="1750"><stop offset="0" stop-color="#46205d"/><stop offset=".42" stop-color="#2d133e"/><stop offset="1" stop-color="#1c0b28"/></radialGradient></defs>
+<rect x="-6000" y="-6000" width="14640" height="14640" fill="url(#ground)"/>
+<g id="bus">
+<path data-r="MBTA:708" data-n="CT3" data-l="Beth Israel Deaconess Hospital - Andrew Station" stroke="#ffd257" d="M527.8 1799.4Q851.9 1763.2 798 2084.8M798 2084.8Q1324.9 1357.3 2023.3 1922.3M2023.3 1922.3Q2026.1 1904 2043.6 1897.9M2043.6 1897.9Q2050.2 1893 2053.4 1885.4M2053.4 1885.4Q1882.5 1573 2229.6 1493.6"/>
+<path data-r="MBTA:1" data-n="1" data-l="Harvard Square - Nubian Station" stroke="#ffd257" d="M2012.9 1934.3Q2019.8 1929.8 2023.3 1922.3M2023.3 1922.3Q2026.1 1904 2043.6 1897.9M2043.6 1897.9Q2050.2 1893 2053.4 1885.4M2053.4 1885.4Q2036 1891.8 2033.5 1910.2M2033.5 1910.2Q1325.6 1357.2 811.2 2093.7M811.2 2093.7Q855 1783.5 544.7 1826.3M544.7 1826.3Q1329.5 1356.4 2243.8 1383.4M2243.8 1383.4Q2246.5 1375.6 2244.8 1367.5"/>
+<path data-r="MBTA:4" data-n="4" data-l="North Station - Design Center" stroke="#ffd257" d="M1919.7 614.4Q1915 607.6 1907.5 604.2M1907.5 604.2Q1528.7 1240.3 2235 1462.3M2235 1462.3Q1382.4 1287.9 1735.6 492.5M1735.6 492.5Q1353.6 1336.8 907.5 2149.1"/>
+<path data-r="MBTA:7" data-n="7" data-l="City Point - Otis Street &amp; Summer Street" stroke="#ffd257" d="M1919.7 614.4Q1915 607.6 1907.5 604.2M1907.5 604.2Q1528.7 1240.3 2235 1462.3M2235 1462.3Q2238.3 1454.8 2237.3 1446.6"/>
+<path data-r="MBTA:8" data-n="8" data-l="Harbor Point - Kenmore Station" stroke="#ffd257" d="M449 1634.4Q732.3 1374.9 405.8 1172.4M405.8 1172.4Q654.3 1091.2 508.3 874.4M508.3 874.4Q955.4 1288.4 443.8 1619.4M443.8 1619.4Q589.1 1653.6 519.6 1785.7M519.6 1785.7Q521.8 1793.7 527.8 1799.4M527.8 1799.4Q851.9 1763.2 798 2084.8M798 2084.8Q1324.6 1357.3 2012.9 1934.3M2012.9 1934.3Q2019.8 1929.8 2023.3 1922.3M2023.3 1922.3Q2030.1 1917.7 2033.5 1910.2M2033.5 1910.2Q2040.3 1905.4 2043.6 1897.9M2043.6 1897.9Q2050.2 1893 2053.4 1885.4M2053.4 1885.4Q2059.9 1880.4 2063 1872.7M2063 1872.7Q2069.4 1867.6 2072.3 1859.9M2072.3 1859.9Q1944.9 1854.6 1969.9 1979.6M1969.9 1979.6Q1789.4 1576 2226.5 1509.2"/>
+<path data-r="MBTA:9" data-n="9" data-l="City Point - Copley Square" stroke="#ffd257" d="M562.5 1852.6Q565.3 1860.3 571.7 1865.5M571.7 1865.5Q1320.8 1357.6 2090.4 1833.7M2090.4 1833.7Q2087.8 1841.5 2081.5 1846.9M2081.5 1846.9Q1912.7 1562.5 2232.4 1478"/>
+<path data-r="MBTA:10" data-n="10" data-l="City Point - Arlington Station" stroke="#ffd257" d="M571.7 1865.5Q565.3 1860.3 562.5 1852.6M562.5 1852.6Q858.9 1803.8 824.5 2102.3M824.5 2102.3Q1327.2 1356.9 2072.3 1859.9M2072.3 1859.9Q2069.4 1867.6 2063 1872.7M2063 1872.7Q1949.2 1867.7 1969.9 1979.6M1969.9 1979.6Q1781.1 1566.4 2229.6 1493.6"/>
+<path data-r="MBTA:11" data-n="11" data-l="City Point - Chauncy Street &amp; Summer Street" stroke="#ffd257" d="M2237.3 1446.6Q2238.3 1454.8 2235 1462.3M2235 1462.3Q2235.9 1470.5 2232.4 1478"/>
+<path data-r="MBTA:14" data-n="14" data-l="Roslindale Square - Heath Street" stroke="#ffd257" d="M1146.6 2229.6Q1393 1534.1 2012.9 1934.3M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q777.2 2072.9 772.1 2066.5M772.1 2066.5Q865.1 1688.5 476 1701M476 1701Q477.4 1709.2 482.7 1715.5"/>
+<path data-r="MBTA:15" data-n="15" data-l="Fields Corner Station - Ruggles Station" stroke="#ffd257" d="M2219.4 1540.2Q1792.9 1593.9 1958.5 1990.7M1958.5 1990.7Q1954.3 1932.2 2012.9 1934.3M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:16" data-n="16" data-l="Forest Hills Station - Andrew Station or Harbor Point" stroke="#ffd257" d="M734.4 2037.3Q1321.1 1357.6 1946.9 2001.5M1946.9 2001.5Q1756.1 1562.7 2229.6 1493.6"/>
+<path data-r="MBTA:17" data-n="17" data-l="Fields Corner Station - Andrew Station" stroke="#ffd257" d="M2219.4 1540.2Q2203.8 1512.4 2229.6 1493.6"/>
+<path data-r="MBTA:18" data-n="18" data-l="Ashmont Station - Andrew Station" stroke="#ffd257" d="M2229.6 1493.6Q2217 1507.2 2223.1 1524.7M2223.1 1524.7Q2223.4 1532.9 2219.4 1540.2M2219.4 1540.2Q2219.6 1548.4 2215.5 1555.6M2215.5 1555.6Q2215.6 1563.8 2211.4 1570.9"/>
+<path data-r="MBTA:19" data-n="19" data-l="Fields Corner Station - Kenmore or Ruggles Station" stroke="#ffd257" d="M2219.4 1540.2Q1780.3 1591.9 1946.9 2001.5M1946.9 2001.5Q1940.6 1929.3 2012.9 1934.3M2012.9 1934.3Q2019.8 1929.8 2023.3 1922.3M2023.3 1922.3Q1324.9 1357.3 798 2084.8M798 2084.8Q851.9 1763.2 527.8 1799.4M527.8 1799.4Q602.7 1654.8 443.8 1619.4M443.8 1619.4Q955.4 1288.4 508.3 874.4M508.3 874.4Q654.3 1091.2 405.8 1172.4M405.8 1172.4Q732.3 1374.9 449 1634.4"/>
+<path data-r="MBTA:21" data-n="21" data-l="Ashmont Station - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1320.5 1357.6 1923.1 2022.6M1923.1 2022.6Q1770.7 1607.6 2211.4 1570.9"/>
+<path data-r="MBTA:22" data-n="22" data-l="Ashmont Station - Ruggles Station via Talbot Avenue" stroke="#ffd257" d="M2211.4 1570.9Q1783.2 1610 1935.1 2012.2M1935.1 2012.2Q1321.8 1357.6 772.1 2066.5M772.1 2066.5Q777.2 2072.9 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:23" data-n="23" data-l="Ashmont Station - Ruggles Station via Washington Street" stroke="#ffd257" d="M2211.4 1570.9Q1795.8 1612.2 1946.9 2001.5M1946.9 2001.5Q1940.6 1929.3 2012.9 1934.3M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:24" data-n="24" data-l="Wakefield Avenue &amp; Truman Parkway - Ashmont Station" stroke="#ffd257" d="M2211.4 1570.9Q2160 1593.9 2187.9 1642.8M2187.9 1642.8Q2187.1 1651 2182.2 1657.7M2182.2 1657.7Q2153.4 1671.4 2163.7 1701.6M2163.7 1701.6Q1805.5 1697 1898.7 2042.9"/>
+<path data-r="MBTA:26" data-n="26" data-l="Ashmont Station - Norfolk Street Loop" stroke="#ffd257" d="M2211.4 1570.9L2186.3 1563.8"/>
+<path data-r="MBTA:28" data-n="28" data-l="Mattapan Station - Ruggles Station" stroke="#ffd257" d="M2163.7 1701.6Q1818.2 1700 1911 2032.9M1911 2032.9Q1900 1919.6 2012.9 1934.3M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:29" data-n="29" data-l="Mattapan Station - Jackson Square Station" stroke="#ffd257" d="M2163.7 1701.6Q1818.2 1700 1911 2032.9M1911 2032.9Q1321.1 1357.6 772.1 2066.5"/>
+<path data-r="MBTA:30" data-n="30" data-l="Mattapan Station - Forest Hills Station via Cummins Highway and Roslindale Square" stroke="#ffd257" d="M734.4 2037.3Q1067.5 1861.3 1146.6 2229.6M1146.6 2229.6Q1402.8 1641.5 1911 2032.9M1911 2032.9Q1818.2 1700 2163.7 1701.6"/>
+<path data-r="MBTA:31" data-n="31" data-l="Mattapan Station - Forest Hills Station via Morton Street" stroke="#ffd257" d="M734.4 2037.3Q1320.1 1357.6 1911 2032.9M1911 2032.9Q1818.2 1700 2163.7 1701.6"/>
+<path data-r="MBTA:32" data-n="32" data-l="Wolcott Square - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1313.1 1414.9 1795.2 2114.7M1795.2 2114.7Q1803.3 2028.8 1886.2 2052.7"/>
+<path data-r="MBTA:33" data-n="33" data-l="River Street &amp; Milton Street - Mattapan Station" stroke="#ffd257" d="M2163.7 1701.6Q1708.7 1666.6 1795.2 2114.7M1795.2 2114.7Q1803.3 2028.8 1886.2 2052.7"/>
+<path data-r="MBTA:34" data-n="34" data-l="Dedham Mall - Forest Hills Station" stroke="#ffd257" d="M1146.6 2229.6Q1067.5 1861.3 734.4 2037.3"/>
+<path data-r="MBTA:34E" data-n="34E" data-l="Walpole Center - Forest Hills Station" stroke="#ffd257" d="M1379 2244.1Q1387.1 2245.7 1394.9 2243M1394.9 2243Q1279.5 2073 1146.6 2229.6M1146.6 2229.6Q1067.5 1861.3 734.4 2037.3"/>
+<path data-r="MBTA:35" data-n="35" data-l="Dedham Mall or Stimson Street - Forest Hills Station" stroke="#ffd257" d="M1100.1 2219.5Q1107.3 2223.5 1115.5 2223.1M1115.5 2223.1Q1122.8 2227 1131.1 2226.5M1131.1 2226.5Q1138.4 2230.2 1146.6 2229.6M1146.6 2229.6Q1067.5 1861.3 734.4 2037.3"/>
+<path data-r="MBTA:36" data-n="36" data-l="Millennium Park or VA Hospital - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1067.5 1861.3 1146.6 2229.6M1146.6 2229.6Q1138.4 2230.2 1131.1 2226.5M1131.1 2226.5Q1122.8 2227 1115.5 2223.1M1115.5 2223.1Q1107.3 2223.5 1100.1 2219.5"/>
+<path data-r="MBTA:37" data-n="37" data-l="Baker Street &amp; Vermont Street - Forest Hills Station" stroke="#ffd257" d="M1100.1 2219.5Q1107.3 2223.5 1115.5 2223.1M1115.5 2223.1Q1122.8 2227 1131.1 2226.5M1131.1 2226.5Q1138.4 2230.2 1146.6 2229.6M1146.6 2229.6Q1067.5 1861.3 734.4 2037.3"/>
+<path data-r="MBTA:38" data-n="38" data-l="Wren Street - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1057.8 1869.8 1131.1 2226.5"/>
+<path data-r="MBTA:39" data-n="39" data-l="Forest Hills Station - Back Bay Station" stroke="#ffd257" d="M824.5 2102.3Q855 1816.4 571.7 1865.5M571.7 1865.5Q565.3 1860.3 562.5 1852.6M562.5 1852.6Q556.2 1847.3 553.5 1839.5M553.5 1839.5Q547.2 1834.1 544.7 1826.3M544.7 1826.3Q855 1783.5 811.2 2093.7M811.2 2093.7Q859.5 1771.2 536.1 1812.9M536.1 1812.9Q530.1 1807.3 527.8 1799.4M527.8 1799.4Q521.8 1793.7 519.6 1785.7M519.6 1785.7Q520.2 1767.2 504.1 1758M504.1 1758Q506 1766 511.8 1771.9M511.8 1771.9Q512.7 1753.4 496.7 1744M496.7 1744Q491.2 1737.8 489.6 1729.8M489.6 1729.8Q484.2 1723.6 482.7 1715.5M482.7 1715.5Q477.4 1709.2 476 1701M476 1701Q827.6 1698.3 734.4 2037.3"/>
+<path data-r="MBTA:40" data-n="40" data-l="Georgetowne - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1067.5 1861.3 1146.6 2229.6"/>
+<path data-r="MBTA:41" data-n="41" data-l="Centre Street &amp; Eliot Street - JFK/UMass Station" stroke="#ffd257" d="M772.1 2066.5Q777.2 2072.9 784.9 2075.8M784.9 2075.8Q1324.3 1357.4 2012.9 1934.3M2012.9 1934.3Q1954.3 1932.2 1958.5 1990.7M1958.5 1990.7Q1776.8 1574.2 2226.5 1509.2"/>
+<path data-r="MBTA:42" data-n="42" data-l="Forest Hills Station - Nubian Station" stroke="#ffd257" d="M734.4 2037.3Q739.2 2044 746.8 2047.2M746.8 2047.2Q1323.3 1357.5 2012.9 1934.3"/>
+<path data-r="MBTA:43" data-n="43" data-l="Ruggles Station - Park Street Station" stroke="#ffd257" d="M798 2084.8Q826.2 1838.1 581.2 1878.3M581.2 1878.3Q1329.8 1356.3 2239.3 1430.8M2239.3 1430.8Q2240.5 1439 2237.3 1446.6"/>
+<path data-r="MBTA:44" data-n="44" data-l="Jackson Square Station - Ruggles Station" stroke="#ffd257" d="M772.1 2066.5Q1324 1357.4 2012.9 1934.3M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:45" data-n="45" data-l="Franklin Park - Ruggles Station" stroke="#ffd257" d="M2012.9 1934.3Q1324.3 1357.4 784.9 2075.8M784.9 2075.8Q790.2 2082.1 798 2084.8"/>
+<path data-r="MBTA:47" data-n="47" data-l="Central Square, Cambridge - Broadway Station" stroke="#ffd257" d="M2232.4 1478Q1886.7 1563.3 2063 1872.7M2063 1872.7Q2059.9 1880.4 2053.4 1885.4M2053.4 1885.4Q2050.2 1893 2043.6 1897.9M2043.6 1897.9Q2040.3 1905.4 2033.5 1910.2M2033.5 1910.2Q2030.1 1917.7 2023.3 1922.3M2023.3 1922.3Q2019.8 1929.8 2012.9 1934.3M2012.9 1934.3Q1324.6 1357.3 798 2084.8M798 2084.8Q851.9 1763.2 527.8 1799.4M527.8 1799.4Q602.7 1654.8 443.8 1619.4M443.8 1619.4Q570.5 1474 396.7 1390.3M396.7 1390.3Q568 1275.4 411.4 1141.1M411.4 1141.1Q1324.9 1282.7 2243.8 1383.4"/>
+<path data-r="MBTA:50" data-n="50" data-l="Cleary Square - Forest Hills Station" stroke="#ffd257" d="M734.4 2037.3Q1067.5 1861.3 1146.6 2229.6M1146.6 2229.6Q1396.4 1751.1 1795.2 2114.7"/>
+<path data-r="MBTA:51" data-n="51" data-l="Reservoir Station - Forest Hills Station" stroke="#ffd257" d="M421.3 1543.3Q627.4 1365.4 399.9 1215.9M399.9 1215.9Q1289.7 1342.3 1146.6 2229.6M1146.6 2229.6Q1067.5 1861.3 734.4 2037.3"/>
+<path data-r="MBTA:52" data-n="52" data-l="Dedham Mall - Watertown Yard" stroke="#ffd257" d="M414.2 1512.3L439.6 1506.9"/>
+<path data-r="MBTA:55" data-n="55" data-l="West Fenway - Arlington Station" stroke="#ffd257" d="M571.7 1865.5Q565.3 1860.3 562.5 1852.6M562.5 1852.6Q858.9 1803.8 824.5 2102.3M824.5 2102.3Q863 1791.4 553.5 1839.5M553.5 1839.5Q635.7 1668.5 449 1634.4"/>
+<path data-r="MBTA:57" data-n="57" data-l="Watertown Yard - Kenmore Station" stroke="#ffd257" d="M425.8 1079.2Q421.7 1086.4 421.8 1094.6M421.8 1094.6Q417.9 1101.8 418.1 1110.1M418.1 1110.1Q414.2 1117.3 414.6 1125.6M414.6 1125.6Q410.9 1132.9 411.4 1141.1M411.4 1141.1Q407.8 1148.5 408.5 1156.7M408.5 1156.7Q405 1164.2 405.8 1172.4M405.8 1172.4Q654.3 1091.2 508.3 874.4M508.3 874.4Q966.9 1292.5 449 1634.4"/>
+<path data-r="MBTA:59" data-n="59" data-l="Needham Junction - Watertown Square" stroke="#ffd257" d="M1069.4 2211.4Q1061.1 2211.3 1054.1 2207M1054.1 2207Q1045.9 2206.7 1038.9 2202.3M1038.9 2202.3Q1169.9 1453.6 411 1496.7M411 1496.7Q889.4 1245.1 524 846.8"/>
+<path data-r="MBTA:60" data-n="60" data-l="Chestnut Hill - Kenmore Station" stroke="#ffd257" d="M429.5 1574Q429.7 1582.2 434 1589.2M434 1589.2Q550.8 1624.3 489.6 1729.8M489.6 1729.8Q491.2 1737.8 496.7 1744M496.7 1744Q548 1648.6 443.8 1619.4M443.8 1619.4Q955.4 1288.4 508.3 874.4M508.3 874.4Q654.3 1091.2 405.8 1172.4M405.8 1172.4Q732.3 1374.9 449 1634.4"/>
+<path data-r="MBTA:61" data-n="61" data-l="North Waltham - Waltham Center" stroke="#ffd257" d="M728.8 607.3L745.4 627.3"/>
+<path data-r="MBTA:62" data-n="62" data-l="Bedford VA Hospital - Alewife Station" stroke="#ffd257" d="M2246 1319.9L2220 1319.9"/>
+<path data-r="MBTA:64" data-n="64" data-l="Oak Square - Kendall/MIT Station" stroke="#ffd257" d="M2242.6 1399.2Q2245.4 1391.5 2243.8 1383.4M2243.8 1383.4Q1330.9 1284 516 860.5"/>
+<path data-r="MBTA:65" data-n="65" data-l="Brighton Center - Ruggles Station" stroke="#ffd257" d="M444.5 1018.5Q591.6 1181.5 394.9 1279.2M394.9 1279.2Q393.1 1271.2 395.7 1263.3M395.7 1263.3Q404.6 1279.6 394.3 1295.1M394.3 1295.1Q608.7 1415.9 434 1589.2M434 1589.2Q550.8 1624.3 489.6 1729.8M489.6 1729.8Q491.2 1737.8 496.7 1744M496.7 1744Q526.8 1754.6 519.6 1785.7M519.6 1785.7Q521.8 1793.7 527.8 1799.4M527.8 1799.4Q851.9 1763.2 798 2084.8"/>
+<path data-r="MBTA:66" data-n="66" data-l="Harvard Square - Nubian Station" stroke="#ffd257" d="M2244.8 1367.5Q1325.9 1282.9 425.8 1079.2M425.8 1079.2Q572.9 1224 394 1326.9M394 1326.9Q587 1431.7 434 1589.2M434 1589.2Q550.8 1624.3 489.6 1729.8M489.6 1729.8Q484.2 1723.6 482.7 1715.5M482.7 1715.5Q498.3 1725.5 496.7 1744M496.7 1744Q498.5 1752 504.1 1758M504.1 1758Q506 1766 511.8 1771.9M511.8 1771.9Q849.4 1743.1 784.9 2075.8M784.9 2075.8Q1324.3 1357.4 2012.9 1934.3"/>
+<path data-r="MBTA:67" data-n="67" data-l="Turkey Hill - Alewife Station" stroke="#ffd257" d="M2246 1319.9L2220 1319.9"/>
+<path data-r="MBTA:68" data-n="68" data-l="Harvard Square - Kendall/MIT Station" stroke="#ffd257" d="M2242.6 1399.2Q2234.2 1382.7 2244.8 1367.5"/>
+<path data-r="MBTA:69" data-n="69" data-l="Harvard Square - Lechmere Station" stroke="#ffd257" d="M642.5 1951.2Q1332.9 1355.3 2244.8 1367.5"/>
+<path data-r="MBTA:70" data-n="70" data-l="Market Place Drive or Waltham Center - University Park" stroke="#ffd257" d="M2243.8 1383.4Q1337.1 1286.5 728.8 607.3"/>
+<path data-r="MBTA:71" data-n="71" data-l="Watertown Square - Harvard Station" stroke="#ffd257" d="M2244.8 1367.5L2218.8 1366.2"/>
+<path data-r="MBTA:73" data-n="73" data-l="Waverley Square - Harvard Station" stroke="#ffd257" d="M2244.8 1367.5Q1336.6 1286.2 716.7 617.5"/>
+<path data-r="MBTA:74" data-n="74" data-l="Belmont Center - Harvard via Concord Avenue" stroke="#ffd257" d="M704.7 628Q1336.3 1286.1 2244.8 1367.5"/>
+<path data-r="MBTA:75" data-n="75" data-l="Belmont Center - Harvard via Huron Avenue" stroke="#ffd257" d="M704.7 628Q1336.3 1286.1 2244.8 1367.5"/>
+<path data-r="MBTA:76" data-n="76" data-l="Lincoln Lab - Alewife Station" stroke="#ffd257" d="M2246 1319.9L2220 1319.9"/>
+<path data-r="MBTA:77" data-n="77" data-l="Arlington Heights - Harvard Station" stroke="#ffd257" d="M2245.5 1351.7Q2247.3 1359.7 2244.8 1367.5"/>
+<path data-r="MBTA:78" data-n="78" data-l="Arlmont Village - Harvard Station" stroke="#ffd257" d="M2244.8 1367.5L2218.8 1366.2"/>
+<path data-r="MBTA:80" data-n="80" data-l="Arlington Center - Lechmere Station" stroke="#ffd257" d="M642.5 1951.2Q646.4 1958.5 653.4 1962.8M653.4 1962.8Q657.4 1970 664.5 1974.1M664.5 1974.1Q682.6 1978.3 687.4 1996.2M687.4 1996.2Q691.7 2003.2 699 2006.9M699 2006.9Q1282.9 1313.8 957.7 467.8"/>
+<path data-r="MBTA:83" data-n="83" data-l="Rindge Avenue - Central Square, Cambridge" stroke="#ffd257" d="M2245.5 1351.7Q2235.1 1367 2243.8 1383.4"/>
+<path data-r="MBTA:85" data-n="85" data-l="Assembly Row - Ruggles Station" stroke="#ffd257" d="M950.7 2169.2Q942.6 2168 936.2 2162.7M936.2 2162.7Q927.3 1875.4 653.4 1962.8M653.4 1962.8Q756.3 1682.8 458.9 1660.6M458.9 1660.6Q1325.5 1357.2 2242.6 1399.2M2242.6 1399.2Q1325.2 1282.8 411.4 1141.1M411.4 1141.1Q568 1275.4 396.7 1390.3M396.7 1390.3Q570.5 1474 443.8 1619.4M443.8 1619.4Q589.1 1653.6 519.6 1785.7M519.6 1785.7Q521.8 1793.7 527.8 1799.4M527.8 1799.4Q851.9 1763.2 798 2084.8"/>
+<path data-r="MBTA:86" data-n="86" data-l="Harvard Square - Reservoir Station" stroke="#ffd257" d="M421.3 1543.3Q627.4 1365.4 399.9 1215.9M399.9 1215.9Q589.7 1135.2 461.1 973.9M461.1 973.9Q462.1 965.7 467.2 959.2M467.2 959.2Q1328.4 1283.4 2244.8 1367.5"/>
+<path data-r="MBTA:87" data-n="87" data-l="Arlington Center - Lechmere Station" stroke="#ffd257" d="M2245.9 1335.8Q2247.8 1343.8 2245.5 1351.7M2245.5 1351.7Q1326.4 1357.1 458.9 1660.6M458.9 1660.6Q743.2 1684.3 642.5 1951.2"/>
+<path data-r="MBTA:88" data-n="88" data-l="Clarendon Hill - Lechmere Station" stroke="#ffd257" d="M2245.9 1335.8Q1334.1 1354.9 664.5 1974.1M664.5 1974.1Q657.4 1970 653.4 1962.8M653.4 1962.8Q646.4 1958.5 642.5 1951.2"/>
+<path data-r="MBTA:89" data-n="89" data-l="Clarendon Hill or Davis Station - Sullivan Square Station" stroke="#ffd257" d="M936.2 2162.7Q922 1914.8 687.4 1996.2M687.4 1996.2Q1334.7 1354.6 2245.9 1335.8"/>
+<path data-r="MBTA:90" data-n="90" data-l="Davis Station - Assembly Row" stroke="#ffd257" d="M2245.9 1335.8Q1334.1 1354.9 664.5 1974.1M664.5 1974.1Q925.3 1888.5 936.2 2162.7M936.2 2162.7Q942.6 2168 950.7 2169.2"/>
+<path data-r="MBTA:91" data-n="91" data-l="Sullivan Square Station - Central Square, Cambridge" stroke="#ffd257" d="M936.2 2162.7Q927.3 1875.4 653.4 1962.8M653.4 1962.8Q756.3 1682.8 458.9 1660.6M458.9 1660.6Q1325.8 1357.2 2243.8 1383.4"/>
+<path data-r="MBTA:92" data-n="92" data-l="Sullivan Square Station - Downtown via Main Street" stroke="#ffd257" d="M2237.3 1446.6Q1381.9 1286.8 1721.3 485.5M1721.3 485.5Q1715.1 480.1 1706.9 478.7M1706.9 478.7Q1286.2 1303.5 893.4 2141.9M893.4 2141.9Q899.5 2147.4 907.5 2149.1M907.5 2149.1Q926 2147.3 936.2 2162.7"/>
+<path data-r="MBTA:93" data-n="93" data-l="Sullivan Square Station - Downtown via Bunker Hill Street" stroke="#ffd257" d="M2237.3 1446.6Q1381.9 1286.8 1721.3 485.5M1721.3 485.5Q1715.1 480.1 1706.9 478.7M1706.9 478.7Q1286.2 1303.5 893.4 2141.9M893.4 2141.9Q899.5 2147.4 907.5 2149.1M907.5 2149.1Q926 2147.3 936.2 2162.7"/>
+<path data-r="MBTA:94" data-n="94" data-l="Medford Square - Davis Station" stroke="#ffd257" d="M957.7 467.8Q1282.9 1313.8 699 2006.9M699 2006.9Q1335 1354.5 2245.9 1335.8"/>
+<path data-r="MBTA:95" data-n="95" data-l="West Medford or Arlington Center - Sullivan Square Station" stroke="#ffd257" d="M936.2 2162.7Q1282.4 1319.5 957.7 467.8"/>
+<path data-r="MBTA:96" data-n="96" data-l="Medford Square - Harvard Station" stroke="#ffd257" d="M699 2006.9Q1335 1354.5 2245.9 1335.8M2245.9 1335.8Q2247.8 1343.8 2245.5 1351.7M2245.5 1351.7Q2247.3 1359.7 2244.8 1367.5"/>
+<path data-r="MBTA:97" data-n="97" data-l="Malden Center Station - Wellington Station" stroke="#ffd257" d="M980.1 2181.4Q971.9 2180.4 965.4 2175.4"/>
+<path data-r="MBTA:99" data-n="99" data-l="Woodland Road - Wellington Station" stroke="#ffd257" d="M965.4 2175.4Q971.9 2180.4 980.1 2181.4"/>
+<path data-r="MBTA:100" data-n="100" data-l="Elm Street - Wellington Station" stroke="#ffd257" d="M965.4 2175.4L975.3 2151.4"/>
+<path data-r="MBTA:101" data-n="101" data-l="Malden Center Station - Sullivan Square Station via Winter Hill" stroke="#ffd257" d="M980.1 2181.4Q966.4 2152.5 936.2 2162.7"/>
+<path data-r="MBTA:104" data-n="104" data-l="Malden Center Station - Airport Station" stroke="#ffd257" d="M980.1 2181.4Q1283.3 1311.9 1374.5 395.6M1374.5 395.6Q1500.6 911.2 1966.6 657.2M1966.6 657.2Q1948.5 653.2 1943.5 635.4M1943.5 635.4Q1769.8 688.9 1763.7 507.2"/>
+<path data-r="MBTA:105" data-n="105" data-l="Malden Center Station - Sullivan Square Station via Newland Street Housing" stroke="#ffd257" d="M936.2 2162.7Q966.4 2152.5 980.1 2181.4"/>
+<path data-r="MBTA:106" data-n="106" data-l="Lebanon Loop - Wellington Station" stroke="#ffd257" d="M980.1 2181.4Q971.9 2180.4 965.4 2175.4"/>
+<path data-r="MBTA:108" data-n="108" data-l="Linden Square - Wellington Station" stroke="#ffd257" d="M965.4 2175.4Q971.9 2180.4 980.1 2181.4"/>
+<path data-r="MBTA:109" data-n="109" data-l="Linden Square - Harvard Square via Sullivan" stroke="#ffd257" d="M936.2 2162.7Q927.3 1875.4 653.4 1962.8M653.4 1962.8Q756.3 1682.8 458.9 1660.6M458.9 1660.6Q1326.1 1357.1 2244.8 1367.5"/>
+<path data-r="MBTA:110" data-n="110" data-l="Wonderland Station - Wellington Station" stroke="#ffd257" d="M1844.9 557.1Q1839.5 550.9 1831.7 548.2M1831.7 548.2Q1353.2 1337.7 965.4 2175.4"/>
+<path data-r="MBTA:111" data-n="111" data-l="Woodlawn - Haymarket Station" stroke="#ffd257" d="M893.4 2141.9Q899.5 2147.4 907.5 2149.1M907.5 2149.1Q1350.7 1341.8 1966.6 657.2"/>
+<path data-r="MBTA:112" data-n="112" data-l="Wellington Station - Wood Island Station" stroke="#ffd257" d="M1777.6 515Q1782.1 683.2 1943.5 635.4M1943.5 635.4Q1948.5 653.2 1966.6 657.2M1966.6 657.2Q1500.6 911.2 1374.5 395.6M1374.5 395.6Q1283.4 1311.6 965.4 2175.4"/>
+<path data-r="MBTA:114" data-n="114" data-l="Market Basket - Maverick Station" stroke="#ffd257" d="M1374.5 395.6Q1500.6 911.2 1966.6 657.2M1966.6 657.2Q1754.3 721.6 1749.7 499.7"/>
+<path data-r="MBTA:116" data-n="116" data-l="Wonderland Station - Maverick Station" stroke="#ffd257" d="M1844.9 557.1Q1844.1 671 1955.2 646.2M1955.2 646.2Q1962.4 650.1 1966.6 657.2M1966.6 657.2Q1754.3 721.6 1749.7 499.7"/>
+<path data-r="MBTA:119" data-n="119" data-l="Northgate Shopping Center - Beachmont Station" stroke="#ffd257" d="M1818.4 539.6L1804.4 561.5"/>
+<path data-r="MBTA:120" data-n="120" data-l="Orient Heights Station - Jeffries Point" stroke="#ffd257" d="M1749.7 499.7Q1759.1 515.7 1777.6 515M1777.6 515Q1785.6 517.1 1791.3 522.9M1791.3 522.9Q1799.3 525.2 1804.9 531.1"/>
+<path data-r="MBTA:121" data-n="121" data-l="Wood Island Station - Maverick Station" stroke="#ffd257" d="M1777.6 515Q1759.1 515.7 1749.7 499.7"/>
+<path data-r="MBTA:131" data-n="131" data-l="Melrose Highlands - Malden Center Station" stroke="#ffd257" d="M980.1 2181.4Q986.7 2186.2 994.9 2187.1M994.9 2187.1Q1282.5 1317 1138.5 412M1138.5 412Q1155.8 418.5 1169.8 406.3"/>
+<path data-r="MBTA:132" data-n="132" data-l="Redstone Shopping Center - Malden Center Station" stroke="#ffd257" d="M1138.5 412Q1282.5 1317 994.9 2187.1M994.9 2187.1Q986.7 2186.2 980.1 2181.4"/>
+<path data-r="MBTA:134" data-n="134" data-l="North Woburn - Wellington Station" stroke="#ffd257" d="M965.4 2175.4Q1282.4 1319.5 987.1 455.9"/>
+<path data-r="MBTA:137" data-n="137" data-l="Reading Depot - Malden Center Station" stroke="#ffd257" d="M980.1 2181.4Q986.7 2186.2 994.9 2187.1M994.9 2187.1Q1282.5 1317 1138.5 412M1138.5 412Q1165.6 428.8 1185.4 403.8M1185.4 403.8Q1202.4 411.3 1217 399.8"/>
+<path data-r="MBTA:171" data-n="171" data-l="Logan Airport Terminals - Nubian Station" stroke="#ffd257" d="M2012.9 1934.3Q2019.8 1929.8 2023.3 1922.3M2023.3 1922.3Q1843.8 1572 2229.6 1493.6M2229.6 1493.6Q1383.5 1290 1763.7 507.2"/>
+<path data-r="MBTA:201" data-n="201" data-l="Fields Corner Loop via Neponset Avenue" stroke="#ffd257" d="M2219.4 1540.2L2194.2 1534"/>
+<path data-r="MBTA:202" data-n="202" data-l="Fields Corner Loop via Adams Street" stroke="#ffd257" d="M2219.4 1540.2L2194.2 1534"/>
+<path data-r="MBTA:210" data-n="210" data-l="Quincy Center Station - Fields Corner Station" stroke="#ffd257" d="M2219.4 1540.2Q2050.9 1591.8 2144.7 1741.1M2144.7 1741.1Q2128.8 1750.6 2129.8 1769.2"/>
+<path data-r="MBTA:211" data-n="211" data-l="Quincy Center Station - Squantum" stroke="#ffd257" d="M2144.7 1741.1Q2143 1749.2 2137.4 1755.2M2137.4 1755.2Q2135.5 1763.2 2129.8 1769.2"/>
+<path data-r="MBTA:215" data-n="215" data-l="Quincy Center Station - Ashmont Station via West Quincy" stroke="#ffd257" d="M2211.4 1570.9Q2187.3 1586.4 2198.5 1612.8M2198.5 1612.8Q2063.8 1646.9 2129.8 1769.2"/>
+<path data-r="MBTA:216" data-n="216" data-l="Houghs Neck - Quincy Center Station via Germantown" stroke="#ffd257" d="M2129.8 1769.2L2107 1756.5"/>
+<path data-r="MBTA:217" data-n="217" data-l="Quincy Center Station - Ashmont Station" stroke="#ffd257" d="M2129.8 1769.2Q2128.8 1750.6 2144.7 1741.1M2144.7 1741.1Q2107.2 1666 2187.9 1642.8M2187.9 1642.8Q2160 1593.9 2211.4 1570.9"/>
+<path data-r="MBTA:220" data-n="220" data-l="Hingham Depot - Quincy Center Station" stroke="#ffd257" d="M2129.8 1769.2L2107 1756.5"/>
+<path data-r="MBTA:222" data-n="222" data-l="Lovell Corners - Quincy Center Station" stroke="#ffd257" d="M2129.8 1769.2L2107 1756.5"/>
+<path data-r="MBTA:225" data-n="225" data-l="Weymouth Landing - Quincy Center Station" stroke="#ffd257" d="M2129.8 1769.2Q1441.2 1309.5 2040.7 738.6"/>
+<path data-r="MBTA:226" data-n="226" data-l="Columbian Square - Braintree Station" stroke="#ffd257" d="M2040.7 738.6Q1417.7 1313.2 2113.9 1796.7"/>
+<path data-r="MBTA:230" data-n="230" data-l="Montello Station - Quincy Center Station" stroke="#ffd257" d="M2129.8 1769.2Q2127.8 1777.1 2122 1783M2122 1783Q2119.8 1790.9 2113.9 1796.7M2113.9 1796.7Q1719.6 1381.6 2220.5 1104.3"/>
+<path data-r="MBTA:236" data-n="236" data-l="South Shore Plaza - Quincy Center Station" stroke="#ffd257" d="M2113.9 1796.7Q2113.6 1778.1 2129.8 1769.2"/>
+<path data-r="MBTA:238" data-n="238" data-l="Holbrook/Randolph Station - Quincy Center Station" stroke="#ffd257" d="M2129.8 1769.2Q2127.8 1777.1 2122 1783M2122 1783Q1720.6 1374.7 2216.7 1088.9"/>
+<path data-r="MBTA:240" data-n="240" data-l="Avon Square - Ashmont Station" stroke="#ffd257" d="M2211.4 1570.9Q2160 1593.9 2187.9 1642.8M2187.9 1642.8Q2187.1 1651 2182.2 1657.7"/>
+<path data-r="MBTA:245" data-n="245" data-l="Quincy Center Station - Mattapan Station" stroke="#ffd257" d="M2163.7 1701.6Q2109.5 1716.7 2129.8 1769.2"/>
+<path data-r="MBTA:350" data-n="350" data-l="North Burlington - Alewife Station" stroke="#ffd257" d="M2246 1319.9L2220 1319.9"/>
+<path data-r="MBTA:354" data-n="354" data-l="North Burlington - State Street, Boston" stroke="#ffd257" d="M1721.3 485.5Q1715.1 480.1 1706.9 478.7M1706.9 478.7Q1700.6 473.5 1692.5 472.2M1692.5 472.2Q1286.1 1303.8 893.4 2141.9"/>
+<path data-r="MBTA:411" data-n="411" data-l="Kennedy Drive or Jack Satter House - Malden Center Station" stroke="#ffd257" d="M980.1 2181.4Q1353.3 1337.4 1831.7 548.2M1831.7 548.2Q1839.5 550.9 1844.9 557.1"/>
+<path data-r="MBTA:424" data-n="424" data-l="Eastern Avenue &amp; Essex Street - Wonderland Station" stroke="#ffd257" d="M1844.9 557.1L1830.1 578.5"/>
+<path data-r="MBTA:426" data-n="426" data-l="Central Square, Lynn - Haymarket or Wonderland Station" stroke="#ffd257" d="M893.4 2141.9Q1286.2 1303.5 1706.9 478.7"/>
+<path data-r="MBTA:428" data-n="428" data-l="Oaklandvale - Haymarket Station" stroke="#ffd257" d="M907.5 2149.1Q899.5 2147.4 893.4 2141.9M893.4 2141.9Q1286.2 1303.5 1706.9 478.7"/>
+<path data-r="MBTA:430" data-n="430" data-l="Saugus Center - Malden Center Station" stroke="#ffd257" d="M980.1 2181.4L989.6 2157.2"/>
+<path data-r="MBTA:436" data-n="436" data-l="Liberty Tree Mall - Central Square, Lynn via Goodwin Circle" stroke="#ffd257" d="M1406.2 398L1403.8 423.9"/>
+<path data-r="MBTA:439" data-n="439" data-l="Nahant - Wonderland Station" stroke="#ffd257" d="M1844.9 557.1L1830.1 578.5"/>
+<path data-r="MBTA:441" data-n="441" data-l="Marblehead - Wonderland Station via Paradise Road" stroke="#ffd257" d="M1406.2 398Q1520.6 767 1844.9 557.1"/>
+<path data-r="MBTA:442" data-n="442" data-l="Marblehead - Wonderland Station via Humphrey Street" stroke="#ffd257" d="M1844.9 557.1Q1520.6 767 1406.2 398"/>
+<path data-r="MBTA:450" data-n="450" data-l="Salem Depot - Wonderland or Haymarket Station" stroke="#ffd257" d="M893.4 2141.9Q1286.2 1303.5 1706.9 478.7M1706.9 478.7Q1521.4 617.9 1437.8 401.5"/>
+<path data-r="MBTA:451" data-n="451" data-l="North Beverly Station - Salem Depot" stroke="#ffd257" d="M1469.2 406.1Q1452.1 413.3 1437.8 401.5"/>
+<path data-r="MBTA:455" data-n="455" data-l="Salem Depot - Wonderland Station" stroke="#ffd257" d="M1844.9 557.1Q1520.6 767 1406.2 398M1406.2 398Q1414.3 396.6 1422 399.6M1422 399.6Q1430.1 398.4 1437.8 401.5"/>
+<path data-r="MBTA:456" data-n="456" data-l="Salem Depot - Central Square, Lynn" stroke="#ffd257" d="M1406.2 398Q1420.9 409.3 1437.8 401.5"/>
+<path data-r="MBTA:465" data-n="465" data-l="Danvers Square - Salem Depot via Liberty Tree Mall" stroke="#ffd257" d="M1437.8 401.5L1434.5 427.3"/>
+<path data-r="MBTA:501" data-n="501" data-l="Brighton Center - Federal Street &amp; Franklin Street" stroke="#ffd257" d="M2237.3 1446.6Q1336.1 1354 838 2110.7M838 2110.7Q863.6 1824.3 581.2 1878.3M581.2 1878.3Q1321.4 1357.6 2099.1 1820.5M2099.1 1820.5Q1321.1 1357.6 571.7 1865.5M571.7 1865.5Q565.3 1860.3 562.5 1852.6M562.5 1852.6Q858.9 1803.8 824.5 2102.3"/>
+<path data-r="MBTA:504" data-n="504" data-l="Watertown Yard - Federal Street &amp; Franklin Street" stroke="#ffd257" d="M2237.3 1446.6Q1336.1 1354 838 2110.7M838 2110.7Q863.6 1824.3 581.2 1878.3M581.2 1878.3Q1321.4 1357.6 2099.1 1820.5M2099.1 1820.5Q1321.1 1357.6 571.7 1865.5M571.7 1865.5Q565.3 1860.3 562.5 1852.6M562.5 1852.6Q858.9 1803.8 824.5 2102.3"/>
+<path data-r="MBTA:505" data-n="505" data-l="Waltham Center - Federal Street &amp; Franklin Street" stroke="#ffd257" d="M2237.3 1446.6Q1338.3 1287.1 728.8 607.3"/>
+<path data-r="MBTA:553" data-n="553" data-l="Roberts - Newton Corner" stroke="#ffd257" d="M524 846.8Q526.3 838.9 532.3 833.2M532.3 833.2Q780 850.3 728.8 607.3M728.8 607.3Q733.6 600.6 741.1 597.3"/>
+<path data-r="MBTA:554" data-n="554" data-l="Waverley Square - Newton Corner" stroke="#ffd257" d="M524 846.8Q526.3 838.9 532.3 833.2M532.3 833.2Q780 850.3 728.8 607.3M728.8 607.3Q721.3 610.7 716.7 617.5"/>
+<path data-r="MBTA:556" data-n="556" data-l="Waltham Highlands - Newton Corner" stroke="#ffd257" d="M524 846.8Q785 862.6 728.8 607.3"/>
+<path data-r="MBTA:558" data-n="558" data-l="Riverside Station - Newton Corner" stroke="#ffd257" d="M401 1434Q870.7 1217.8 540.7 819.8M540.7 819.8Q775.2 837.8 728.8 607.3"/>
+<path data-r="MBTA:712" data-n="712" data-l="Point Shirley - Orient Heights Station via Revere Street" stroke="#ffd257" d="M1791.3 522.9L1778.1 545.3"/>
+<path data-r="MBTA:713" data-n="713" data-l="Point Shirley - Orient Heights Station via Winthrop Center" stroke="#ffd257" d="M1791.3 522.9L1778.1 545.3"/>
+<path data-r="MBTA:716" data-n="716" data-l="Canton Village Shoppes - Mattapan Station" stroke="#ffd257" d="M1596.1 2203.9Q1557.1 1587.9 2163.7 1701.6"/>
+<path data-r="BAT:2933" data-n="1" data-l="Montello Street Via North Main Street" stroke="#ff9e4a" d="M2224.1 1119.8Q2224.4 1111.6 2220.5 1104.3"/>
+<path data-r="BAT:2934" data-n="2" data-l="S Plaza/Campello Via Main Street" stroke="#ff9e4a" d="M2224.1 1119.8Q2227.9 1127.1 2227.4 1135.3"/>
+<path data-r="BAT:2936" data-n="4" data-l="Westgate via Pleasant" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:2940" data-n="8" data-l="Southfield via Warren &amp; Plain Street" stroke="#ff9e4a" d="M2224.1 1119.8Q2227.9 1127.1 2227.4 1135.3"/>
+<path data-r="BAT:2935" data-n="3" data-l="VA Hospital via Belmont" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:2938" data-n="5" data-l="Brockton Hospital via Centre Street" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:2939" data-n="6" data-l="Massasoit via Crescent Street" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:2941" data-n="9" data-l="Pearl via W Elm &amp; Torrey" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:18785" data-n="10/11" data-l="Lisa &amp; Howard via N Quincy &amp; Court" stroke="#ff9e4a" d="M2224.1 1119.8Q2224.4 1111.6 2220.5 1104.3"/>
+<path data-r="BAT:3219" data-n="12" data-l="Ashmont" stroke="#ff9e4a" d="M2227.4 1135.3Q2227.9 1127.1 2224.1 1119.8M2224.1 1119.8Q2224.4 1111.6 2220.5 1104.3M2220.5 1104.3Q1838.7 1355.9 2182.2 1657.7M2182.2 1657.7Q2187.1 1651 2187.9 1642.8M2187.9 1642.8Q2160 1593.9 2211.4 1570.9"/>
+<path data-r="BAT:2937" data-n="4A" data-l="Westgate Mall via N Warren" stroke="#ff9e4a" d="M2224.1 1119.8L2198.7 1125.4"/>
+<path data-r="BAT:2946" data-n="14" data-l="Stoughton via Brockton" stroke="#ff9e4a" d="M2224.1 1119.8Q1352.4 1339.1 1580.9 2208.5"/>
+<path data-r="BAT:2947" data-n="RF" data-l="Rockland Flex" stroke="#ff9e4a" d="M2157.9 925.8L2134.4 936.8"/>
+<path data-r="CATA:3240" data-n="12" data-l="Ipswich/Essex Explorer" stroke="#7f9cff" d="M1500.5 411.8L1495.4 437.3"/>
+<path data-r="CATA:2851" data-n="10" data-l="Rockport Shuttle" stroke="#7f9cff" d="M1649.3 454.5L1640.1 478.8"/>
+<path data-r="CATA:2856" data-n="11" data-l="Stage Fort Park Shuttle" stroke="#7f9cff" d="M1634.4 449L1625.6 473.5"/>
+<path data-r="CATA:2843" data-n="2" data-l="Gloucester Crossing/Business Express" stroke="#7f9cff" d="M1634.4 449L1625.6 473.5"/>
+<path data-r="CATA:2844" data-n="3" data-l="Lanesville" stroke="#7f9cff" d="M1649.3 454.5Q1642.7 449.7 1634.4 449"/>
+<path data-r="CATA:2842" data-n="4" data-l="Gloucester - Rockport via Thatcher Road" stroke="#7f9cff" d="M1634.4 449L1625.6 473.5"/>
+<path data-r="CATA:2846" data-n="7" data-l="Saturday Mall Shuttle" stroke="#7f9cff" d="M1634.4 449L1625.6 473.5"/>
+<path data-r="CATA:77118" data-n="2A" data-l="Gloucester Crossing/Blackburn Express" stroke="#7f9cff" d="M1634.4 449L1625.6 473.5"/>
+<path data-r="CATA:2847" data-n="5" data-l="Gloucester - West Gloucester - Essex" stroke="#7f9cff" d="M1619.5 443.8L1611.1 468.4"/>
+<path data-r="CATA:3241" data-n="8" data-l="City of Beverly Shuttle" stroke="#7f9cff" d="M1574 429.5Q1497.8 490.8 1453.5 403.7"/>
+<path data-r="CATA:2848" data-n="1" data-l="Gloucester - Rockport via Eastern Ave" stroke="#7f9cff" d="M1649.3 454.5L1640.1 478.8"/>
+<path data-r="CATA:18720" data-n="9" data-l="Beverly Commuter" stroke="#7f9cff" d="M1649.3 454.5Q1642.7 449.7 1634.4 449M1634.4 449Q1594.1 470.5 1574 429.5M1574 429.5Q1497.8 490.8 1453.5 403.7"/>
+<path data-r="GATRA:SAIL" data-n="SAI" data-l="Marshfield/Duxbury/Kingston" stroke="#4fd07a" d="M2182.9 984.1L2158.7 993.6"/>
+<path data-r="GATRA:Downtown Middleborough Shuttle" data-n="DMS" data-l="Downtown Middleborough Shuttle" stroke="#4fd07a" d="M2233.2 1166.6L2207.6 1170.9"/>
+<path data-r="GATRA:Link 4" data-n="L4" data-l="Cranberry Plaza To West Wareham" stroke="#4fd07a" d="M2233.2 1166.6L2207.6 1170.9"/>
+<path data-r="GATRA:12" data-n="12" data-l="Attleboro/South Attleboro" stroke="#4fd07a" d="M1711.1 2159.4L1700.1 2135.8"/>
+<path data-r="GATRA:10" data-n="10" data-l="Attleboro/N. Attleborough" stroke="#4fd07a" d="M1711.1 2159.4L1700.1 2135.8"/>
+<path data-r="GATRA:8" data-n="8" data-l="County St./Target" stroke="#4fd07a" d="M2235.7 1182.3L2210 1186.1"/>
+<path data-r="GATRA:Wareham-New Bedford Connection" data-n="WNB" data-l="Wareham-New Bedford Connection" stroke="#4fd07a" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="GATRA:15" data-n="15" data-l="Sturdy Hospital/La Salette" stroke="#4fd07a" d="M1711.1 2159.4L1700.1 2135.8"/>
+<path data-r="GATRA:11" data-n="11" data-l="South Attleboro Connector" stroke="#4fd07a" d="M1696.6 2166L1686 2142.2"/>
+<path data-r="GATRA:16" data-n="16" data-l="Seekonk/Attleboro" stroke="#4fd07a" d="M1696.6 2166Q1704.7 2164.7 1711.1 2159.4"/>
+<path data-r="GATRA:Liberty Link" data-n="LIB" data-l="Liberty Link" stroke="#4fd07a" d="M2182.9 984.1L2158.7 993.6"/>
+<path data-r="GATRA:18" data-n="18" data-l="Taunton/Norton/Attleboro" stroke="#4fd07a" d="M1711.1 2159.4L1700.1 2135.8"/>
+<path data-r="GATRA:Medway T Shuttle" data-n="MT" data-l="Medway T Shuttle" stroke="#4fd07a" d="M1331.4 2245.9L1331.1 2219.9"/>
+<path data-r="GATRA:Freedom Link" data-n="FL" data-l="Freedom Link" stroke="#4fd07a" d="M2182.9 984.1L2158.7 993.6"/>
+<path data-r="LRTA:13" data-n="13" data-l="Billerica via Edson" stroke="#ff8a8a" d="M1047.2 435.1Q1038.9 435.4 1032 439.9"/>
+<path data-r="LRTA:12" data-n="12" data-l="Tewksbury via Rte. 38/Wilmington Train Station" stroke="#ff8a8a" d="M1047.2 435.1Q1035 449.1 1017 445"/>
+<path data-r="LRTA:11" data-n="11" data-l="IRS/Raytheon via Rte. 133" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:10" data-n="10" data-l="Dracut/Tyngsboro" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:9" data-n="9" data-l="Lowell Circulator" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:8" data-n="8" data-l="Centralville" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:7" data-n="7" data-l="Pawtucketville/UMass Lowell North" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:3" data-n="3" data-l="South Lowell" stroke="#ff8a8a" d="M1047.2 435.1Q1038.9 435.4 1032 439.9"/>
+<path data-r="LRTA:2" data-n="2" data-l="Belvidere" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:21" data-n="21" data-l="Wilmington Train Station/Burlington Mall" stroke="#ff8a8a" d="M1017 445L1025.5 469.6"/>
+<path data-r="LRTA:17" data-n="17" data-l="North Chelmsford via Middlesex Street" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:16" data-n="16" data-l="Chelmsford via Chelmsford Street" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:6" data-n="6" data-l="Broadway/UMass Lowell" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:5" data-n="5" data-l="Westford Street/Drum Hill" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:20" data-n="20" data-l="Orange Line/UMass Lowell North" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:19" data-n="19" data-l="Pheasant Lane Mall via Middlesex Street" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:15" data-n="15" data-l="Chelmsford/Westford via Rte. 129/110" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:14" data-n="14" data-l="Burlington Mall/Lahey Clinic" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:1" data-n="1" data-l="Christian Hill" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="LRTA:18" data-n="18" data-l="Downtown Shuttle" stroke="#ff8a8a" d="M1047.2 435.1L1054.8 459.9"/>
+<path data-r="MeVa:6169" data-n="13" data-l="" stroke="#ffbe6e" d="M1312.1 394L1312.3 420"/>
+<path data-r="MeVa:6173" data-n="17" data-l="" stroke="#ffbe6e" d="M1312.1 394L1312.3 420"/>
+<path data-r="MeVa:6174" data-n="19" data-l="" stroke="#ffbe6e" d="M1531.5 418.5L1525.6 443.8"/>
+<path data-r="MeVa:6175" data-n="20" data-l="" stroke="#ffbe6e" d="M1531.5 418.5L1525.6 443.8"/>
+<path data-r="MeVa:6163" data-n="18" data-l="" stroke="#ffbe6e" d="M1312.1 394L1312.3 420"/>
+<path data-r="MeVa:6164" data-n="21" data-l="" stroke="#ffbe6e" d="M1264.4 395.7L1266 421.6"/>
+<path data-r="MeVa:6172" data-n="4" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6178" data-n="6" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6180" data-n="7" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6182" data-n="9" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6473" data-n="11" data-l="" stroke="#ffbe6e" d="M1531.5 418.5Q1405.8 549.8 1312.1 394M1312.1 394Q1304.1 392 1296.2 394.3M1296.2 394.3Q1288.2 392.4 1280.3 394.9"/>
+<path data-r="MeVa:6162" data-n="16" data-l="" stroke="#ffbe6e" d="M1312.1 394L1312.3 420"/>
+<path data-r="MeVa:6165" data-n="15" data-l="" stroke="#ffbe6e" d="M1312.1 394L1312.3 420"/>
+<path data-r="MeVa:6985" data-n="28" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6183" data-n="10" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6813" data-n="0" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6177" data-n="5" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6168" data-n="1" data-l="" stroke="#ffbe6e" d="M1280.3 394.9Q1288.2 392.4 1296.2 394.3M1296.2 394.3Q1304.1 392 1312.1 394"/>
+<path data-r="MeVa:6184" data-n="24" data-l="" stroke="#ffbe6e" d="M1280.3 394.9Q1190.2 568 1047.2 435.1"/>
+<path data-r="MeVa:6185" data-n="12" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6179" data-n="3" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6181" data-n="8" data-l="" stroke="#ffbe6e" d="M1280.3 394.9L1281.4 420.8"/>
+<path data-r="MeVa:6167" data-n="14" data-l="" stroke="#ffbe6e" d="M1280.3 394.9Q1296.4 404 1312.1 394"/>
+<path data-r="MeVa:6186" data-n="2" data-l="" stroke="#ffbe6e" d="M1280.3 394.9Q1272.3 393.1 1264.4 395.7"/>
+<path data-r="MWRTA:6669a8fc-6fa2-4959-aea5-b1b8a40c7f1b" data-n="202" data-l="" stroke="#5fe3b0" d="M606.3 730Q599.6 734.8 596.3 742.4M596.3 742.4Q589.6 747.3 586.4 754.9M586.4 754.9Q579.9 759.9 576.9 767.5"/>
+<path data-r="MWRTA:9d0b248e-a1e2-42fa-b56c-59e1a0b06d2a" data-n="302" data-l="" stroke="#5fe3b0" d="M616.5 717.9L636.2 734.8"/>
+<path data-r="MWRTA:74caf639-8ef0-4fbb-a43d-937c64a2cbe9" data-n="MWES" data-l="MathWorks Framingham Shuttle" stroke="#5fe3b0" d="M576.9 767.5L597.7 783"/>
+<path data-r="MWRTA:d7fc97f4-7f70-4295-b0a2-bee5c929f6cc" data-n="495C" data-l="495 Connector" stroke="#5fe3b0" d="M616.5 717.9L636.2 734.8"/>
+<path data-r="MWRTA:b0f3d1a8-9f11-460f-bc0b-1f1f43aaa07f" data-n="NCS" data-l="MathWorks Natick Shuttle" stroke="#5fe3b0" d="M576.9 767.5L597.7 783"/>
+<path data-r="MWRTA:02195524-43ae-4cce-8a3b-639c47a4426c" data-n="MBCS" data-l="Mass Bay Campus to Campus Shuttle" stroke="#5fe3b0" d="M558.3 793.3L579.7 808.1"/>
+<path data-r="MWRTA:1ce3e707-cdce-4906-b930-5b892e4a7e81" data-n="306" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MWRTA:702adbfa-4a1f-405f-9ca6-71095facefb2" data-n="201" data-l="" stroke="#5fe3b0" d="M403.1 1449.7Q918.6 1221.4 567.5 780.4"/>
+<path data-r="MWRTA:c9149e2b-751a-470b-a38a-139f34a0a3b4" data-n="207" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MWRTA:f198190d-b9b7-49c7-b2b6-c2f9afc9180e" data-n="206" data-l="" stroke="#5fe3b0" d="M576.9 767.5Q579.9 759.9 586.4 754.9"/>
+<path data-r="MWRTA:2e41b12d-8054-4d2f-98ea-1331502603f2" data-n="305" data-l="" stroke="#5fe3b0" d="M596.3 742.4Q599.6 734.8 606.3 730"/>
+<path data-r="MWRTA:b7149c40-0fe9-4fc7-95db-2e1f0293e02b" data-n="309" data-l="" stroke="#5fe3b0" d="M616.5 717.9L636.2 734.8"/>
+<path data-r="MWRTA:a9ad3c1c-a987-4aef-8e30-19f96a2eeb8b" data-n="101" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MWRTA:51420336-03fa-4cc4-bf5d-4fa6c7801132" data-n="103" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MWRTA:2cfefb55-b86d-438c-842e-02fde3e70ff7" data-n="105" data-l="" stroke="#5fe3b0" d="M586.4 754.9L607 770.7"/>
+<path data-r="MWRTA:d26c5468-334b-4576-a992-ad9524be5ffe" data-n="MBRS" data-l="Mass Bay Riverside Shuttle" stroke="#5fe3b0" d="M558.3 793.3Q589.5 786.6 586.4 754.9"/>
+<path data-r="MWRTA:4eceeb5e-96e7-4848-864f-72707123db6f" data-n="107" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MWRTA:e31357b8-5010-4876-bac0-2cab5b3f6b3d" data-n="301" data-l="" stroke="#5fe3b0" d="M576.9 767.5L597.7 783"/>
+<path data-r="MWRTA:cf281568-c8f1-4f63-916b-017fdee6a284" data-n="104" data-l="" stroke="#5fe3b0" d="M596.3 742.4L616.6 758.6"/>
+<path data-r="MART:6101" data-n="WCS" data-l="Wachusett Commuter Shuttle" stroke="#f0695f" d="M901.1 494.2Q893 495.9 887 501.5"/>
+<path data-r="MART:2721" data-n="1" data-l="Fitchburg/Leominster/Lunenburg" stroke="#f0695f" d="M873 509Q878.9 503.3 887 501.5"/>
+<path data-r="MART:2725" data-n="5" data-l="Fitchburg" stroke="#f0695f" d="M887 501.5L899.1 524.5"/>
+<path data-r="MART:2727" data-n="7" data-l="Fitchburg/Lunenburg" stroke="#f0695f" d="M887 501.5L899.1 524.5"/>
+<path data-r="MART:77004" data-n="HCS" data-l="Harvard Commuter Shuttle" stroke="#f0695f" d="M831.9 533.1L845.6 555.2"/>
+<path data-r="MART:18787" data-n="CWCS" data-l="Clinton-Worcester Commuter Shuttle" stroke="#f0695f" d="M887 501.5Q887.4 749.8 648.4 682.5"/>
+<path data-r="MART:77348" data-n="EHS" data-l="Emerson Hospital Shuttle" stroke="#f0695f" d="M845.4 524.9Q837.5 527.1 831.9 533.1M831.9 533.1Q823.7 549.7 805.2 550.3"/>
+<path data-r="MART:2723" data-n="3" data-l="Fitchburg/Leominster/Lunenburg" stroke="#f0695f" d="M873 509Q878.9 503.3 887 501.5"/>
+<path data-r="MART:2726" data-n="6" data-l="Fitchburg" stroke="#f0695f" d="M887 501.5L899.1 524.5"/>
+<path data-r="MART:2731" data-n="11" data-l="Intermodal/Wachusett/Great Wolf" stroke="#f0695f" d="M901.1 494.2Q893 495.9 887 501.5"/>
+<path data-r="MART:2722" data-n="2" data-l="Fitchburg/Leominster" stroke="#f0695f" d="M887 501.5L899.1 524.5"/>
+<path data-r="MART:2724" data-n="4" data-l="Fitchburg State University" stroke="#f0695f" d="M887 501.5L899.1 524.5"/>
+<path data-r="MART:3510" data-n="BS" data-l="Boston Shuttle" stroke="#f0695f" d="M887 501.5Q875.8 545.8 831.9 533.1"/>
+<path data-r="SRTA:102" data-n="102" data-l="North Main" stroke="#c3bdd1" d="M2244.8 1273.3L2218.9 1274.6"/>
+<path data-r="SRTA:114" data-n="114" data-l="Swansea" stroke="#c3bdd1" d="M2244.8 1273.3L2218.9 1274.6"/>
+<path data-r="SRTA:202" data-n="202" data-l="Lund&#x27;s Corner" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="SRTA:204" data-n="204" data-l="Ashley Blvd" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="SRTA:211" data-n="211" data-l="Fairhaven" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="SRTA:WARE" data-n="WARE" data-l="Wareham/New Bedford" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="SRTA:299" data-n="299" data-l="NewBedford99 School Extra" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="SRTA:9X" data-n="9X" data-l="" stroke="#c3bdd1" d="M2239.9 1213.8L2214.1 1216.7"/>
+<path data-r="RIPTA:1" data-n="1" data-l="Eddy St/Hope St/Benefit St" stroke="#62b9f5" d="M1682 2172.3Q1690.2 2171.1 1696.6 2166"/>
+<path data-r="RIPTA:24" data-n="24L" data-l="Providence/Fall-River/Newport Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:32" data-n="32" data-l="Wampanoag Mall/Seekonk Square" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:34" data-n="34" data-l="Warren Ave/Seekonk Square" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:35" data-n="35" data-l="Rumford/Newport Ave" stroke="#62b9f5" d="M1696.6 2166Q1678.3 2163.4 1667.4 2178.4"/>
+<path data-r="RIPTA:54" data-n="54" data-l="Lincoln/Woonsocket" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:61" data-n="61x" data-l="Tiverton/East Bay Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:3" data-n="3" data-l="Warwick Ave/Oakland Beach" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:4" data-n="4" data-l="Pawtuxet Village/Warwick Neck" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:7" data-n="QX" data-l="Quonset Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:9" data-n="9x" data-l="Pascoag Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:10" data-n="10x" data-l="North Scituate Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:11" data-n="R" data-l="Broad/North Main" stroke="#62b9f5" d="M1682 2172.3Q1675.5 2177.4 1667.4 2178.4"/>
+<path data-r="RIPTA:12" data-n="12x" data-l="Arctic/RI-117 Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:14" data-n="14" data-l="West Bay - Newport" stroke="#62b9f5" d="M1637.7 2189.8Q1645.9 2189 1652.6 2184.2M1652.6 2184.2Q1660.8 2183.3 1667.4 2178.4"/>
+<path data-r="RIPTA:20" data-n="20" data-l="Elmwood Ave/Airport" stroke="#62b9f5" d="M1652.6 2184.2L1643.3 2159.9"/>
+<path data-r="RIPTA:21" data-n="21" data-l="Reservoir Ave/Garden City/CCRI Warwick" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:27" data-n="27" data-l="Broadway/Manton Ave" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:30" data-n="30" data-l="Oaklawn Ave" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:50" data-n="50" data-l="Douglas Ave" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:51" data-n="51" data-l="Charles St/Twin River/CCRI Lincoln" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:55" data-n="55" data-l="Admiral St (Providence College &amp; RI College)" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:56" data-n="56" data-l="Chalkstone Ave" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:57" data-n="57" data-l="Smith St" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:58" data-n="58" data-l="Mineral Spring Ave/North Providence" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:59" data-n="59x" data-l="North Smithfield/Lincoln Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:60" data-n="60" data-l="Providence - Newport (East Bay)" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="RIPTA:65" data-n="65x" data-l="Narragansett/Wakefield Express" stroke="#62b9f5" d="M1667.4 2178.4Q1649.1 2175.2 1637.7 2189.8"/>
+<path data-r="RIPTA:66" data-n="66" data-l="Providence - URI Kingston/CCRI Warwick" stroke="#62b9f5" d="M1637.7 2189.8Q1645.9 2189 1652.6 2184.2M1652.6 2184.2Q1660.8 2183.3 1667.4 2178.4"/>
+<path data-r="RIPTA:71" data-n="71" data-l="Broad St/Pawtucket Ave (Pawtucket)" stroke="#62b9f5" d="M1682 2172.3L1671.9 2148.4"/>
+<path data-r="RIPTA:72" data-n="72" data-l="Weeden St (Central Falls)" stroke="#62b9f5" d="M1682 2172.3Q1675.5 2177.4 1667.4 2178.4"/>
+<path data-r="RIPTA:73" data-n="73" data-l="Mineral Spring Ave (Pawtucket - CCRI-Lincoln)" stroke="#62b9f5" d="M1682 2172.3L1671.9 2148.4"/>
+<path data-r="RIPTA:75" data-n="75" data-l="Dexter St/Lincoln Mall" stroke="#62b9f5" d="M1682 2172.3L1671.9 2148.4"/>
+<path data-r="RIPTA:76" data-n="76" data-l="Central Ave" stroke="#62b9f5" d="M1682 2172.3L1671.9 2148.4"/>
+<path data-r="RIPTA:78" data-n="78" data-l="Beverage Hill Ave (East Providence &amp; Pawtucket)" stroke="#62b9f5" d="M1682 2172.3Q1675.5 2177.4 1667.4 2178.4"/>
+<path data-r="RIPTA:80" data-n="80" data-l="Armistice Blvd" stroke="#62b9f5" d="M1682 2172.3L1671.9 2148.4"/>
+<path data-r="RIPTA:95" data-n="95x" data-l="Westerly Express" stroke="#62b9f5" d="M1667.4 2178.4L1657.6 2154.3"/>
+<path data-r="WRTA:5" data-n="5" data-l="Broadmeadow Brook via Grafton St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:2" data-n="2" data-l="Tatnuck Square via Pleasant St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:825" data-n="825" data-l="Canterbury St./ Webster Sq. Plaza/ Park Ave Connec" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:16" data-n="16" data-l="Lincoln Plaza via Hamilton St. &amp; Lake Ave." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:29" data-n="29" data-l="Southbridge Center via Charlton &amp; Auburn" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:6" data-n="6" data-l="West Tatnuck via Chandler St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:30" data-n="30" data-l="West Boylston via Grove &amp; West Boylston St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:31" data-n="31" data-l="Lincoln Plaza via Elm St. &amp; West Boylston St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:23" data-n="23" data-l="East Mountain St. via Lincoln St" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:24" data-n="24" data-l="UMass Memorial &amp; University Campus via Belmont St" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:33" data-n="33" data-l="East Brookfield – Spencer – Leicester via Route 9" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:11" data-n="11" data-l="The Fair Plaza via Vernon Hill &amp; Greenwood St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:27" data-n="27" data-l="Auburn Mall via Main &amp; Stafford St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:19" data-n="19" data-l="Webster Square &amp; Clark University via Main St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:42" data-n="42" data-l="Webster Center via Oxford &amp; Auburn" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:12" data-n="12" data-l="Edgemere Crossing &amp; DTA/RMV via Grafton St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:14" data-n="14" data-l="Market32 &amp; QCC via Burncoat St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:1" data-n="1" data-l="" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:15" data-n="15" data-l="Shrewsbury Center via Shrewsbury St. &amp; Route 9" stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:3" data-n="3" data-l="Worcester State University via Highland St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:7" data-n="7" data-l="Washington Heights Apts. via Mill St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:26" data-n="26" data-l="Great Brook Valley via Lincoln St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+<path data-r="WRTA:4" data-n="4" data-l="The Shops at Blackstone Valley via Millbury St." stroke="#d3ea6a" d="M648.4 682.5L667.3 700.4"/>
+</g><g id="xfer"/><g id="rim">
+<path stroke="#b45fd6" d="M1359.2 380.8A940 940 0 0 1 1534.7 404.8"/>
+<path stroke="#b45fd6" d="M1562.3 411.8A940 940 0 0 1 1654.3 441.5"/>
+<path stroke="#4d8dff" d="M1698.1 459.4A940 940 0 0 1 1852.8 545.6"/>
+<path stroke="#aab6c2" d="M1891.1 573.4A940 940 0 0 1 1987.9 658.5"/>
+<path stroke="#b45fd6" d="M2020.3 693A940 940 0 0 1 2108.4 808.1"/>
+<path stroke="#b45fd6" d="M2133.1 848.4A940 940 0 0 1 2196 979.1"/>
+<path stroke="#b45fd6" d="M2212 1023.6A940 940 0 0 1 2253.8 1212.2"/>
+<path stroke="#b45fd6" d="M2256.6 1240.4A940 940 0 0 1 2258.8 1272.6"/>
+<path stroke="#ff5a4d" d="M2260 1319.9A940 940 0 0 1 2224.8 1574.7"/>
+<path stroke="#ff5a4d" d="M2216.7 1601.9A940 940 0 0 1 2176.5 1707.3"/>
+<path stroke="#ff5a4d" d="M2164.4 1733.1A940 940 0 0 1 2125.9 1803.9"/>
+<path stroke="#aab6c2" d="M2110.9 1828A940 940 0 0 1 2023.4 1943.6"/>
+<path stroke="#b45fd6" d="M1991.1 1978.2A940 940 0 0 1 1894.7 2063.8"/>
+<path stroke="#b45fd6" d="M1856.6 2091.8A940 940 0 0 1 1642.5 2202.9"/>
+<path stroke="#b45fd6" d="M1615.7 2212.3A940 940 0 0 1 1584.9 2221.9"/>
+<path stroke="#b45fd6" d="M1539.2 2234.1A940 940 0 0 1 1299.3 2259.8"/>
+<path stroke="#b45fd6" d="M1270.9 2258.7A940 940 0 0 1 1254.8 2257.7"/>
+<path stroke="#b45fd6" d="M1207.8 2253.3A940 940 0 0 1 1034.7 2215.7"/>
+<path stroke="#ff9a3c" d="M990 2200.2A940 940 0 0 1 725.5 2048.2"/>
+<path stroke="#2fc46f" d="M689.7 2017.3A940 940 0 0 1 463.3 1706.8"/>
+<path stroke="#2fc46f" d="M452 1680.7A940 940 0 0 1 445.9 1665.8"/>
+<path stroke="#2fc46f" d="M435.8 1639.2A940 940 0 0 1 387.2 1435.7"/>
+<path stroke="#2fc46f" d="M384.1 1407.5A940 940 0 0 1 386 1214.3"/>
+<path stroke="#2fc46f" d="M389.6 1186.1A940 940 0 0 1 460.7 938.9"/>
+<path stroke="#b45fd6" d="M481 896.2A940 940 0 0 1 638.2 672.8"/>
+<path stroke="#b45fd6" d="M671.7 639.4A940 940 0 0 1 894.7 481.7"/>
+<path stroke="#b45fd6" d="M937.4 461.4A940 940 0 0 1 1043 421.7"/>
+<path stroke="#b45fd6" d="M1088.6 408.9A940 940 0 0 1 1311.9 380"/>
+</g><g id="miles">
+<path stroke="#b45fd6" d="M1359.7 368.8L1359.8 367.4"/>
+<path stroke="#b45fd6" d="M1376 369.7L1376.2 366"/>
+<path stroke="#b45fd6" d="M1392.3 370.8L1393 362.4"/>
+<path stroke="#b45fd6" d="M1408.6 372.1L1409.5 362.2"/>
+<path stroke="#b45fd6" d="M1424.8 373.8L1426.1 362.8"/>
+<path stroke="#b45fd6" d="M1441.1 375.7L1442.9 361.4"/>
+<path stroke="#b45fd6" d="M1457.2 377.9L1459.5 362.2"/>
+<path stroke="#b45fd6" d="M1473.4 380.4L1476.3 362.7"/>
+<path stroke="#b45fd6" d="M1489.5 383.2L1493 363.8"/>
+<path stroke="#b45fd6" d="M1505.5 386.3L1510.3 362.3"/>
+<path stroke="#b45fd6" d="M1521.5 389.6L1527.2 363.2"/>
+<path stroke="#b45fd6" d="M1537.4 393.2L1544.5 362.9"/>
+<path stroke="#b45fd6" d="M1565.4 400.2L1569.5 384.8"/>
+<path stroke="#b45fd6" d="M1581.1 404.5L1585.8 388"/>
+<path stroke="#b45fd6" d="M1596.8 409.1L1602.3 391"/>
+<path stroke="#b45fd6" d="M1612.4 414L1618.8 394.2"/>
+<path stroke="#b45fd6" d="M1627.9 419.2L1635.9 395.6"/>
+<path stroke="#b45fd6" d="M1643.3 424.6L1652.2 399.7"/>
+<path stroke="#b45fd6" d="M1658.6 430.2L1669.1 402.6"/>
+<path stroke="#4d8dff" d="M1702.9 448.4L1703.4 447.3"/>
+<path stroke="#4d8dff" d="M1717.8 455.1L1718.3 454.1"/>
+<path stroke="#4d8dff" d="M1732.6 462.1L1733 461.1"/>
+<path stroke="#4d8dff" d="M1747.2 469.3L1747.8 468.1"/>
+<path stroke="#4d8dff" d="M1761.8 476.7L1762.8 474.8"/>
+<path stroke="#4d8dff" d="M1776.2 484.4L1777.5 482.1"/>
+<path stroke="#4d8dff" d="M1790.4 492.4L1792 489.6"/>
+<path stroke="#4d8dff" d="M1804.6 500.6L1806.7 497"/>
+<path stroke="#4d8dff" d="M1818.6 509L1821 505"/>
+<path stroke="#4d8dff" d="M1832.4 517.7L1835.1 513.4"/>
+<path stroke="#4d8dff" d="M1846.1 526.6L1849.1 522"/>
+<path stroke="#4d8dff" d="M1859.6 535.7L1862.9 530.9"/>
+<path stroke="#aab6c2" d="M1898.4 563.8L1899.3 562.7"/>
+<path stroke="#aab6c2" d="M1911.3 573.9L1912.3 572.5"/>
+<path stroke="#aab6c2" d="M1924 584.1L1925.3 582.6"/>
+<path stroke="#aab6c2" d="M1936.5 594.6L1938 592.9"/>
+<path stroke="#aab6c2" d="M1948.9 605.3L1950.6 603.3"/>
+<path stroke="#aab6c2" d="M1961 616.2L1963.4 613.5"/>
+<path stroke="#aab6c2" d="M1973 627.3L1975.6 624.6"/>
+<path stroke="#aab6c2" d="M1984.8 638.6L1987.4 635.9"/>
+<path stroke="#aab6c2" d="M1996.4 650.1L1999 647.5"/>
+<path stroke="#b45fd6" d="M2029.2 684.9L2030.3 684"/>
+<path stroke="#b45fd6" d="M2040 697.2L2042.7 694.9"/>
+<path stroke="#b45fd6" d="M2050.6 709.6L2057.1 704.2"/>
+<path stroke="#b45fd6" d="M2061 722.3L2069.5 715.4"/>
+<path stroke="#b45fd6" d="M2071.1 735.1L2080.8 727.5"/>
+<path stroke="#b45fd6" d="M2081 748L2090.7 740.8"/>
+<path stroke="#b45fd6" d="M2090.7 761.2L2101.1 753.6"/>
+<path stroke="#b45fd6" d="M2100.2 774.5L2111.8 766.4"/>
+<path stroke="#b45fd6" d="M2109.4 787.9L2123.5 778.5"/>
+<path stroke="#b45fd6" d="M2118.5 801.6L2135.4 790.6"/>
+<path stroke="#b45fd6" d="M2143.5 842.4L2144.8 841.7"/>
+<path stroke="#b45fd6" d="M2151.6 856.6L2154.7 854.9"/>
+<path stroke="#b45fd6" d="M2159.4 870.9L2166.9 866.9"/>
+<path stroke="#b45fd6" d="M2167 885.4L2177 880.2"/>
+<path stroke="#b45fd6" d="M2174.3 900L2188.1 893.2"/>
+<path stroke="#b45fd6" d="M2181.4 914.7L2198.2 906.8"/>
+<path stroke="#b45fd6" d="M2188.2 929.5L2206.7 921.2"/>
+<path stroke="#b45fd6" d="M2194.8 944.5L2216.3 935.3"/>
+<path stroke="#b45fd6" d="M2201.1 959.5L2225.4 949.6"/>
+<path stroke="#b45fd6" d="M2207.2 974.7L2235.9 963.5"/>
+<path stroke="#b45fd6" d="M2223.4 1019.8L2224.8 1019.3"/>
+<path stroke="#b45fd6" d="M2228.4 1035.3L2231.8 1034.3"/>
+<path stroke="#b45fd6" d="M2233.2 1050.9L2241.3 1048.5"/>
+<path stroke="#b45fd6" d="M2237.7 1066.6L2248.5 1063.6"/>
+<path stroke="#b45fd6" d="M2241.9 1082.4L2255.8 1078.8"/>
+<path stroke="#b45fd6" d="M2245.8 1098.3L2263 1094.2"/>
+<path stroke="#b45fd6" d="M2249.5 1114.2L2268.1 1110.1"/>
+<path stroke="#b45fd6" d="M2252.9 1130.2L2273.1 1126"/>
+<path stroke="#b45fd6" d="M2256 1146.2L2281.5 1141.5"/>
+<path stroke="#b45fd6" d="M2258.8 1162.3L2291 1156.9"/>
+<path stroke="#b45fd6" d="M2261.4 1178.4L2294.2 1173.5"/>
+<path stroke="#b45fd6" d="M2263.7 1194.6L2309.5 1188.5"/>
+<path stroke="#b45fd6" d="M2265.7 1210.8L2313.7 1205.2"/>
+<path stroke="#b45fd6" d="M2268.6 1239.4L2301.6 1236.6"/>
+<path stroke="#b45fd6" d="M2269.8 1255.7L2309.1 1253"/>
+<path stroke="#b45fd6" d="M2270.8 1272L2314.3 1269.8"/>
+<path stroke="#ff5a4d" d="M2272 1319.9L2277.7 1319.9"/>
+<path stroke="#ff5a4d" d="M2271.9 1336.2L2276.8 1336.3"/>
+<path stroke="#ff5a4d" d="M2271.4 1352.6L2276 1352.7"/>
+<path stroke="#ff5a4d" d="M2270.7 1368.9L2274.8 1369.1"/>
+<path stroke="#ff5a4d" d="M2269.8 1385.2L2273 1385.4"/>
+<path stroke="#ff5a4d" d="M2268.5 1401.5L2270.9 1401.7"/>
+<path stroke="#ff5a4d" d="M2267 1417.7L2268.6 1417.9"/>
+<path stroke="#ff5a4d" d="M2265.2 1433.9L2266.4 1434.1"/>
+<path stroke="#ff5a4d" d="M2263.1 1450.1L2264.3 1450.3"/>
+<path stroke="#ff5a4d" d="M2260.7 1466.3L2262.1 1466.5"/>
+<path stroke="#ff5a4d" d="M2258 1482.4L2260.1 1482.8"/>
+<path stroke="#ff5a4d" d="M2255.1 1498.5L2258 1499"/>
+<path stroke="#ff5a4d" d="M2251.9 1514.5L2255.4 1515.2"/>
+<path stroke="#ff5a4d" d="M2248.4 1530.5L2252.5 1531.4"/>
+<path stroke="#ff5a4d" d="M2244.7 1546.4L2249.4 1547.5"/>
+<path stroke="#ff5a4d" d="M2240.7 1562.2L2245.8 1563.5"/>
+<path stroke="#ff5a4d" d="M2236.4 1577.9L2242.1 1579.5"/>
+<path stroke="#ff5a4d" d="M2228.2 1605.5L2233.8 1607.3"/>
+<path stroke="#ff5a4d" d="M2223.1 1621.1L2229 1623"/>
+<path stroke="#ff5a4d" d="M2217.8 1636.5L2224.1 1638.7"/>
+<path stroke="#ff5a4d" d="M2212.3 1651.9L2218.7 1654.3"/>
+<path stroke="#ff5a4d" d="M2206.5 1667.1L2212.9 1669.6"/>
+<path stroke="#ff5a4d" d="M2200.4 1682.3L2206.9 1685"/>
+<path stroke="#ff5a4d" d="M2194 1697.3L2200.6 1700.2"/>
+<path stroke="#ff5a4d" d="M2187.4 1712.3L2194 1715.2"/>
+<path stroke="#ff5a4d" d="M2175.2 1738.3L2178.3 1739.9"/>
+<path stroke="#ff5a4d" d="M2167.9 1752.9L2173.8 1756"/>
+<path stroke="#ff5a4d" d="M2160.3 1767.4L2166.8 1770.9"/>
+<path stroke="#ff5a4d" d="M2152.5 1781.8L2159.9 1785.9"/>
+<path stroke="#ff5a4d" d="M2144.5 1796L2152.8 1800.8"/>
+<path stroke="#ff5a4d" d="M2136.2 1810L2145.9 1815.9"/>
+<path stroke="#aab6c2" d="M2121 1834.5L2122.4 1835.4"/>
+<path stroke="#aab6c2" d="M2112 1848.2L2113.7 1849.2"/>
+<path stroke="#aab6c2" d="M2102.9 1861.7L2104.5 1862.8"/>
+<path stroke="#aab6c2" d="M2093.5 1875L2095.4 1876.4"/>
+<path stroke="#aab6c2" d="M2083.8 1888.2L2085.8 1889.7"/>
+<path stroke="#aab6c2" d="M2074 1901.2L2076.1 1902.9"/>
+<path stroke="#aab6c2" d="M2063.9 1914.1L2066 1915.8"/>
+<path stroke="#aab6c2" d="M2053.6 1926.8L2055.8 1928.6"/>
+<path stroke="#aab6c2" d="M2043.1 1939.3L2045.4 1941.2"/>
+<path stroke="#aab6c2" d="M2032.3 1951.6L2034.8 1953.8"/>
+<path stroke="#b45fd6" d="M1999.7 1986.6L2000.7 1987.6"/>
+<path stroke="#b45fd6" d="M1988.1 1998.2L1990.3 2000.4"/>
+<path stroke="#b45fd6" d="M1976.4 2009.5L1978.9 2012.2"/>
+<path stroke="#b45fd6" d="M1964.5 2020.7L1967.6 2024.1"/>
+<path stroke="#b45fd6" d="M1952.4 2031.6L1956 2035.7"/>
+<path stroke="#b45fd6" d="M1940.1 2042.4L1944.2 2047.1"/>
+<path stroke="#b45fd6" d="M1927.6 2052.9L1932.1 2058.3"/>
+<path stroke="#b45fd6" d="M1914.9 2063.2L1920.2 2069.9"/>
+<path stroke="#b45fd6" d="M1902.1 2073.3L1908 2081"/>
+<path stroke="#b45fd6" d="M1863.5 2101.6L1864.3 2102.8"/>
+<path stroke="#b45fd6" d="M1850 2110.8L1851.2 2112.6"/>
+<path stroke="#b45fd6" d="M1836.3 2119.8L1838 2122.4"/>
+<path stroke="#b45fd6" d="M1822.5 2128.6L1825.5 2133.4"/>
+<path stroke="#b45fd6" d="M1808.6 2137.1L1813 2144.4"/>
+<path stroke="#b45fd6" d="M1794.5 2145.3L1799.3 2153.7"/>
+<path stroke="#b45fd6" d="M1780.3 2153.3L1785.9 2163.5"/>
+<path stroke="#b45fd6" d="M1765.9 2161.1L1772.8 2174"/>
+<path stroke="#b45fd6" d="M1751.4 2168.6L1759.4 2184.3"/>
+<path stroke="#b45fd6" d="M1736.8 2175.9L1747.2 2197.3"/>
+<path stroke="#b45fd6" d="M1722 2182.9L1734.9 2210.6"/>
+<path stroke="#b45fd6" d="M1707.2 2189.7L1721.2 2221.2"/>
+<path stroke="#b45fd6" d="M1692.2 2196.2L1706.4 2229.7"/>
+<path stroke="#b45fd6" d="M1677.1 2202.5L1692 2239.3"/>
+<path stroke="#b45fd6" d="M1661.9 2208.5L1678.6 2251.8"/>
+<path stroke="#b45fd6" d="M1646.6 2214.2L1665.9 2266.9"/>
+<path stroke="#b45fd6" d="M1619.4 2223.7L1624.1 2237.6"/>
+<path stroke="#b45fd6" d="M1603.9 2228.7L1608.3 2242.9"/>
+<path stroke="#b45fd6" d="M1588.3 2233.4L1592.9 2249.3"/>
+<path stroke="#b45fd6" d="M1542 2245.8L1542.3 2247.2"/>
+<path stroke="#b45fd6" d="M1526.1 2249.4L1526.5 2251.5"/>
+<path stroke="#b45fd6" d="M1510.1 2252.8L1510.7 2255.9"/>
+<path stroke="#b45fd6" d="M1494.1 2255.9L1495.1 2261.5"/>
+<path stroke="#b45fd6" d="M1478 2258.8L1479.4 2267.2"/>
+<path stroke="#b45fd6" d="M1461.9 2261.4L1463.3 2271"/>
+<path stroke="#b45fd6" d="M1445.7 2263.7L1447.1 2274.1"/>
+<path stroke="#b45fd6" d="M1429.5 2265.7L1430.8 2276.9"/>
+<path stroke="#b45fd6" d="M1413.3 2267.4L1414.4 2279.3"/>
+<path stroke="#b45fd6" d="M1397 2268.9L1398.1 2282.4"/>
+<path stroke="#b45fd6" d="M1380.7 2270.1L1381.6 2284.1"/>
+<path stroke="#b45fd6" d="M1364.4 2271L1365.1 2286.5"/>
+<path stroke="#b45fd6" d="M1348.1 2271.6L1348.6 2289.6"/>
+<path stroke="#b45fd6" d="M1331.7 2271.9L1332 2293.2"/>
+<path stroke="#b45fd6" d="M1315.4 2272L1315.3 2297.4"/>
+<path stroke="#b45fd6" d="M1299.1 2271.8L1298.5 2298.3"/>
+<path stroke="#b45fd6" d="M1270.3 2270.7L1269.4 2288.7"/>
+<path stroke="#b45fd6" d="M1254 2269.7L1252.6 2290.6"/>
+<path stroke="#b45fd6" d="M1206.3 2265.2L1206.1 2266.6"/>
+<path stroke="#b45fd6" d="M1190.1 2263.1L1189.8 2265.2"/>
+<path stroke="#b45fd6" d="M1174 2260.7L1173.5 2263.8"/>
+<path stroke="#b45fd6" d="M1157.9 2258.1L1156.9 2263.7"/>
+<path stroke="#b45fd6" d="M1141.8 2255.2L1140.5 2261.9"/>
+<path stroke="#b45fd6" d="M1125.8 2252L1124.3 2259.2"/>
+<path stroke="#b45fd6" d="M1109.8 2248.5L1108.1 2256"/>
+<path stroke="#b45fd6" d="M1093.9 2244.8L1092 2252.6"/>
+<path stroke="#b45fd6" d="M1078.1 2240.7L1075.4 2250.8"/>
+<path stroke="#b45fd6" d="M1062.3 2236.5L1059.3 2247.3"/>
+<path stroke="#b45fd6" d="M1046.6 2231.9L1043.4 2242.6"/>
+<path stroke="#b45fd6" d="M1031 2227.1L1027.8 2237.2"/>
+<path stroke="#ff9a3c" d="M985.8 2211.4L983.6 2217.1"/>
+<path stroke="#ff9a3c" d="M970.5 2205.5L968.5 2210.7"/>
+<path stroke="#ff9a3c" d="M955.4 2199.4L953.9 2203.1"/>
+<path stroke="#ff9a3c" d="M940.4 2193L939 2196.2"/>
+<path stroke="#ff9a3c" d="M925.4 2186.4L924.3 2189"/>
+<path stroke="#ff9a3c" d="M910.6 2179.5L909.7 2181.4"/>
+<path stroke="#ff9a3c" d="M896 2172.3L895.3 2173.7"/>
+<path stroke="#ff9a3c" d="M881.4 2164.9L880.8 2166.1"/>
+<path stroke="#ff9a3c" d="M867 2157.3L866.5 2158.2"/>
+<path stroke="#ff9a3c" d="M852.7 2149.4L852.1 2150.5"/>
+<path stroke="#ff9a3c" d="M838.5 2141.3L837.8 2142.5"/>
+<path stroke="#ff9a3c" d="M824.5 2132.9L823.6 2134.3"/>
+<path stroke="#ff9a3c" d="M810.6 2124.3L809.5 2126.1"/>
+<path stroke="#ff9a3c" d="M796.9 2115.4L795.4 2117.6"/>
+<path stroke="#ff9a3c" d="M783.3 2106.3L781.6 2108.9"/>
+<path stroke="#ff9a3c" d="M769.9 2097L767.9 2099.9"/>
+<path stroke="#ff9a3c" d="M756.7 2087.4L754.3 2090.7"/>
+<path stroke="#ff9a3c" d="M743.6 2077.7L740.8 2081.3"/>
+<path stroke="#ff9a3c" d="M730.7 2067.7L727.6 2071.6"/>
+<path stroke="#ff9a3c" d="M717.9 2057.4L714.4 2061.8"/>
+<path stroke="#2fc46f" d="M681.6 2026.2L678.1 2030.2"/>
+<path stroke="#2fc46f" d="M669.6 2015.2L666.4 2018.6"/>
+<path stroke="#2fc46f" d="M657.8 2003.9L654.8 2007"/>
+<path stroke="#2fc46f" d="M646.1 1992.5L643.5 1995"/>
+<path stroke="#2fc46f" d="M634.7 1980.8L632.6 1982.8"/>
+<path stroke="#2fc46f" d="M623.5 1968.9L621.8 1970.5"/>
+<path stroke="#2fc46f" d="M612.4 1956.9L611.2 1958"/>
+<path stroke="#2fc46f" d="M601.6 1944.7L600.5 1945.6"/>
+<path stroke="#2fc46f" d="M591 1932.3L590 1933.1"/>
+<path stroke="#2fc46f" d="M580.6 1919.7L579.8 1920.3"/>
+<path stroke="#2fc46f" d="M570.4 1906.9L569.4 1907.7"/>
+<path stroke="#2fc46f" d="M560.5 1893.9L559.3 1894.8"/>
+<path stroke="#2fc46f" d="M550.7 1880.8L549.3 1881.9"/>
+<path stroke="#2fc46f" d="M541.2 1867.5L539.5 1868.8"/>
+<path stroke="#2fc46f" d="M531.9 1854.1L529.9 1855.5"/>
+<path stroke="#2fc46f" d="M522.9 1840.5L520.7 1842"/>
+<path stroke="#2fc46f" d="M514.1 1826.8L511.6 1828.3"/>
+<path stroke="#2fc46f" d="M505.5 1812.9L502.7 1814.6"/>
+<path stroke="#2fc46f" d="M497.2 1798.8L494.1 1800.6"/>
+<path stroke="#2fc46f" d="M489.1 1784.6L485.8 1786.5"/>
+<path stroke="#2fc46f" d="M481.2 1770.3L477.9 1772.1"/>
+<path stroke="#2fc46f" d="M473.6 1755.9L470.1 1757.7"/>
+<path stroke="#2fc46f" d="M466.3 1741.3L462.6 1743.1"/>
+<path stroke="#2fc46f" d="M459.2 1726.6L455.4 1728.4"/>
+<path stroke="#2fc46f" d="M452.3 1711.7L448.5 1713.5"/>
+<path stroke="#2fc46f" d="M440.9 1685.3L438.8 1686.2"/>
+<path stroke="#2fc46f" d="M434.7 1670.2L431.8 1671.3"/>
+<path stroke="#2fc46f" d="M424.6 1643.3L421.8 1644.2"/>
+<path stroke="#2fc46f" d="M419.1 1627.8L415.9 1628.9"/>
+<path stroke="#2fc46f" d="M414 1612.3L410.4 1613.5"/>
+<path stroke="#2fc46f" d="M409.1 1596.8L405 1598"/>
+<path stroke="#2fc46f" d="M404.5 1581.1L399.9 1582.4"/>
+<path stroke="#2fc46f" d="M400.2 1565.4L395.1 1566.7"/>
+<path stroke="#2fc46f" d="M396.1 1549.5L390.6 1550.9"/>
+<path stroke="#2fc46f" d="M392.3 1533.7L385.9 1535.1"/>
+<path stroke="#2fc46f" d="M388.8 1517.7L381.1 1519.3"/>
+<path stroke="#2fc46f" d="M385.5 1501.7L377.1 1503.3"/>
+<path stroke="#2fc46f" d="M382.5 1485.6L373.5 1487.2"/>
+<path stroke="#2fc46f" d="M379.8 1469.5L370.3 1471.1"/>
+<path stroke="#2fc46f" d="M377.4 1453.4L367.3 1454.8"/>
+<path stroke="#2fc46f" d="M375.2 1437.2L364.8 1438.5"/>
+<path stroke="#2fc46f" d="M372.1 1408.6L369.2 1408.8"/>
+<path stroke="#2fc46f" d="M370.7 1392.3L367.2 1392.6"/>
+<path stroke="#2fc46f" d="M369.6 1376L365.9 1376.2"/>
+<path stroke="#2fc46f" d="M368.8 1359.7L364.9 1359.9"/>
+<path stroke="#2fc46f" d="M368.3 1343.4L364.3 1343.5"/>
+<path stroke="#2fc46f" d="M368 1327L363.8 1327.1"/>
+<path stroke="#2fc46f" d="M368 1310.7L363.6 1310.7"/>
+<path stroke="#2fc46f" d="M368.3 1294.4L363.7 1294.3"/>
+<path stroke="#2fc46f" d="M368.9 1278.1L364 1277.8"/>
+<path stroke="#2fc46f" d="M369.8 1261.8L364.7 1261.4"/>
+<path stroke="#2fc46f" d="M370.9 1245.5L365.6 1245"/>
+<path stroke="#2fc46f" d="M372.3 1229.2L366.9 1228.7"/>
+<path stroke="#2fc46f" d="M374 1213L368.4 1212.3"/>
+<path stroke="#2fc46f" d="M377.7 1184.4L374.8 1184"/>
+<path stroke="#2fc46f" d="M380.2 1168.2L377.1 1167.7"/>
+<path stroke="#2fc46f" d="M382.9 1152.1L379.7 1151.6"/>
+<path stroke="#2fc46f" d="M385.9 1136.1L382.6 1135.4"/>
+<path stroke="#2fc46f" d="M389.2 1120.1L385.5 1119.3"/>
+<path stroke="#2fc46f" d="M392.8 1104.2L388.9 1103.2"/>
+<path stroke="#2fc46f" d="M396.6 1088.3L392.5 1087.2"/>
+<path stroke="#2fc46f" d="M400.7 1072.5L396.3 1071.3"/>
+<path stroke="#2fc46f" d="M405.1 1056.8L400.5 1055.4"/>
+<path stroke="#2fc46f" d="M409.8 1041.1L405.1 1039.7"/>
+<path stroke="#2fc46f" d="M414.7 1025.5L409.9 1024"/>
+<path stroke="#2fc46f" d="M419.9 1010L414.9 1008.3"/>
+<path stroke="#2fc46f" d="M425.3 994.6L420.2 992.8"/>
+<path stroke="#2fc46f" d="M431 979.3L425.8 977.3"/>
+<path stroke="#2fc46f" d="M437 964.1L431.6 962"/>
+<path stroke="#2fc46f" d="M443.2 949L437.7 946.7"/>
+<path stroke="#2fc46f" d="M449.7 934.1L443.9 931.5"/>
+<path stroke="#b45fd6" d="M470.3 890.8L468.9 890.1"/>
+<path stroke="#b45fd6" d="M477.7 876.3L475.8 875.3"/>
+<path stroke="#b45fd6" d="M485.5 861.9L482.7 860.4"/>
+<path stroke="#b45fd6" d="M493.5 847.6L489.1 845.2"/>
+<path stroke="#b45fd6" d="M501.7 833.5L494.7 829.4"/>
+<path stroke="#b45fd6" d="M510.1 819.6L502.1 814.6"/>
+<path stroke="#b45fd6" d="M518.9 805.7L510.1 800.1"/>
+<path stroke="#b45fd6" d="M527.8 792.1L518.1 785.6"/>
+<path stroke="#b45fd6" d="M537 778.6L527 771.7"/>
+<path stroke="#b45fd6" d="M546.4 765.2L535.7 757.5"/>
+<path stroke="#b45fd6" d="M556 752L543.3 742.6"/>
+<path stroke="#b45fd6" d="M565.9 739L551.6 728"/>
+<path stroke="#b45fd6" d="M575.9 726.1L560.8 714"/>
+<path stroke="#b45fd6" d="M586.2 713.5L568.8 699.1"/>
+<path stroke="#b45fd6" d="M596.7 701L578.2 685.1"/>
+<path stroke="#b45fd6" d="M607.5 688.7L584.9 668.6"/>
+<path stroke="#b45fd6" d="M618.4 676.5L594.6 654.7"/>
+<path stroke="#b45fd6" d="M629.5 664.6L602.4 638.8"/>
+<path stroke="#b45fd6" d="M663.4 630.7L662.4 629.6"/>
+<path stroke="#b45fd6" d="M675.3 619.5L672.2 616.2"/>
+<path stroke="#b45fd6" d="M687.4 608.6L682.6 603.2"/>
+<path stroke="#b45fd6" d="M699.7 597.8L694.7 592"/>
+<path stroke="#b45fd6" d="M712.2 587.3L706 579.8"/>
+<path stroke="#b45fd6" d="M724.8 577L718.1 568.5"/>
+<path stroke="#b45fd6" d="M737.7 566.9L730.4 557.4"/>
+<path stroke="#b45fd6" d="M750.7 557L742.9 546.5"/>
+<path stroke="#b45fd6" d="M763.9 547.3L755.4 535.6"/>
+<path stroke="#b45fd6" d="M777.2 537.9L767.6 524"/>
+<path stroke="#b45fd6" d="M790.7 528.7L780.4 513.3"/>
+<path stroke="#b45fd6" d="M804.3 519.7L792.7 501.7"/>
+<path stroke="#b45fd6" d="M818.2 511L805 489.8"/>
+<path stroke="#b45fd6" d="M832.1 502.5L816.8 476.8"/>
+<path stroke="#b45fd6" d="M846.2 494.3L830.2 466.4"/>
+<path stroke="#b45fd6" d="M860.4 486.3L843 454.6"/>
+<path stroke="#b45fd6" d="M874.8 478.5L856.3 443.6"/>
+<path stroke="#b45fd6" d="M889.3 471L870.5 434"/>
+<path stroke="#b45fd6" d="M932.5 450.4L932 449.1"/>
+<path stroke="#b45fd6" d="M947.5 443.9L945 437.9"/>
+<path stroke="#b45fd6" d="M962.6 437.6L959.6 430.3"/>
+<path stroke="#b45fd6" d="M977.8 431.6L974.9 424"/>
+<path stroke="#b45fd6" d="M993.1 425.9L988.9 414.5"/>
+<path stroke="#b45fd6" d="M1008.5 420.4L1003.7 406.7"/>
+<path stroke="#b45fd6" d="M1023.9 415.2L1017.8 396.4"/>
+<path stroke="#b45fd6" d="M1039.5 410.3L1032.7 388.3"/>
+<path stroke="#b45fd6" d="M1085.6 397.3L1085.3 395.9"/>
+<path stroke="#b45fd6" d="M1101.5 393.4L1100.2 388.1"/>
+<path stroke="#b45fd6" d="M1117.4 389.8L1116.1 383.8"/>
+<path stroke="#b45fd6" d="M1133.4 386.5L1132 379.5"/>
+<path stroke="#b45fd6" d="M1149.4 383.4L1148.1 376"/>
+<path stroke="#b45fd6" d="M1165.5 380.6L1164.2 372.5"/>
+<path stroke="#b45fd6" d="M1181.7 378.1L1180.3 369.1"/>
+<path stroke="#b45fd6" d="M1197.8 375.9L1196.5 365.5"/>
+<path stroke="#b45fd6" d="M1214.1 373.9L1212.7 362"/>
+<path stroke="#b45fd6" d="M1230.3 372.2L1228.8 356.5"/>
+<path stroke="#b45fd6" d="M1246.6 370.8L1245.1 351.6"/>
+<path stroke="#b45fd6" d="M1262.9 369.7L1261.6 348.7"/>
+<path stroke="#b45fd6" d="M1279.2 368.9L1278.2 345"/>
+<path stroke="#b45fd6" d="M1295.5 368.3L1294.8 340.5"/>
+<path stroke="#b45fd6" d="M1311.8 368L1311.6 339.8"/>
+</g><g id="st">
+<g data-s="0" class="dup"><circle class="hit" cx="1359.2" cy="380.8" r="11"/><circle cx="1359.2" cy="380.8" r="4.2"/><text transform="translate(1360.2 358.4) rotate(-87.6)" dy=".34em">North Station</text></g>
+<g data-s="1"><circle class="hit" cx="1375.3" cy="381.6" r="11"/><circle cx="1375.3" cy="381.6" r="4.2"/><text transform="translate(1376.8 357) rotate(-86.6)" dy=".34em">Chelsea</text></g>
+<g data-s="2"><circle class="hit" cx="1391.4" cy="382.7" r="11"/><circle cx="1391.4" cy="382.7" r="4.2"/><text transform="translate(1393.6 353.4) rotate(-85.6)" dy=".34em">River Works</text></g>
+<g data-s="3"><circle class="hit" cx="1407.5" cy="384.1" r="11"/><circle cx="1407.5" cy="384.1" r="4.2"/><text transform="translate(1410.4 353.2) rotate(-84.7)" dy=".34em">Lynn Interim</text></g>
+<g data-s="4"><circle class="hit" cx="1423.5" cy="385.7" r="11"/><circle cx="1423.5" cy="385.7" r="4.2"/><text transform="translate(1427.1 353.9) rotate(-83.7)" dy=".34em">Swampscott</text></g>
+<g data-s="5"><circle class="hit" cx="1439.5" cy="387.6" r="11"/><circle cx="1439.5" cy="387.6" r="4.2"/><text transform="translate(1444 352.5) rotate(-82.7)" dy=".34em">Salem</text></g>
+<g data-s="6"><circle class="hit" cx="1455.5" cy="389.8" r="11"/><circle cx="1455.5" cy="389.8" r="4.2"/><text transform="translate(1460.8 353.3) rotate(-81.7)" dy=".34em">Beverly</text></g>
+<g data-s="7"><circle class="hit" cx="1471.5" cy="392.3" r="11"/><circle cx="1471.5" cy="392.3" r="4.2"/><text transform="translate(1477.7 353.8) rotate(-80.7)" dy=".34em">North Beverly</text></g>
+<g data-s="8"><circle class="hit" cx="1487.3" cy="395" r="11"/><circle cx="1487.3" cy="395" r="4.2"/><text transform="translate(1494.6 355) rotate(-79.7)" dy=".34em">Hamilton/Wenham</text></g>
+<g data-s="9"><circle class="hit" cx="1503.2" cy="398" r="11"/><circle cx="1503.2" cy="398" r="4.2"/><text transform="translate(1512 353.5) rotate(-78.8)" dy=".34em">Ipswich</text></g>
+<g data-s="10"><circle class="hit" cx="1519" cy="401.3" r="11"/><circle cx="1519" cy="401.3" r="4.2"/><text transform="translate(1529.1 354.4) rotate(-77.8)" dy=".34em">Rowley</text></g>
+<g data-s="11"><circle class="hit" cx="1534.7" cy="404.8" r="11"/><circle cx="1534.7" cy="404.8" r="4.2"/><text transform="translate(1546.6 354.2) rotate(-76.8)" dy=".34em">Newburyport</text></g>
+<g data-s="12" class="dup"><circle class="hit" cx="1562.3" cy="411.8" r="11"/><circle cx="1562.3" cy="411.8" r="4.2"/><text transform="translate(1571.8 376.1) rotate(-75.1)" dy=".34em">Beverly</text></g>
+<g data-s="13"><circle class="hit" cx="1577.8" cy="416.1" r="11"/><circle cx="1577.8" cy="416.1" r="4.2"/><text transform="translate(1588.3 379.3) rotate(-74.1)" dy=".34em">Montserrat</text></g>
+<g data-s="14"><circle class="hit" cx="1593.3" cy="420.6" r="11"/><circle cx="1593.3" cy="420.6" r="4.2"/><text transform="translate(1604.9 382.4) rotate(-73.1)" dy=".34em">Beverly Farms</text></g>
+<g data-s="15"><circle class="hit" cx="1608.7" cy="425.4" r="11"/><circle cx="1608.7" cy="425.4" r="4.2"/><text transform="translate(1621.5 385.6) rotate(-72.1)" dy=".34em">Manchester</text></g>
+<g data-s="16"><circle class="hit" cx="1624" cy="430.5" r="11"/><circle cx="1624" cy="430.5" r="4.2"/><text transform="translate(1638.8 387.1) rotate(-71.1)" dy=".34em">West Gloucester</text></g>
+<g data-s="17"><circle class="hit" cx="1639.2" cy="435.9" r="11"/><circle cx="1639.2" cy="435.9" r="6.5"/><text transform="translate(1655.3 391.3) rotate(-70.1)" dy=".34em" class="big">Gloucester</text></g>
+<g data-s="18"><circle class="hit" cx="1654.3" cy="441.5" r="11"/><circle cx="1654.3" cy="441.5" r="4.2"/><text transform="translate(1672.3 394.2) rotate(-69.2)" dy=".34em">Rockport</text></g>
+<g data-s="19"><circle class="hit" cx="1698.1" cy="459.4" r="11"/><circle cx="1698.1" cy="459.4" r="4.2"/><text transform="translate(1707 439) rotate(-66.3)" dy=".34em">Bowdoin</text></g>
+<g data-s="20"><circle class="hit" cx="1712.8" cy="466" r="11"/><circle cx="1712.8" cy="466" r="4.2"/><text transform="translate(1722 446) rotate(-65.3)" dy=".34em">Government Center</text></g>
+<g data-s="21"><circle class="hit" cx="1727.4" cy="472.9" r="11"/><circle cx="1727.4" cy="472.9" r="4.2"/><text transform="translate(1736.9 453) rotate(-64.3)" dy=".34em">State</text></g>
+<g data-s="22"><circle class="hit" cx="1741.9" cy="480" r="11"/><circle cx="1741.9" cy="480" r="4.2"/><text transform="translate(1751.9 460) rotate(-63.3)" dy=".34em">Aquarium</text></g>
+<g data-s="23"><circle class="hit" cx="1756.2" cy="487.3" r="11"/><circle cx="1756.2" cy="487.3" r="4.2"/><text transform="translate(1766.9 466.8) rotate(-62.4)" dy=".34em">Maverick</text></g>
+<g data-s="24"><circle class="hit" cx="1770.4" cy="494.9" r="11"/><circle cx="1770.4" cy="494.9" r="4.2"/><text transform="translate(1781.8 474.2) rotate(-61.4)" dy=".34em">Airport</text></g>
+<g data-s="25"><circle class="hit" cx="1784.5" cy="502.8" r="11"/><circle cx="1784.5" cy="502.8" r="4.2"/><text transform="translate(1796.5 481.8) rotate(-60.4)" dy=".34em">Wood Island</text></g>
+<g data-s="26"><circle class="hit" cx="1798.5" cy="510.9" r="11"/><circle cx="1798.5" cy="510.9" r="4.2"/><text transform="translate(1811.3 489.2) rotate(-59.4)" dy=".34em">Orient Heights</text></g>
+<g data-s="27"><circle class="hit" cx="1812.3" cy="519.2" r="11"/><circle cx="1812.3" cy="519.2" r="4.2"/><text transform="translate(1825.7 497.4) rotate(-58.4)" dy=".34em">Suffolk Downs</text></g>
+<g data-s="28"><circle class="hit" cx="1825.9" cy="527.8" r="11"/><circle cx="1825.9" cy="527.8" r="4.2"/><text transform="translate(1840 505.8) rotate(-57.4)" dy=".34em">Beachmont</text></g>
+<g data-s="29"><circle class="hit" cx="1839.5" cy="536.6" r="11"/><circle cx="1839.5" cy="536.6" r="4.2"/><text transform="translate(1854.1 514.5) rotate(-56.5)" dy=".34em">Revere Beach</text></g>
+<g data-s="30"><circle class="hit" cx="1852.8" cy="545.6" r="11"/><circle cx="1852.8" cy="545.6" r="6.5"/><text transform="translate(1868 523.5) rotate(-55.5)" dy=".34em" class="big">Wonderland</text></g>
+<g data-s="31" class="dup"><circle class="hit" cx="1891.1" cy="573.4" r="11"/><circle cx="1891.1" cy="573.4" r="4.2"/><text transform="translate(1904.7 555.5) rotate(-52.6)" dy=".34em">South Station</text></g>
+<g data-s="32"><circle class="hit" cx="1903.8" cy="583.3" r="11"/><circle cx="1903.8" cy="583.3" r="4.2"/><text transform="translate(1917.9 565.5) rotate(-51.6)" dy=".34em">Courthouse</text></g>
+<g data-s="33"><circle class="hit" cx="1916.4" cy="593.4" r="11"/><circle cx="1916.4" cy="593.4" r="4.2"/><text transform="translate(1931 575.6) rotate(-50.6)" dy=".34em">World Trade Center</text></g>
+<g data-s="34"><circle class="hit" cx="1928.7" cy="603.7" r="11"/><circle cx="1928.7" cy="603.7" r="4.2"/><text transform="translate(1943.8 586) rotate(-49.6)" dy=".34em">Silver Line Way</text></g>
+<g data-s="35" class="dup"><circle class="hit" cx="1940.9" cy="614.3" r="11"/><circle cx="1940.9" cy="614.3" r="4.2"/><text transform="translate(1956.6 596.5) rotate(-48.7)" dy=".34em">Airport</text></g>
+<g data-s="36"><circle class="hit" cx="1953" cy="625" r="11"/><circle cx="1953" cy="625" r="4.2"/><text transform="translate(1969.5 606.9) rotate(-47.7)" dy=".34em">Eastern Avenue</text></g>
+<g data-s="37"><circle class="hit" cx="1964.8" cy="636" r="11"/><circle cx="1964.8" cy="636" r="4.2"/><text transform="translate(1981.7 618) rotate(-46.7)" dy=".34em">Box District</text></g>
+<g data-s="38"><circle class="hit" cx="1976.4" cy="647.2" r="11"/><circle cx="1976.4" cy="647.2" r="4.2"/><text transform="translate(1993.7 629.5) rotate(-45.7)" dy=".34em">Bellingham Square</text></g>
+<g data-s="39" class="dup"><circle class="hit" cx="1987.9" cy="658.5" r="11"/><circle cx="1987.9" cy="658.5" r="4.2"/><text transform="translate(2005.4 641.2) rotate(-44.7)" dy=".34em">Chelsea</text></g>
+<g data-s="40" class="dup"><circle class="hit" cx="2020.3" cy="693" r="11"/><circle cx="2020.3" cy="693" r="4.2"/><text transform="translate(2037 678) rotate(-41.8)" dy=".34em">South Station</text></g>
+<g data-s="41" class="dup"><circle class="hit" cx="2030.9" cy="705.1" r="11"/><circle cx="2030.9" cy="705.1" r="4.2"/><text transform="translate(2049.5 689) rotate(-40.9)" dy=".34em">JFK/UMass</text></g>
+<g data-s="42" class="dup"><circle class="hit" cx="2041.4" cy="717.3" r="11"/><circle cx="2041.4" cy="717.3" r="4.2"/><text transform="translate(2064 698.4) rotate(-39.9)" dy=".34em">Quincy Center</text></g>
+<g data-s="43"><circle class="hit" cx="2051.6" cy="729.8" r="11"/><circle cx="2051.6" cy="729.8" r="4.2"/><text transform="translate(2076.5 709.7) rotate(-38.9)" dy=".34em">Weymouth Landing</text></g>
+<g data-s="44"><circle class="hit" cx="2061.6" cy="742.4" r="11"/><circle cx="2061.6" cy="742.4" r="4.2"/><text transform="translate(2087.9 722) rotate(-37.9)" dy=".34em">East Weymouth</text></g>
+<g data-s="45"><circle class="hit" cx="2071.4" cy="755.3" r="11"/><circle cx="2071.4" cy="755.3" r="4.2"/><text transform="translate(2097.9 735.4) rotate(-36.9)" dy=".34em">West Hingham</text></g>
+<g data-s="46"><circle class="hit" cx="2081" cy="768.2" r="11"/><circle cx="2081" cy="768.2" r="4.2"/><text transform="translate(2108.4 748.4) rotate(-35.9)" dy=".34em">Nantasket Junction</text></g>
+<g data-s="47"><circle class="hit" cx="2090.4" cy="781.4" r="11"/><circle cx="2090.4" cy="781.4" r="4.2"/><text transform="translate(2119.1 761.2) rotate(-35)" dy=".34em">Cohasset</text></g>
+<g data-s="48"><circle class="hit" cx="2099.5" cy="794.7" r="11"/><circle cx="2099.5" cy="794.7" r="4.2"/><text transform="translate(2131 773.4) rotate(-34)" dy=".34em">North Scituate</text></g>
+<g data-s="49"><circle class="hit" cx="2108.4" cy="808.1" r="11"/><circle cx="2108.4" cy="808.1" r="4.2"/><text transform="translate(2143 785.7) rotate(-33)" dy=".34em">Greenbush</text></g>
+<g data-s="50" class="dup"><circle class="hit" cx="2133.1" cy="848.4" r="11"/><circle cx="2133.1" cy="848.4" r="4.2"/><text transform="translate(2152.6 837.1) rotate(-30.1)" dy=".34em">South Station</text></g>
+<g data-s="51" class="dup"><circle class="hit" cx="2141.1" cy="862.4" r="11"/><circle cx="2141.1" cy="862.4" r="4.2"/><text transform="translate(2162.5 850.5) rotate(-29.1)" dy=".34em">JFK/UMass</text></g>
+<g data-s="52" class="dup"><circle class="hit" cx="2148.8" cy="876.6" r="11"/><circle cx="2148.8" cy="876.6" r="4.2"/><text transform="translate(2174.8 862.7) rotate(-28.1)" dy=".34em">Quincy Center</text></g>
+<g data-s="53" class="dup"><circle class="hit" cx="2156.3" cy="890.9" r="11"/><circle cx="2156.3" cy="890.9" r="4.2"/><text transform="translate(2185 876.1) rotate(-27.2)" dy=".34em">Braintree</text></g>
+<g data-s="54"><circle class="hit" cx="2163.6" cy="905.3" r="11"/><circle cx="2163.6" cy="905.3" r="4.2"/><text transform="translate(2196.1 889.3) rotate(-26.2)" dy=".34em">South Weymouth</text></g>
+<g data-s="55"><circle class="hit" cx="2170.6" cy="919.8" r="11"/><circle cx="2170.6" cy="919.8" r="4.2"/><text transform="translate(2206.4 903) rotate(-25.2)" dy=".34em">Abington</text></g>
+<g data-s="56"><circle class="hit" cx="2177.3" cy="934.5" r="11"/><circle cx="2177.3" cy="934.5" r="4.2"/><text transform="translate(2214.9 917.5) rotate(-24.2)" dy=".34em">Whitman</text></g>
+<g data-s="57"><circle class="hit" cx="2183.8" cy="949.2" r="11"/><circle cx="2183.8" cy="949.2" r="4.2"/><text transform="translate(2224.5 931.7) rotate(-23.2)" dy=".34em">Hanson</text></g>
+<g data-s="58"><circle class="hit" cx="2190" cy="964.1" r="11"/><circle cx="2190" cy="964.1" r="4.2"/><text transform="translate(2233.8 946.2) rotate(-22.2)" dy=".34em">Halifax</text></g>
+<g data-s="59"><circle class="hit" cx="2196" cy="979.1" r="11"/><circle cx="2196" cy="979.1" r="4.2"/><text transform="translate(2244.3 960.2) rotate(-21.3)" dy=".34em">Kingston</text></g>
+<g data-s="60" class="dup"><circle class="hit" cx="2212" cy="1023.6" r="11"/><circle cx="2212" cy="1023.6" r="4.2"/><text transform="translate(2233.3 1016.5) rotate(-18.4)" dy=".34em">South Station</text></g>
+<g data-s="61" class="dup"><circle class="hit" cx="2217" cy="1038.9" r="11"/><circle cx="2217" cy="1038.9" r="4.2"/><text transform="translate(2240.4 1031.6) rotate(-17.4)" dy=".34em">JFK/UMass</text></g>
+<g data-s="62" class="dup"><circle class="hit" cx="2221.7" cy="1054.3" r="11"/><circle cx="2221.7" cy="1054.3" r="4.2"/><text transform="translate(2249.9 1046) rotate(-16.4)" dy=".34em">Quincy Center</text></g>
+<g data-s="63" class="dup"><circle class="hit" cx="2226.1" cy="1069.8" r="11"/><circle cx="2226.1" cy="1069.8" r="4.2"/><text transform="translate(2257.2 1061.2) rotate(-15.4)" dy=".34em">Braintree</text></g>
+<g data-s="64"><circle class="hit" cx="2230.3" cy="1085.4" r="11"/><circle cx="2230.3" cy="1085.4" r="4.2"/><text transform="translate(2264.5 1076.6) rotate(-14.5)" dy=".34em">Holbrook/Randolph</text></g>
+<g data-s="65"><circle class="hit" cx="2234.1" cy="1101.1" r="11"/><circle cx="2234.1" cy="1101.1" r="4.2"/><text transform="translate(2271.7 1092.1) rotate(-13.5)" dy=".34em">Montello</text></g>
+<g data-s="66"><circle class="hit" cx="2237.8" cy="1116.8" r="11"/><circle cx="2237.8" cy="1116.8" r="6.5"/><text transform="translate(2276.9 1108.1) rotate(-12.5)" dy=".34em" class="big">Brockton</text></g>
+<g data-s="67"><circle class="hit" cx="2241.1" cy="1132.6" r="11"/><circle cx="2241.1" cy="1132.6" r="4.2"/><text transform="translate(2281.9 1124.2) rotate(-11.5)" dy=".34em">Campello</text></g>
+<g data-s="68"><circle class="hit" cx="2244.2" cy="1148.4" r="11"/><circle cx="2244.2" cy="1148.4" r="4.2"/><text transform="translate(2290.3 1139.8) rotate(-10.5)" dy=".34em">Bridgewater</text></g>
+<g data-s="69"><circle class="hit" cx="2247" cy="1164.3" r="11"/><circle cx="2247" cy="1164.3" r="4.2"/><text transform="translate(2299.9 1155.4) rotate(-9.5)" dy=".34em">Middleborough</text></g>
+<g data-s="70"><circle class="hit" cx="2249.5" cy="1180.2" r="11"/><circle cx="2249.5" cy="1180.2" r="4.2"/><text transform="translate(2303.1 1172.1) rotate(-8.6)" dy=".34em">East Taunton</text></g>
+<g data-s="71"><circle class="hit" cx="2251.8" cy="1196.2" r="11"/><circle cx="2251.8" cy="1196.2" r="4.2"/><text transform="translate(2318.5 1187.3) rotate(-7.6)" dy=".34em">Church Street</text></g>
+<g data-s="72"><circle class="hit" cx="2253.8" cy="1212.2" r="11"/><circle cx="2253.8" cy="1212.2" r="6.5"/><text transform="translate(2322.7 1204.2) rotate(-6.6)" dy=".34em" class="big">New Bedford</text></g>
+<g data-s="73" class="dup"><circle class="hit" cx="2256.6" cy="1240.4" r="11"/><circle cx="2256.6" cy="1240.4" r="4.2"/><text transform="translate(2310.6 1235.9) rotate(-4.9)" dy=".34em">East Taunton</text></g>
+<g data-s="74"><circle class="hit" cx="2257.9" cy="1256.5" r="11"/><circle cx="2257.9" cy="1256.5" r="4.2"/><text transform="translate(2318.1 1252.4) rotate(-3.9)" dy=".34em">Freetown</text></g>
+<g data-s="75"><circle class="hit" cx="2258.8" cy="1272.6" r="11"/><circle cx="2258.8" cy="1272.6" r="4.2"/><text transform="translate(2323.2 1269.4) rotate(-2.9)" dy=".34em">Fall River Depot</text></g>
+<g data-s="76"><circle class="hit" cx="2260" cy="1319.9" r="11"/><circle cx="2260" cy="1319.9" r="4.2"/><text transform="translate(2286.7 1319.9) rotate(-0)" dy=".34em">Alewife</text></g>
+<g data-s="77"><circle class="hit" cx="2259.9" cy="1336" r="11"/><circle cx="2259.9" cy="1336" r="4.2"/><text transform="translate(2285.8 1336.5) rotate(1)" dy=".34em">Davis</text></g>
+<g data-s="78"><circle class="hit" cx="2259.5" cy="1352.1" r="11"/><circle cx="2259.5" cy="1352.1" r="4.2"/><text transform="translate(2285 1353) rotate(2)" dy=".34em">Porter</text></g>
+<g data-s="79"><circle class="hit" cx="2258.8" cy="1368.3" r="11"/><circle cx="2258.8" cy="1368.3" r="6.5"/><text transform="translate(2283.8 1369.5) rotate(2.9)" dy=".34em" class="big">Harvard</text></g>
+<g data-s="80"><circle class="hit" cx="2257.8" cy="1384.3" r="11"/><circle cx="2257.8" cy="1384.3" r="4.2"/><text transform="translate(2282 1386) rotate(3.9)" dy=".34em">Central</text></g>
+<g data-s="81"><circle class="hit" cx="2256.6" cy="1400.4" r="11"/><circle cx="2256.6" cy="1400.4" r="4.2"/><text transform="translate(2279.8 1402.4) rotate(4.9)" dy=".34em">Kendall/MIT</text></g>
+<g data-s="82"><circle class="hit" cx="2255" cy="1416.5" r="11"/><circle cx="2255" cy="1416.5" r="4.2"/><text transform="translate(2277.5 1418.8) rotate(5.9)" dy=".34em">Charles/MGH</text></g>
+<g data-s="83"><circle class="hit" cx="2253.2" cy="1432.5" r="11"/><circle cx="2253.2" cy="1432.5" r="4.2"/><text transform="translate(2275.3 1435.2) rotate(6.9)" dy=".34em">Park Street</text></g>
+<g data-s="84"><circle class="hit" cx="2251.2" cy="1448.5" r="11"/><circle cx="2251.2" cy="1448.5" r="6.5"/><text transform="translate(2273.2 1451.5) rotate(7.9)" dy=".34em" class="big">Downtown Crossing</text></g>
+<g data-s="85"><circle class="hit" cx="2248.8" cy="1464.5" r="11"/><circle cx="2248.8" cy="1464.5" r="4.2"/><text transform="translate(2271 1467.9) rotate(8.8)" dy=".34em">South Station</text></g>
+<g data-s="86"><circle class="hit" cx="2246.2" cy="1480.4" r="11"/><circle cx="2246.2" cy="1480.4" r="4.2"/><text transform="translate(2269 1484.3) rotate(9.8)" dy=".34em">Broadway</text></g>
+<g data-s="87"><circle class="hit" cx="2243.3" cy="1496.2" r="11"/><circle cx="2243.3" cy="1496.2" r="4.2"/><text transform="translate(2266.8 1500.7) rotate(10.8)" dy=".34em">Andrew</text></g>
+<g data-s="88"><circle class="hit" cx="2240.2" cy="1512" r="11"/><circle cx="2240.2" cy="1512" r="4.2"/><text transform="translate(2264.2 1517.1) rotate(11.8)" dy=".34em">JFK/UMass</text></g>
+<g data-s="89"><circle class="hit" cx="2236.7" cy="1527.8" r="11"/><circle cx="2236.7" cy="1527.8" r="4.2"/><text transform="translate(2261.3 1533.4) rotate(12.8)" dy=".34em">Savin Hill</text></g>
+<g data-s="90"><circle class="hit" cx="2233" cy="1543.5" r="11"/><circle cx="2233" cy="1543.5" r="6.5"/><text transform="translate(2258.2 1549.6) rotate(13.8)" dy=".34em" class="big">Fields Corner</text></g>
+<g data-s="91"><circle class="hit" cx="2229.1" cy="1559.1" r="11"/><circle cx="2229.1" cy="1559.1" r="4.2"/><text transform="translate(2254.5 1565.8) rotate(14.7)" dy=".34em">Shawmut</text></g>
+<g data-s="92"><circle class="hit" cx="2224.8" cy="1574.7" r="11"/><circle cx="2224.8" cy="1574.7" r="6.5"/><text transform="translate(2250.7 1582) rotate(15.7)" dy=".34em" class="big">Ashmont</text></g>
+<g data-s="93" class="dup"><circle class="hit" cx="2216.7" cy="1601.9" r="11"/><circle cx="2216.7" cy="1601.9" r="4.2"/><text transform="translate(2242.4 1610) rotate(17.5)" dy=".34em">Ashmont</text></g>
+<g data-s="94"><circle class="hit" cx="2211.8" cy="1617.3" r="11"/><circle cx="2211.8" cy="1617.3" r="4.2"/><text transform="translate(2237.6 1625.9) rotate(18.4)" dy=".34em">Cedar Grove</text></g>
+<g data-s="95"><circle class="hit" cx="2206.5" cy="1632.5" r="11"/><circle cx="2206.5" cy="1632.5" r="4.2"/><text transform="translate(2232.6 1641.7) rotate(19.4)" dy=".34em">Butler</text></g>
+<g data-s="96"><circle class="hit" cx="2201" cy="1647.7" r="11"/><circle cx="2201" cy="1647.7" r="4.2"/><text transform="translate(2227.1 1657.4) rotate(20.4)" dy=".34em">Milton</text></g>
+<g data-s="97"><circle class="hit" cx="2195.3" cy="1662.8" r="11"/><circle cx="2195.3" cy="1662.8" r="4.2"/><text transform="translate(2221.2 1672.9) rotate(21.4)" dy=".34em">Central Avenue</text></g>
+<g data-s="98"><circle class="hit" cx="2189.3" cy="1677.7" r="11"/><circle cx="2189.3" cy="1677.7" r="4.2"/><text transform="translate(2215.2 1688.4) rotate(22.4)" dy=".34em">Valley Road</text></g>
+<g data-s="99"><circle class="hit" cx="2183" cy="1692.6" r="11"/><circle cx="2183" cy="1692.6" r="4.2"/><text transform="translate(2208.9 1703.7) rotate(23.4)" dy=".34em">Capen Street</text></g>
+<g data-s="100"><circle class="hit" cx="2176.5" cy="1707.3" r="11"/><circle cx="2176.5" cy="1707.3" r="6.5"/><text transform="translate(2202.2 1719) rotate(24.3)" dy=".34em" class="big">Mattapan</text></g>
+<g data-s="101" class="dup"><circle class="hit" cx="2164.4" cy="1733.1" r="11"/><circle cx="2164.4" cy="1733.1" r="4.2"/><text transform="translate(2186.4 1743.8) rotate(26.1)" dy=".34em">JFK/UMass</text></g>
+<g data-s="102"><circle class="hit" cx="2157.2" cy="1747.5" r="11"/><circle cx="2157.2" cy="1747.5" r="4.2"/><text transform="translate(2181.8 1760.1) rotate(27)" dy=".34em">North Quincy</text></g>
+<g data-s="103"><circle class="hit" cx="2149.7" cy="1761.8" r="11"/><circle cx="2149.7" cy="1761.8" r="4.2"/><text transform="translate(2174.7 1775.1) rotate(28)" dy=".34em">Wollaston</text></g>
+<g data-s="104"><circle class="hit" cx="2142" cy="1775.9" r="11"/><circle cx="2142" cy="1775.9" r="6.5"/><text transform="translate(2167.8 1790.2) rotate(29)" dy=".34em" class="big">Quincy Center</text></g>
+<g data-s="105"><circle class="hit" cx="2134.1" cy="1790" r="11"/><circle cx="2134.1" cy="1790" r="4.2"/><text transform="translate(2160.6 1805.3) rotate(30)" dy=".34em">Quincy Adams</text></g>
+<g data-s="106"><circle class="hit" cx="2125.9" cy="1803.9" r="11"/><circle cx="2125.9" cy="1803.9" r="4.2"/><text transform="translate(2153.6 1820.5) rotate(31)" dy=".34em">Braintree</text></g>
+<g data-s="107"><circle class="hit" cx="2110.9" cy="1828" r="11"/><circle cx="2110.9" cy="1828" r="4.2"/><text transform="translate(2129.9 1840.3) rotate(32.7)" dy=".34em">Tufts Med Center (SL)</text></g>
+<g data-s="108"><circle class="hit" cx="2102.1" cy="1841.5" r="11"/><circle cx="2102.1" cy="1841.5" r="4.2"/><text transform="translate(2121.1 1854.2) rotate(33.7)" dy=".34em">Herald St (SL)</text></g>
+<g data-s="109"><circle class="hit" cx="2093" cy="1854.9" r="11"/><circle cx="2093" cy="1854.9" r="4.2"/><text transform="translate(2111.9 1868) rotate(34.7)" dy=".34em">E Berkeley St (SL)</text></g>
+<g data-s="110"><circle class="hit" cx="2083.7" cy="1868" r="11"/><circle cx="2083.7" cy="1868" r="4.2"/><text transform="translate(2102.7 1881.7) rotate(35.7)" dy=".34em">W Dedham St (SL)</text></g>
+<g data-s="111"><circle class="hit" cx="2074.2" cy="1881.1" r="11"/><circle cx="2074.2" cy="1881.1" r="4.2"/><text transform="translate(2093.1 1895.1) rotate(36.6)" dy=".34em">W Newton St (SL)</text></g>
+<g data-s="112"><circle class="hit" cx="2064.5" cy="1893.9" r="11"/><circle cx="2064.5" cy="1893.9" r="4.2"/><text transform="translate(2083.2 1908.4) rotate(37.6)" dy=".34em">Worcester St (SL)</text></g>
+<g data-s="113"><circle class="hit" cx="2054.5" cy="1906.6" r="11"/><circle cx="2054.5" cy="1906.6" r="4.2"/><text transform="translate(2073.1 1921.4) rotate(38.6)" dy=".34em">Massachusetts Ave (SL)</text></g>
+<g data-s="114"><circle class="hit" cx="2044.3" cy="1919.1" r="11"/><circle cx="2044.3" cy="1919.1" r="4.2"/><text transform="translate(2062.7 1934.3) rotate(39.6)" dy=".34em">Lenox St (SL)</text></g>
+<g data-s="115"><circle class="hit" cx="2034" cy="1931.4" r="11"/><circle cx="2034" cy="1931.4" r="4.2"/><text transform="translate(2052.2 1947.1) rotate(40.6)" dy=".34em">Melnea Cass Blvd (SL)</text></g>
+<g data-s="116"><circle class="hit" cx="2023.4" cy="1943.6" r="11"/><circle cx="2023.4" cy="1943.6" r="6.5"/><text transform="translate(2041.5 1959.7) rotate(41.6)" dy=".34em" class="big">Nubian</text></g>
+<g data-s="117" class="dup"><circle class="hit" cx="1991.1" cy="1978.2" r="11"/><circle cx="1991.1" cy="1978.2" r="4.2"/><text transform="translate(2007.1 1993.9) rotate(44.4)" dy=".34em">South Station</text></g>
+<g data-s="118"><circle class="hit" cx="1979.7" cy="1989.6" r="11"/><circle cx="1979.7" cy="1989.6" r="4.2"/><text transform="translate(1996.6 2006.8) rotate(45.4)" dy=".34em">Newmarket</text></g>
+<g data-s="119"><circle class="hit" cx="1968.1" cy="2000.8" r="11"/><circle cx="1968.1" cy="2000.8" r="4.2"/><text transform="translate(1985.1 2018.7) rotate(46.4)" dy=".34em">Uphams Corner</text></g>
+<g data-s="120"><circle class="hit" cx="1956.4" cy="2011.8" r="11"/><circle cx="1956.4" cy="2011.8" r="4.2"/><text transform="translate(1973.7 2030.7) rotate(47.4)" dy=".34em">Four Corners/Geneva</text></g>
+<g data-s="121"><circle class="hit" cx="1944.4" cy="2022.7" r="11"/><circle cx="1944.4" cy="2022.7" r="4.2"/><text transform="translate(1962 2042.4) rotate(48.4)" dy=".34em">Talbot Avenue</text></g>
+<g data-s="122"><circle class="hit" cx="1932.2" cy="2033.3" r="11"/><circle cx="1932.2" cy="2033.3" r="4.2"/><text transform="translate(1950 2054) rotate(49.4)" dy=".34em">Morton Street</text></g>
+<g data-s="123"><circle class="hit" cx="1919.9" cy="2043.7" r="11"/><circle cx="1919.9" cy="2043.7" r="4.2"/><text transform="translate(1937.8 2065.2) rotate(50.3)" dy=".34em">Blue Hill Avenue</text></g>
+<g data-s="124"><circle class="hit" cx="1907.4" cy="2053.8" r="11"/><circle cx="1907.4" cy="2053.8" r="4.2"/><text transform="translate(1925.9 2076.9) rotate(51.3)" dy=".34em">Fairmount</text></g>
+<g data-s="125"><circle class="hit" cx="1894.7" cy="2063.8" r="11"/><circle cx="1894.7" cy="2063.8" r="4.2"/><text transform="translate(1913.5 2088.1) rotate(52.3)" dy=".34em">Readville</text></g>
+<g data-s="126" class="dup"><circle class="hit" cx="1856.6" cy="2091.8" r="11"/><circle cx="1856.6" cy="2091.8" r="4.2"/><text transform="translate(1869.4 2110.2) rotate(55.2)" dy=".34em">South Station</text></g>
+<g data-s="127" class="dup"><circle class="hit" cx="1843.3" cy="2100.9" r="11"/><circle cx="1843.3" cy="2100.9" r="4.2"/><text transform="translate(1856.2 2120.1) rotate(56.2)" dy=".34em">Back Bay</text></g>
+<g data-s="128" class="dup"><circle class="hit" cx="1829.8" cy="2109.7" r="11"/><circle cx="1829.8" cy="2109.7" r="4.2"/><text transform="translate(1842.9 2130) rotate(57.2)" dy=".34em">Ruggles</text></g>
+<g data-s="129" class="dup"><circle class="hit" cx="1816.2" cy="2118.4" r="11"/><circle cx="1816.2" cy="2118.4" r="4.2"/><text transform="translate(1830.3 2141) rotate(58.1)" dy=".34em">Forest Hills</text></g>
+<g data-s="130"><circle class="hit" cx="1802.4" cy="2126.8" r="11"/><circle cx="1802.4" cy="2126.8" r="4.2"/><text transform="translate(1817.6 2152.1) rotate(59.1)" dy=".34em">Hyde Park</text></g>
+<g data-s="131" class="dup"><circle class="hit" cx="1788.5" cy="2134.9" r="11"/><circle cx="1788.5" cy="2134.9" r="4.2"/><text transform="translate(1803.8 2161.5) rotate(60.1)" dy=".34em">Readville</text></g>
+<g data-s="132"><circle class="hit" cx="1774.5" cy="2142.8" r="11"/><circle cx="1774.5" cy="2142.8" r="4.2"/><text transform="translate(1790.3 2171.4) rotate(61.1)" dy=".34em">Route 128</text></g>
+<g data-s="133"><circle class="hit" cx="1760.3" cy="2150.5" r="11"/><circle cx="1760.3" cy="2150.5" r="4.2"/><text transform="translate(1777 2182) rotate(62.1)" dy=".34em">Canton Junction</text></g>
+<g data-s="134"><circle class="hit" cx="1746" cy="2157.9" r="11"/><circle cx="1746" cy="2157.9" r="4.2"/><text transform="translate(1763.4 2192.3) rotate(63.1)" dy=".34em">Sharon</text></g>
+<g data-s="135"><circle class="hit" cx="1731.5" cy="2165.1" r="11"/><circle cx="1731.5" cy="2165.1" r="4.2"/><text transform="translate(1751.1 2205.4) rotate(64)" dy=".34em">Mansfield</text></g>
+<g data-s="136"><circle class="hit" cx="1717" cy="2172.1" r="11"/><circle cx="1717" cy="2172.1" r="4.2"/><text transform="translate(1738.7 2218.8) rotate(65)" dy=".34em">Attleboro</text></g>
+<g data-s="137"><circle class="hit" cx="1702.3" cy="2178.7" r="11"/><circle cx="1702.3" cy="2178.7" r="4.2"/><text transform="translate(1724.9 2229.4) rotate(66)" dy=".34em">South Attleboro</text></g>
+<g data-s="138"><circle class="hit" cx="1687.5" cy="2185.2" r="11"/><circle cx="1687.5" cy="2185.2" r="6.5"/><text transform="translate(1710 2238) rotate(67)" dy=".34em" class="big">Pawtucket/Central Falls</text></g>
+<g data-s="139"><circle class="hit" cx="1672.6" cy="2191.4" r="11"/><circle cx="1672.6" cy="2191.4" r="6.5"/><text transform="translate(1695.4 2247.7) rotate(68)" dy=".34em" class="big">Providence</text></g>
+<g data-s="140"><circle class="hit" cx="1657.6" cy="2197.3" r="11"/><circle cx="1657.6" cy="2197.3" r="4.2"/><text transform="translate(1681.8 2260.2) rotate(69)" dy=".34em">TF Green Airport</text></g>
+<g data-s="141"><circle class="hit" cx="1642.5" cy="2202.9" r="11"/><circle cx="1642.5" cy="2202.9" r="4.2"/><text transform="translate(1669 2275.4) rotate(69.9)" dy=".34em">Wickford Junction</text></g>
+<g data-s="142" class="dup"><circle class="hit" cx="1615.7" cy="2212.3" r="11"/><circle cx="1615.7" cy="2212.3" r="4.2"/><text transform="translate(1626.9 2246.1) rotate(71.7)" dy=".34em">Canton Junction</text></g>
+<g data-s="143"><circle class="hit" cx="1600.3" cy="2217.2" r="11"/><circle cx="1600.3" cy="2217.2" r="4.2"/><text transform="translate(1611 2251.5) rotate(72.6)" dy=".34em">Canton Center</text></g>
+<g data-s="144"><circle class="hit" cx="1584.9" cy="2221.9" r="11"/><circle cx="1584.9" cy="2221.9" r="4.2"/><text transform="translate(1595.5 2257.9) rotate(73.6)" dy=".34em">Stoughton</text></g>
+<g data-s="145" class="dup"><circle class="hit" cx="1539.2" cy="2234.1" r="11"/><circle cx="1539.2" cy="2234.1" r="4.2"/><text transform="translate(1544.4 2255.9) rotate(76.5)" dy=".34em">South Station</text></g>
+<g data-s="146" class="dup"><circle class="hit" cx="1523.5" cy="2237.7" r="11"/><circle cx="1523.5" cy="2237.7" r="4.2"/><text transform="translate(1528.5 2260.3) rotate(77.5)" dy=".34em">Back Bay</text></g>
+<g data-s="147" class="dup"><circle class="hit" cx="1507.7" cy="2241.1" r="11"/><circle cx="1507.7" cy="2241.1" r="4.2"/><text transform="translate(1512.5 2264.7) rotate(78.5)" dy=".34em">Ruggles</text></g>
+<g data-s="148" class="dup"><circle class="hit" cx="1491.9" cy="2244.2" r="11"/><circle cx="1491.9" cy="2244.2" r="4.2"/><text transform="translate(1496.8 2270.4) rotate(79.5)" dy=".34em">Forest Hills</text></g>
+<g data-s="149" class="dup"><circle class="hit" cx="1476" cy="2247" r="11"/><circle cx="1476" cy="2247" r="4.2"/><text transform="translate(1480.9 2276.1) rotate(80.4)" dy=".34em">Hyde Park</text></g>
+<g data-s="150" class="dup"><circle class="hit" cx="1460.1" cy="2249.5" r="11"/><circle cx="1460.1" cy="2249.5" r="4.2"/><text transform="translate(1464.7 2279.9) rotate(81.4)" dy=".34em">Readville</text></g>
+<g data-s="151"><circle class="hit" cx="1444.1" cy="2251.8" r="11"/><circle cx="1444.1" cy="2251.8" r="4.2"/><text transform="translate(1448.3 2283.1) rotate(82.4)" dy=".34em">Endicott</text></g>
+<g data-s="152"><circle class="hit" cx="1428.1" cy="2253.8" r="11"/><circle cx="1428.1" cy="2253.8" r="4.2"/><text transform="translate(1431.8 2285.9) rotate(83.4)" dy=".34em">Dedham Corporate Center</text></g>
+<g data-s="153"><circle class="hit" cx="1412.1" cy="2255.5" r="11"/><circle cx="1412.1" cy="2255.5" r="4.2"/><text transform="translate(1415.3 2288.2) rotate(84.4)" dy=".34em">Islington</text></g>
+<g data-s="154"><circle class="hit" cx="1396" cy="2256.9" r="11"/><circle cx="1396" cy="2256.9" r="4.2"/><text transform="translate(1398.8 2291.4) rotate(85.4)" dy=".34em">Norwood Depot</text></g>
+<g data-s="155"><circle class="hit" cx="1379.9" cy="2258.1" r="11"/><circle cx="1379.9" cy="2258.1" r="4.2"/><text transform="translate(1382.2 2293.1) rotate(86.3)" dy=".34em">Norwood Central</text></g>
+<g data-s="156"><circle class="hit" cx="1363.8" cy="2259" r="11"/><circle cx="1363.8" cy="2259" r="4.2"/><text transform="translate(1365.5 2295.5) rotate(87.3)" dy=".34em">Windsor Gardens</text></g>
+<g data-s="157"><circle class="hit" cx="1347.7" cy="2259.6" r="11"/><circle cx="1347.7" cy="2259.6" r="4.2"/><text transform="translate(1348.9 2298.6) rotate(88.3)" dy=".34em">Walpole</text></g>
+<g data-s="158"><circle class="hit" cx="1331.6" cy="2259.9" r="11"/><circle cx="1331.6" cy="2259.9" r="4.2"/><text transform="translate(1332.1 2302.2) rotate(89.3)" dy=".34em">Norfolk</text></g>
+<g data-s="159"><circle class="hit" cx="1315.5" cy="2260" r="11"/><circle cx="1315.5" cy="2260" r="4.2"/><text transform="translate(1315.2 2306.4) rotate(270.3)" dy=".34em" text-anchor="end">Franklin</text></g>
+<g data-s="160"><circle class="hit" cx="1299.3" cy="2259.8" r="11"/><circle cx="1299.3" cy="2259.8" r="4.2"/><text transform="translate(1298.3 2307.3) rotate(271.3)" dy=".34em" text-anchor="end">Forge Park/495</text></g>
+<g data-s="161" class="dup"><circle class="hit" cx="1270.9" cy="2258.7" r="11"/><circle cx="1270.9" cy="2258.7" r="4.2"/><text transform="translate(1268.9 2297.7) rotate(273)" dy=".34em" text-anchor="end">Walpole</text></g>
+<g data-s="162"><circle class="hit" cx="1254.8" cy="2257.7" r="11"/><circle cx="1254.8" cy="2257.7" r="4.2"/><text transform="translate(1251.9 2299.6) rotate(274)" dy=".34em" text-anchor="end">Foxboro</text></g>
+<g data-s="163" class="dup"><circle class="hit" cx="1207.8" cy="2253.3" r="11"/><circle cx="1207.8" cy="2253.3" r="4.2"/><text transform="translate(1205.1 2275.6) rotate(276.9)" dy=".34em" text-anchor="end">South Station</text></g>
+<g data-s="164" class="dup"><circle class="hit" cx="1191.8" cy="2251.2" r="11"/><circle cx="1191.8" cy="2251.2" r="4.2"/><text transform="translate(1188.6 2274.1) rotate(277.8)" dy=".34em" text-anchor="end">Back Bay</text></g>
+<g data-s="165" class="dup"><circle class="hit" cx="1175.8" cy="2248.9" r="11"/><circle cx="1175.8" cy="2248.9" r="4.2"/><text transform="translate(1172.1 2272.7) rotate(278.8)" dy=".34em" text-anchor="end">Ruggles</text></g>
+<g data-s="166" class="dup"><circle class="hit" cx="1159.9" cy="2246.3" r="11"/><circle cx="1159.9" cy="2246.3" r="4.2"/><text transform="translate(1155.4 2272.6) rotate(279.8)" dy=".34em" text-anchor="end">Forest Hills</text></g>
+<g data-s="167"><circle class="hit" cx="1144" cy="2243.4" r="11"/><circle cx="1144" cy="2243.4" r="6.5"/><text transform="translate(1138.8 2270.7) rotate(280.8)" dy=".34em" text-anchor="end" class="big">Roslindale Village</text></g>
+<g data-s="168"><circle class="hit" cx="1128.2" cy="2240.2" r="11"/><circle cx="1128.2" cy="2240.2" r="4.2"/><text transform="translate(1122.4 2268) rotate(281.8)" dy=".34em" text-anchor="end">Bellevue</text></g>
+<g data-s="169"><circle class="hit" cx="1112.5" cy="2236.8" r="11"/><circle cx="1112.5" cy="2236.8" r="4.2"/><text transform="translate(1106.1 2264.8) rotate(282.8)" dy=".34em" text-anchor="end">Highland</text></g>
+<g data-s="170"><circle class="hit" cx="1096.8" cy="2233.1" r="11"/><circle cx="1096.8" cy="2233.1" r="4.2"/><text transform="translate(1089.9 2261.4) rotate(283.7)" dy=".34em" text-anchor="end">West Roxbury</text></g>
+<g data-s="171"><circle class="hit" cx="1081.1" cy="2229.1" r="11"/><circle cx="1081.1" cy="2229.1" r="4.2"/><text transform="translate(1073.2 2259.5) rotate(284.7)" dy=".34em" text-anchor="end">Hersey</text></g>
+<g data-s="172"><circle class="hit" cx="1065.6" cy="2224.9" r="11"/><circle cx="1065.6" cy="2224.9" r="4.2"/><text transform="translate(1056.8 2256) rotate(285.7)" dy=".34em" text-anchor="end">Needham Junction</text></g>
+<g data-s="173"><circle class="hit" cx="1050.1" cy="2220.4" r="11"/><circle cx="1050.1" cy="2220.4" r="4.2"/><text transform="translate(1040.9 2251.2) rotate(286.7)" dy=".34em" text-anchor="end">Needham Center</text></g>
+<g data-s="174"><circle class="hit" cx="1034.7" cy="2215.7" r="11"/><circle cx="1034.7" cy="2215.7" r="4.2"/><text transform="translate(1025.1 2245.8) rotate(287.7)" dy=".34em" text-anchor="end">Needham Heights</text></g>
+<g data-s="175"><circle class="hit" cx="990" cy="2200.2" r="11"/><circle cx="990" cy="2200.2" r="4.2"/><text transform="translate(980.5 2225.6) rotate(290.6)" dy=".34em" text-anchor="end">Oak Grove</text></g>
+<g data-s="176"><circle class="hit" cx="974.9" cy="2194.4" r="11"/><circle cx="974.9" cy="2194.4" r="6.5"/><text transform="translate(965.2 2219) rotate(291.5)" dy=".34em" text-anchor="end" class="big">Malden Center</text></g>
+<g data-s="177"><circle class="hit" cx="960" cy="2188.3" r="11"/><circle cx="960" cy="2188.3" r="6.5"/><text transform="translate(950.4 2211.4) rotate(292.5)" dy=".34em" text-anchor="end" class="big">Wellington</text></g>
+<g data-s="178"><circle class="hit" cx="945.1" cy="2182" r="11"/><circle cx="945.1" cy="2182" r="4.2"/><text transform="translate(935.4 2204.4) rotate(293.5)" dy=".34em" text-anchor="end">Assembly</text></g>
+<g data-s="179"><circle class="hit" cx="930.4" cy="2175.5" r="11"/><circle cx="930.4" cy="2175.5" r="6.5"/><text transform="translate(920.5 2197.2) rotate(294.5)" dy=".34em" text-anchor="end" class="big">Sullivan Square</text></g>
+<g data-s="180"><circle class="hit" cx="915.8" cy="2168.7" r="11"/><circle cx="915.8" cy="2168.7" r="4.2"/><text transform="translate(905.9 2189.5) rotate(295.5)" dy=".34em" text-anchor="end">Community College</text></g>
+<g data-s="181"><circle class="hit" cx="901.3" cy="2161.6" r="11"/><circle cx="901.3" cy="2161.6" r="4.2"/><text transform="translate(891.3 2181.7) rotate(296.5)" dy=".34em" text-anchor="end">North Station</text></g>
+<g data-s="182"><circle class="hit" cx="886.9" cy="2154.3" r="11"/><circle cx="886.9" cy="2154.3" r="6.5"/><text transform="translate(876.7 2174.1) rotate(297.4)" dy=".34em" text-anchor="end" class="big">Haymarket</text></g>
+<g data-s="183" class="dup"><circle class="hit" cx="872.7" cy="2146.7" r="11"/><circle cx="872.7" cy="2146.7" r="4.2"/><text transform="translate(862.2 2166.1) rotate(298.4)" dy=".34em" text-anchor="end">State</text></g>
+<g data-s="184" class="dup"><circle class="hit" cx="858.6" cy="2138.9" r="11"/><circle cx="858.6" cy="2138.9" r="4.2"/><text transform="translate(847.6 2158.3) rotate(299.4)" dy=".34em" text-anchor="end">Downtown Crossing</text></g>
+<g data-s="185"><circle class="hit" cx="844.6" cy="2130.9" r="11"/><circle cx="844.6" cy="2130.9" r="4.2"/><text transform="translate(833.2 2150.3) rotate(300.4)" dy=".34em" text-anchor="end">Chinatown</text></g>
+<g data-s="186"><circle class="hit" cx="830.7" cy="2122.6" r="11"/><circle cx="830.7" cy="2122.6" r="4.2"/><text transform="translate(818.9 2142) rotate(301.4)" dy=".34em" text-anchor="end">Tufts Medical Center</text></g>
+<g data-s="187"><circle class="hit" cx="817" cy="2114.1" r="11"/><circle cx="817" cy="2114.1" r="4.2"/><text transform="translate(804.7 2133.7) rotate(302.3)" dy=".34em" text-anchor="end">Back Bay</text></g>
+<g data-s="188"><circle class="hit" cx="803.5" cy="2105.4" r="11"/><circle cx="803.5" cy="2105.4" r="4.2"/><text transform="translate(790.5 2125.2) rotate(303.3)" dy=".34em" text-anchor="end">Massachusetts Avenue</text></g>
+<g data-s="189"><circle class="hit" cx="790.1" cy="2096.4" r="11"/><circle cx="790.1" cy="2096.4" r="6.5"/><text transform="translate(776.5 2116.3) rotate(304.3)" dy=".34em" text-anchor="end" class="big">Ruggles</text></g>
+<g data-s="190"><circle class="hit" cx="776.9" cy="2087.2" r="11"/><circle cx="776.9" cy="2087.2" r="6.5"/><text transform="translate(762.7 2107.2) rotate(305.3)" dy=".34em" text-anchor="end" class="big">Roxbury Crossing</text></g>
+<g data-s="191"><circle class="hit" cx="763.8" cy="2077.8" r="11"/><circle cx="763.8" cy="2077.8" r="4.2"/><text transform="translate(748.9 2098) rotate(306.3)" dy=".34em" text-anchor="end">Jackson Square</text></g>
+<g data-s="192"><circle class="hit" cx="750.9" cy="2068.1" r="11"/><circle cx="750.9" cy="2068.1" r="4.2"/><text transform="translate(735.4 2088.4) rotate(307.3)" dy=".34em" text-anchor="end">Stony Brook</text></g>
+<g data-s="193"><circle class="hit" cx="738.1" cy="2058.2" r="11"/><circle cx="738.1" cy="2058.2" r="4.2"/><text transform="translate(722 2078.6) rotate(308.2)" dy=".34em" text-anchor="end">Green Street</text></g>
+<g data-s="194"><circle class="hit" cx="725.5" cy="2048.2" r="11"/><circle cx="725.5" cy="2048.2" r="6.5"/><text transform="translate(708.7 2068.8) rotate(309.2)" dy=".34em" text-anchor="end" class="big">Forest Hills</text></g>
+<g data-s="195"><circle class="hit" cx="689.7" cy="2017.3" r="11"/><circle cx="689.7" cy="2017.3" r="4.2"/><text transform="translate(672 2036.8) rotate(312.1)" dy=".34em" text-anchor="end">Medford/Tufts</text></g>
+<g data-s="196"><circle class="hit" cx="677.8" cy="2006.4" r="11"/><circle cx="677.8" cy="2006.4" r="4.2"/><text transform="translate(660.2 2025.2) rotate(313.1)" dy=".34em" text-anchor="end">Ball Square</text></g>
+<g data-s="197"><circle class="hit" cx="666.1" cy="1995.3" r="11"/><circle cx="666.1" cy="1995.3" r="4.2"/><text transform="translate(648.5 2013.4) rotate(314.1)" dy=".34em" text-anchor="end">Magoun Square</text></g>
+<g data-s="198"><circle class="hit" cx="654.6" cy="1984" r="11"/><circle cx="654.6" cy="1984" r="4.2"/><text transform="translate(637.2 2001.4) rotate(315.1)" dy=".34em" text-anchor="end">Gilman Square</text></g>
+<g data-s="199"><circle class="hit" cx="643.3" cy="1972.5" r="11"/><circle cx="643.3" cy="1972.5" r="4.2"/><text transform="translate(626.1 1989.1) rotate(316)" dy=".34em" text-anchor="end">East Somerville</text></g>
+<g data-s="200"><circle class="hit" cx="632.2" cy="1960.8" r="11"/><circle cx="632.2" cy="1960.8" r="4.2"/><text transform="translate(615.2 1976.6) rotate(317)" dy=".34em" text-anchor="end">Lechmere</text></g>
+<g data-s="201"><circle class="hit" cx="621.3" cy="1948.9" r="11"/><circle cx="621.3" cy="1948.9" r="4.2"/><text transform="translate(604.5 1964) rotate(318)" dy=".34em" text-anchor="end">Science Park/West End</text></g>
+<g data-s="202" class="dup"><circle class="hit" cx="610.7" cy="1936.8" r="11"/><circle cx="610.7" cy="1936.8" r="4.2"/><text transform="translate(593.7 1951.5) rotate(319)" dy=".34em" text-anchor="end">North Station</text></g>
+<g data-s="203" class="dup"><circle class="hit" cx="600.2" cy="1924.5" r="11"/><circle cx="600.2" cy="1924.5" r="4.2"/><text transform="translate(583.1 1938.9) rotate(320)" dy=".34em" text-anchor="end">Haymarket</text></g>
+<g data-s="204" class="dup"><circle class="hit" cx="589.9" cy="1912.1" r="11"/><circle cx="589.9" cy="1912.1" r="4.2"/><text transform="translate(572.8 1926) rotate(321)" dy=".34em" text-anchor="end">Government Center</text></g>
+<g data-s="205" class="dup"><circle class="hit" cx="579.9" cy="1899.5" r="11"/><circle cx="579.9" cy="1899.5" r="4.2"/><text transform="translate(562.3 1913.2) rotate(321.9)" dy=".34em" text-anchor="end">Park Street</text></g>
+<g data-s="206"><circle class="hit" cx="570" cy="1886.7" r="11"/><circle cx="570" cy="1886.7" r="4.2"/><text transform="translate(552.1 1900.3) rotate(322.9)" dy=".34em" text-anchor="end">Boylston</text></g>
+<g data-s="207"><circle class="hit" cx="560.4" cy="1873.8" r="11"/><circle cx="560.4" cy="1873.8" r="4.2"/><text transform="translate(542 1887.2) rotate(323.9)" dy=".34em" text-anchor="end">Arlington</text></g>
+<g data-s="208"><circle class="hit" cx="551" cy="1860.6" r="11"/><circle cx="551" cy="1860.6" r="4.2"/><text transform="translate(532.1 1873.9) rotate(324.9)" dy=".34em" text-anchor="end">Copley</text></g>
+<g data-s="209"><circle class="hit" cx="541.9" cy="1847.4" r="11"/><circle cx="541.9" cy="1847.4" r="4.2"/><text transform="translate(522.5 1860.5) rotate(325.9)" dy=".34em" text-anchor="end">Prudential</text></g>
+<g data-s="210"><circle class="hit" cx="532.9" cy="1833.9" r="11"/><circle cx="532.9" cy="1833.9" r="4.2"/><text transform="translate(513.1 1846.9) rotate(326.9)" dy=".34em" text-anchor="end">Symphony</text></g>
+<g data-s="211"><circle class="hit" cx="524.2" cy="1820.4" r="11"/><circle cx="524.2" cy="1820.4" r="4.2"/><text transform="translate(504 1833.1) rotate(327.8)" dy=".34em" text-anchor="end">Northeastern University</text></g>
+<g data-s="212"><circle class="hit" cx="515.8" cy="1806.6" r="11"/><circle cx="515.8" cy="1806.6" r="6.5"/><text transform="translate(495 1819.2) rotate(328.8)" dy=".34em" text-anchor="end" class="big">Museum of Fine Arts</text></g>
+<g data-s="213"><circle class="hit" cx="507.5" cy="1792.8" r="11"/><circle cx="507.5" cy="1792.8" r="4.2"/><text transform="translate(486.4 1805.1) rotate(329.8)" dy=".34em" text-anchor="end">Longwood Medical Area</text></g>
+<g data-s="214"><circle class="hit" cx="499.6" cy="1778.8" r="11"/><circle cx="499.6" cy="1778.8" r="4.2"/><text transform="translate(477.9 1790.9) rotate(330.8)" dy=".34em" text-anchor="end">Brigham Circle</text></g>
+<g data-s="215"><circle class="hit" cx="491.8" cy="1764.6" r="11"/><circle cx="491.8" cy="1764.6" r="4.2"/><text transform="translate(469.9 1776.4) rotate(331.8)" dy=".34em" text-anchor="end">Fenwood Road</text></g>
+<g data-s="216"><circle class="hit" cx="484.3" cy="1750.4" r="11"/><circle cx="484.3" cy="1750.4" r="4.2"/><text transform="translate(462.1 1761.8) rotate(332.8)" dy=".34em" text-anchor="end">Mission Park</text></g>
+<g data-s="217"><circle class="hit" cx="477" cy="1736" r="11"/><circle cx="477" cy="1736" r="4.2"/><text transform="translate(454.5 1747.1) rotate(333.7)" dy=".34em" text-anchor="end">Riverway</text></g>
+<g data-s="218"><circle class="hit" cx="470" cy="1721.4" r="11"/><circle cx="470" cy="1721.4" r="4.2"/><text transform="translate(447.3 1732.2) rotate(334.7)" dy=".34em" text-anchor="end">Back of the Hill</text></g>
+<g data-s="219"><circle class="hit" cx="463.3" cy="1706.8" r="11"/><circle cx="463.3" cy="1706.8" r="4.2"/><text transform="translate(440.3 1717.2) rotate(335.7)" dy=".34em" text-anchor="end">Heath Street</text></g>
+<g data-s="220" class="dup"><circle class="hit" cx="452" cy="1680.7" r="11"/><circle cx="452" cy="1680.7" r="4.2"/><text transform="translate(430.5 1689.6) rotate(337.4)" dy=".34em" text-anchor="end">Lechmere</text></g>
+<g data-s="221"><circle class="hit" cx="445.9" cy="1665.8" r="11"/><circle cx="445.9" cy="1665.8" r="4.2"/><text transform="translate(423.5 1674.7) rotate(338.4)" dy=".34em" text-anchor="end">Union Square</text></g>
+<g data-s="222"><circle class="hit" cx="435.8" cy="1639.2" r="11"/><circle cx="435.8" cy="1639.2" r="4.2"/><text transform="translate(413.4 1647.3) rotate(340.2)" dy=".34em" text-anchor="end">Kenmore</text></g>
+<g data-s="223"><circle class="hit" cx="430.5" cy="1624" r="11"/><circle cx="430.5" cy="1624" r="4.2"/><text transform="translate(407.4 1631.9) rotate(341.1)" dy=".34em" text-anchor="end">Fenway</text></g>
+<g data-s="224"><circle class="hit" cx="425.4" cy="1608.7" r="11"/><circle cx="425.4" cy="1608.7" r="4.2"/><text transform="translate(401.9 1616.3) rotate(342.1)" dy=".34em" text-anchor="end">Longwood</text></g>
+<g data-s="225"><circle class="hit" cx="420.6" cy="1593.3" r="11"/><circle cx="420.6" cy="1593.3" r="4.2"/><text transform="translate(396.4 1600.6) rotate(343.1)" dy=".34em" text-anchor="end">Brookline Village</text></g>
+<g data-s="226"><circle class="hit" cx="416" cy="1577.8" r="11"/><circle cx="416" cy="1577.8" r="4.2"/><text transform="translate(391.2 1584.9) rotate(344.1)" dy=".34em" text-anchor="end">Brookline Hills</text></g>
+<g data-s="227"><circle class="hit" cx="411.8" cy="1562.3" r="11"/><circle cx="411.8" cy="1562.3" r="4.2"/><text transform="translate(386.4 1569) rotate(345.1)" dy=".34em" text-anchor="end">Beaconsfield</text></g>
+<g data-s="228"><circle class="hit" cx="407.7" cy="1546.6" r="11"/><circle cx="407.7" cy="1546.6" r="4.2"/><text transform="translate(381.9 1553.1) rotate(346)" dy=".34em" text-anchor="end">Reservoir</text></g>
+<g data-s="229"><circle class="hit" cx="404" cy="1531" r="11"/><circle cx="404" cy="1531" r="4.2"/><text transform="translate(377.1 1537.2) rotate(347)" dy=".34em" text-anchor="end">Chestnut Hill</text></g>
+<g data-s="230"><circle class="hit" cx="400.5" cy="1515.2" r="11"/><circle cx="400.5" cy="1515.2" r="4.2"/><text transform="translate(372.3 1521.2) rotate(348)" dy=".34em" text-anchor="end">Newton Centre</text></g>
+<g data-s="231"><circle class="hit" cx="397.3" cy="1499.4" r="11"/><circle cx="397.3" cy="1499.4" r="4.2"/><text transform="translate(368.3 1505.1) rotate(349)" dy=".34em" text-anchor="end">Newton Highlands</text></g>
+<g data-s="232"><circle class="hit" cx="394.3" cy="1483.6" r="11"/><circle cx="394.3" cy="1483.6" r="4.2"/><text transform="translate(364.7 1488.8) rotate(350)" dy=".34em" text-anchor="end">Eliot</text></g>
+<g data-s="233"><circle class="hit" cx="391.7" cy="1467.7" r="11"/><circle cx="391.7" cy="1467.7" r="4.2"/><text transform="translate(361.4 1472.5) rotate(351)" dy=".34em" text-anchor="end">Waban</text></g>
+<g data-s="234"><circle class="hit" cx="389.3" cy="1451.7" r="11"/><circle cx="389.3" cy="1451.7" r="4.2"/><text transform="translate(358.4 1456.1) rotate(351.9)" dy=".34em" text-anchor="end">Woodland</text></g>
+<g data-s="235"><circle class="hit" cx="387.2" cy="1435.7" r="11"/><circle cx="387.2" cy="1435.7" r="4.2"/><text transform="translate(355.8 1439.6) rotate(352.9)" dy=".34em" text-anchor="end">Riverside</text></g>
+<g data-s="236" class="dup"><circle class="hit" cx="384.1" cy="1407.5" r="11"/><circle cx="384.1" cy="1407.5" r="4.2"/><text transform="translate(360.3 1409.7) rotate(354.7)" dy=".34em" text-anchor="end">Kenmore</text></g>
+<g data-s="237"><circle class="hit" cx="382.7" cy="1391.4" r="11"/><circle cx="382.7" cy="1391.4" r="4.2"/><text transform="translate(358.3 1393.3) rotate(355.6)" dy=".34em" text-anchor="end">Saint Mary&#x27;s Street</text></g>
+<g data-s="238"><circle class="hit" cx="381.6" cy="1375.3" r="11"/><circle cx="381.6" cy="1375.3" r="4.2"/><text transform="translate(356.9 1376.8) rotate(356.6)" dy=".34em" text-anchor="end">Hawes Street</text></g>
+<g data-s="239"><circle class="hit" cx="380.8" cy="1359.2" r="11"/><circle cx="380.8" cy="1359.2" r="4.2"/><text transform="translate(356 1360.2) rotate(357.6)" dy=".34em" text-anchor="end">Kent Street</text></g>
+<g data-s="240"><circle class="hit" cx="380.3" cy="1343.1" r="11"/><circle cx="380.3" cy="1343.1" r="4.2"/><text transform="translate(355.3 1343.7) rotate(358.6)" dy=".34em" text-anchor="end">Saint Paul Street</text></g>
+<g data-s="241"><circle class="hit" cx="380" cy="1327" r="11"/><circle cx="380" cy="1327" r="4.2"/><text transform="translate(354.8 1327.1) rotate(359.6)" dy=".34em" text-anchor="end">Coolidge Corner</text></g>
+<g data-s="242"><circle class="hit" cx="380" cy="1310.8" r="11"/><circle cx="380" cy="1310.8" r="4.2"/><text transform="translate(354.6 1310.6) rotate(360.6)" dy=".34em" text-anchor="end">Summit Avenue</text></g>
+<g data-s="243"><circle class="hit" cx="380.3" cy="1294.7" r="11"/><circle cx="380.3" cy="1294.7" r="4.2"/><text transform="translate(354.7 1294) rotate(361.5)" dy=".34em" text-anchor="end">Brandon Hall</text></g>
+<g data-s="244"><circle class="hit" cx="380.9" cy="1278.6" r="11"/><circle cx="380.9" cy="1278.6" r="4.2"/><text transform="translate(355 1277.4) rotate(362.5)" dy=".34em" text-anchor="end">Washington Square</text></g>
+<g data-s="245"><circle class="hit" cx="381.8" cy="1262.5" r="11"/><circle cx="381.8" cy="1262.5" r="4.2"/><text transform="translate(355.7 1260.9) rotate(363.5)" dy=".34em" text-anchor="end">Tappan Street</text></g>
+<g data-s="246"><circle class="hit" cx="382.9" cy="1246.4" r="11"/><circle cx="382.9" cy="1246.4" r="4.2"/><text transform="translate(356.7 1244.3) rotate(364.5)" dy=".34em" text-anchor="end">Dean Road</text></g>
+<g data-s="247"><circle class="hit" cx="384.3" cy="1230.3" r="11"/><circle cx="384.3" cy="1230.3" r="4.2"/><text transform="translate(358 1227.8) rotate(365.5)" dy=".34em" text-anchor="end">Englewood Avenue</text></g>
+<g data-s="248"><circle class="hit" cx="386" cy="1214.3" r="11"/><circle cx="386" cy="1214.3" r="4.2"/><text transform="translate(359.5 1211.3) rotate(366.5)" dy=".34em" text-anchor="end">Cleveland Circle</text></g>
+<g data-s="249" class="dup"><circle class="hit" cx="389.6" cy="1186.1" r="11"/><circle cx="389.6" cy="1186.1" r="4.2"/><text transform="translate(365.9 1182.7) rotate(368.2)" dy=".34em" text-anchor="end">Kenmore</text></g>
+<g data-s="250"><circle class="hit" cx="392" cy="1170.2" r="11"/><circle cx="392" cy="1170.2" r="4.2"/><text transform="translate(368.2 1166.3) rotate(369.2)" dy=".34em" text-anchor="end">Blandford Street</text></g>
+<g data-s="251"><circle class="hit" cx="394.7" cy="1154.3" r="11"/><circle cx="394.7" cy="1154.3" r="4.2"/><text transform="translate(370.8 1150) rotate(370.2)" dy=".34em" text-anchor="end">Boston University East</text></g>
+<g data-s="252"><circle class="hit" cx="397.7" cy="1138.4" r="11"/><circle cx="397.7" cy="1138.4" r="4.2"/><text transform="translate(373.7 1133.7) rotate(371.1)" dy=".34em" text-anchor="end">Boston University Central</text></g>
+<g data-s="253"><circle class="hit" cx="401" cy="1122.6" r="11"/><circle cx="401" cy="1122.6" r="4.2"/><text transform="translate(376.7 1117.4) rotate(372.1)" dy=".34em" text-anchor="end">Amory Street</text></g>
+<g data-s="254"><circle class="hit" cx="404.5" cy="1106.9" r="11"/><circle cx="404.5" cy="1106.9" r="4.2"/><text transform="translate(380.1 1101.2) rotate(373.1)" dy=".34em" text-anchor="end">Babcock Street</text></g>
+<g data-s="255"><circle class="hit" cx="408.3" cy="1091.2" r="11"/><circle cx="408.3" cy="1091.2" r="4.2"/><text transform="translate(383.8 1085.1) rotate(374.1)" dy=".34em" text-anchor="end">Packard&#x27;s Corner</text></g>
+<g data-s="256"><circle class="hit" cx="412.3" cy="1075.6" r="11"/><circle cx="412.3" cy="1075.6" r="4.2"/><text transform="translate(387.6 1068.9) rotate(375.1)" dy=".34em" text-anchor="end">Harvard Avenue</text></g>
+<g data-s="257"><circle class="hit" cx="416.7" cy="1060.1" r="11"/><circle cx="416.7" cy="1060.1" r="4.2"/><text transform="translate(391.9 1052.9) rotate(376.1)" dy=".34em" text-anchor="end">Griggs Street</text></g>
+<g data-s="258"><circle class="hit" cx="421.2" cy="1044.6" r="11"/><circle cx="421.2" cy="1044.6" r="4.2"/><text transform="translate(396.5 1037) rotate(377)" dy=".34em" text-anchor="end">Allston Street</text></g>
+<g data-s="259"><circle class="hit" cx="426.1" cy="1029.2" r="11"/><circle cx="426.1" cy="1029.2" r="4.2"/><text transform="translate(401.3 1021.2) rotate(378)" dy=".34em" text-anchor="end">Warren Street</text></g>
+<g data-s="260"><circle class="hit" cx="431.2" cy="1013.9" r="11"/><circle cx="431.2" cy="1013.9" r="4.2"/><text transform="translate(406.4 1005.4) rotate(379)" dy=".34em" text-anchor="end">Washington Street</text></g>
+<g data-s="261"><circle class="hit" cx="436.6" cy="998.7" r="11"/><circle cx="436.6" cy="998.7" r="4.2"/><text transform="translate(411.8 989.7) rotate(380)" dy=".34em" text-anchor="end">Sutherland Road</text></g>
+<g data-s="262"><circle class="hit" cx="442.2" cy="983.6" r="11"/><circle cx="442.2" cy="983.6" r="4.2"/><text transform="translate(417.4 974.1) rotate(381)" dy=".34em" text-anchor="end">Chiswick Road</text></g>
+<g data-s="263"><circle class="hit" cx="448.1" cy="968.6" r="11"/><circle cx="448.1" cy="968.6" r="4.2"/><text transform="translate(423.3 958.6) rotate(382)" dy=".34em" text-anchor="end">Chestnut Hill Avenue</text></g>
+<g data-s="264"><circle class="hit" cx="454.3" cy="953.7" r="11"/><circle cx="454.3" cy="953.7" r="4.2"/><text transform="translate(429.4 943.2) rotate(382.9)" dy=".34em" text-anchor="end">South Street</text></g>
+<g data-s="265"><circle class="hit" cx="460.7" cy="938.9" r="11"/><circle cx="460.7" cy="938.9" r="4.2"/><text transform="translate(435.6 927.8) rotate(383.9)" dy=".34em" text-anchor="end">Boston College</text></g>
+<g data-s="266" class="dup"><circle class="hit" cx="481" cy="896.2" r="11"/><circle cx="481" cy="896.2" r="4.2"/><text transform="translate(460.9 886.1) rotate(386.8)" dy=".34em" text-anchor="end">South Station</text></g>
+<g data-s="267" class="dup"><circle class="hit" cx="488.4" cy="881.9" r="11"/><circle cx="488.4" cy="881.9" r="4.2"/><text transform="translate(467.9 871.1) rotate(387.8)" dy=".34em" text-anchor="end">Back Bay</text></g>
+<g data-s="268"><circle class="hit" cx="496" cy="867.7" r="11"/><circle cx="496" cy="867.7" r="4.2"/><text transform="translate(474.8 856) rotate(388.8)" dy=".34em" text-anchor="end">Lansdowne</text></g>
+<g data-s="269"><circle class="hit" cx="503.9" cy="853.6" r="11"/><circle cx="503.9" cy="853.6" r="4.2"/><text transform="translate(481.3 840.7) rotate(389.7)" dy=".34em" text-anchor="end">Boston Landing</text></g>
+<g data-s="270"><circle class="hit" cx="512" cy="839.7" r="11"/><circle cx="512" cy="839.7" r="4.2"/><text transform="translate(486.9 824.8) rotate(390.7)" dy=".34em" text-anchor="end">Newtonville</text></g>
+<g data-s="271"><circle class="hit" cx="520.4" cy="825.9" r="11"/><circle cx="520.4" cy="825.9" r="4.2"/><text transform="translate(494.5 809.9) rotate(391.7)" dy=".34em" text-anchor="end">West Newton</text></g>
+<g data-s="272"><circle class="hit" cx="528.9" cy="812.2" r="11"/><circle cx="528.9" cy="812.2" r="4.2"/><text transform="translate(502.5 795.3) rotate(392.7)" dy=".34em" text-anchor="end">Auburndale</text></g>
+<g data-s="273"><circle class="hit" cx="537.8" cy="798.7" r="11"/><circle cx="537.8" cy="798.7" r="4.2"/><text transform="translate(510.6 780.6) rotate(393.7)" dy=".34em" text-anchor="end">Wellesley Farms</text></g>
+<g data-s="274"><circle class="hit" cx="546.8" cy="785.4" r="11"/><circle cx="546.8" cy="785.4" r="4.2"/><text transform="translate(519.6 766.6) rotate(394.7)" dy=".34em" text-anchor="end">Wellesley Hills</text></g>
+<g data-s="275"><circle class="hit" cx="556.1" cy="772.2" r="11"/><circle cx="556.1" cy="772.2" r="4.2"/><text transform="translate(528.4 752.3) rotate(395.6)" dy=".34em" text-anchor="end">Wellesley Square</text></g>
+<g data-s="276"><circle class="hit" cx="565.6" cy="759.2" r="11"/><circle cx="565.6" cy="759.2" r="4.2"/><text transform="translate(536.1 737.2) rotate(396.6)" dy=".34em" text-anchor="end">Natick Center</text></g>
+<g data-s="277"><circle class="hit" cx="575.4" cy="746.3" r="11"/><circle cx="575.4" cy="746.3" r="4.2"/><text transform="translate(544.5 722.5) rotate(397.6)" dy=".34em" text-anchor="end">West Natick</text></g>
+<g data-s="278"><circle class="hit" cx="585.3" cy="733.6" r="11"/><circle cx="585.3" cy="733.6" r="6.5"/><text transform="translate(553.7 708.4) rotate(398.6)" dy=".34em" text-anchor="end" class="big">Framingham</text></g>
+<g data-s="279"><circle class="hit" cx="595.5" cy="721.1" r="11"/><circle cx="595.5" cy="721.1" r="4.2"/><text transform="translate(561.9 693.4) rotate(399.6)" dy=".34em" text-anchor="end">Ashland</text></g>
+<g data-s="280"><circle class="hit" cx="605.9" cy="708.8" r="11"/><circle cx="605.9" cy="708.8" r="4.2"/><text transform="translate(571.3 679.2) rotate(400.6)" dy=".34em" text-anchor="end">Southborough</text></g>
+<g data-s="281"><circle class="hit" cx="616.4" cy="696.6" r="11"/><circle cx="616.4" cy="696.6" r="4.2"/><text transform="translate(578.1 662.6) rotate(401.5)" dy=".34em" text-anchor="end">Westborough</text></g>
+<g data-s="282"><circle class="hit" cx="627.2" cy="684.6" r="11"/><circle cx="627.2" cy="684.6" r="4.2"/><text transform="translate(587.9 648.6) rotate(402.5)" dy=".34em" text-anchor="end">Grafton</text></g>
+<g data-s="283"><circle class="hit" cx="638.2" cy="672.8" r="11"/><circle cx="638.2" cy="672.8" r="6.5"/><text transform="translate(595.9 632.7) rotate(403.5)" dy=".34em" text-anchor="end" class="big">Worcester</text></g>
+<g data-s="284" class="dup"><circle class="hit" cx="671.7" cy="639.4" r="11"/><circle cx="671.7" cy="639.4" r="4.2"/><text transform="translate(656.2 623.1) rotate(406.4)" dy=".34em" text-anchor="end">North Station</text></g>
+<g data-s="285" class="dup"><circle class="hit" cx="683.4" cy="628.4" r="11"/><circle cx="683.4" cy="628.4" r="4.2"/><text transform="translate(666.1 609.6) rotate(407.4)" dy=".34em" text-anchor="end">Porter</text></g>
+<g data-s="286"><circle class="hit" cx="695.4" cy="617.5" r="11"/><circle cx="695.4" cy="617.5" r="4.2"/><text transform="translate(676.6 596.4) rotate(408.4)" dy=".34em" text-anchor="end">Belmont</text></g>
+<g data-s="287"><circle class="hit" cx="707.5" cy="606.9" r="11"/><circle cx="707.5" cy="606.9" r="4.2"/><text transform="translate(688.8 585.1) rotate(409.3)" dy=".34em" text-anchor="end">Waverley</text></g>
+<g data-s="288"><circle class="hit" cx="719.9" cy="596.5" r="11"/><circle cx="719.9" cy="596.5" r="6.5"/><text transform="translate(700.3 572.9) rotate(410.3)" dy=".34em" text-anchor="end" class="big">Waltham</text></g>
+<g data-s="289"><circle class="hit" cx="732.4" cy="586.3" r="11"/><circle cx="732.4" cy="586.3" r="4.2"/><text transform="translate(712.5 561.5) rotate(411.3)" dy=".34em" text-anchor="end">Brandeis/Roberts</text></g>
+<g data-s="290"><circle class="hit" cx="745" cy="576.4" r="11"/><circle cx="745" cy="576.4" r="4.2"/><text transform="translate(724.9 550.3) rotate(412.3)" dy=".34em" text-anchor="end">Kendal Green</text></g>
+<g data-s="291"><circle class="hit" cx="757.9" cy="566.6" r="11"/><circle cx="757.9" cy="566.6" r="4.2"/><text transform="translate(737.5 539.3) rotate(413.3)" dy=".34em" text-anchor="end">Silver Hill</text></g>
+<g data-s="292"><circle class="hit" cx="770.9" cy="557.1" r="11"/><circle cx="770.9" cy="557.1" r="4.2"/><text transform="translate(750.1 528.3) rotate(414.3)" dy=".34em" text-anchor="end">Lincoln</text></g>
+<g data-s="293"><circle class="hit" cx="784" cy="547.8" r="11"/><circle cx="784" cy="547.8" r="4.2"/><text transform="translate(762.4 516.6) rotate(415.2)" dy=".34em" text-anchor="end">Concord</text></g>
+<g data-s="294"><circle class="hit" cx="797.4" cy="538.7" r="11"/><circle cx="797.4" cy="538.7" r="4.2"/><text transform="translate(775.4 505.9) rotate(416.2)" dy=".34em" text-anchor="end">West Concord</text></g>
+<g data-s="295"><circle class="hit" cx="810.8" cy="529.8" r="11"/><circle cx="810.8" cy="529.8" r="4.2"/><text transform="translate(787.8 494.1) rotate(417.2)" dy=".34em" text-anchor="end">South Acton</text></g>
+<g data-s="296"><circle class="hit" cx="824.5" cy="521.2" r="11"/><circle cx="824.5" cy="521.2" r="4.2"/><text transform="translate(800.2 482.1) rotate(418.2)" dy=".34em" text-anchor="end">Littleton/Route 495</text></g>
+<g data-s="297"><circle class="hit" cx="838.3" cy="512.8" r="11"/><circle cx="838.3" cy="512.8" r="4.2"/><text transform="translate(812.2 469.1) rotate(419.2)" dy=".34em" text-anchor="end">Ayer</text></g>
+<g data-s="298"><circle class="hit" cx="852.2" cy="504.7" r="11"/><circle cx="852.2" cy="504.7" r="4.2"/><text transform="translate(825.7 458.6) rotate(420.2)" dy=".34em" text-anchor="end">Shirley</text></g>
+<g data-s="299"><circle class="hit" cx="866.2" cy="496.8" r="11"/><circle cx="866.2" cy="496.8" r="4.2"/><text transform="translate(838.6 446.7) rotate(421.1)" dy=".34em" text-anchor="end">North Leominster</text></g>
+<g data-s="300"><circle class="hit" cx="880.4" cy="489.1" r="11"/><circle cx="880.4" cy="489.1" r="6.5"/><text transform="translate(852.1 435.6) rotate(422.1)" dy=".34em" text-anchor="end" class="big">Fitchburg</text></g>
+<g data-s="301"><circle class="hit" cx="894.7" cy="481.7" r="11"/><circle cx="894.7" cy="481.7" r="4.2"/><text transform="translate(866.5 426) rotate(423.1)" dy=".34em" text-anchor="end">Wachusett</text></g>
+<g data-s="302" class="dup"><circle class="hit" cx="937.4" cy="461.4" r="11"/><circle cx="937.4" cy="461.4" r="4.2"/><text transform="translate(928.3 440.9) rotate(426)" dy=".34em" text-anchor="end">North Station</text></g>
+<g data-s="303"><circle class="hit" cx="952.2" cy="454.9" r="11"/><circle cx="952.2" cy="454.9" r="4.2"/><text transform="translate(941.5 429.6) rotate(427)" dy=".34em" text-anchor="end">West Medford</text></g>
+<g data-s="304"><circle class="hit" cx="967.1" cy="448.8" r="11"/><circle cx="967.1" cy="448.8" r="4.2"/><text transform="translate(956.3 422) rotate(428)" dy=".34em" text-anchor="end">Wedgemere</text></g>
+<g data-s="305"><circle class="hit" cx="982.1" cy="442.8" r="11"/><circle cx="982.1" cy="442.8" r="4.2"/><text transform="translate(971.6 415.6) rotate(428.9)" dy=".34em" text-anchor="end">Winchester Center</text></g>
+<g data-s="306"><circle class="hit" cx="997.2" cy="437.2" r="11"/><circle cx="997.2" cy="437.2" r="4.2"/><text transform="translate(985.8 406) rotate(429.9)" dy=".34em" text-anchor="end">Anderson/Woburn</text></g>
+<g data-s="307"><circle class="hit" cx="1012.4" cy="431.8" r="11"/><circle cx="1012.4" cy="431.8" r="4.2"/><text transform="translate(1000.8 398.2) rotate(430.9)" dy=".34em" text-anchor="end">Wilmington</text></g>
+<g data-s="308"><circle class="hit" cx="1027.7" cy="426.6" r="11"/><circle cx="1027.7" cy="426.6" r="4.2"/><text transform="translate(1015 387.8) rotate(431.9)" dy=".34em" text-anchor="end">North Billerica</text></g>
+<g data-s="309"><circle class="hit" cx="1043" cy="421.7" r="11"/><circle cx="1043" cy="421.7" r="6.5"/><text transform="translate(1030.1 379.7) rotate(432.9)" dy=".34em" text-anchor="end" class="big">Lowell</text></g>
+<g data-s="310" class="dup"><circle class="hit" cx="1088.6" cy="408.9" r="11"/><circle cx="1088.6" cy="408.9" r="4.2"/><text transform="translate(1083 387.2) rotate(435.7)" dy=".34em" text-anchor="end">North Station</text></g>
+<g data-s="311" class="dup"><circle class="hit" cx="1104.2" cy="405.1" r="11"/><circle cx="1104.2" cy="405.1" r="4.2"/><text transform="translate(1098.2 379.3) rotate(436.7)" dy=".34em" text-anchor="end">Malden Center</text></g>
+<g data-s="312" class="dup"><circle class="hit" cx="1120" cy="401.5" r="11"/><circle cx="1120" cy="401.5" r="4.2"/><text transform="translate(1114.2 375) rotate(437.7)" dy=".34em" text-anchor="end">Oak Grove</text></g>
+<g data-s="313"><circle class="hit" cx="1135.8" cy="398.2" r="11"/><circle cx="1135.8" cy="398.2" r="4.2"/><text transform="translate(1130.2 370.7) rotate(438.7)" dy=".34em" text-anchor="end">Wyoming Hill</text></g>
+<g data-s="314"><circle class="hit" cx="1151.6" cy="395.2" r="11"/><circle cx="1151.6" cy="395.2" r="4.2"/><text transform="translate(1146.5 367.1) rotate(439.7)" dy=".34em" text-anchor="end">Melrose/Cedar Park</text></g>
+<g data-s="315"><circle class="hit" cx="1167.5" cy="392.5" r="11"/><circle cx="1167.5" cy="392.5" r="4.2"/><text transform="translate(1162.7 363.6) rotate(440.7)" dy=".34em" text-anchor="end">Melrose Highlands</text></g>
+<g data-s="316"><circle class="hit" cx="1183.4" cy="390" r="11"/><circle cx="1183.4" cy="390" r="4.2"/><text transform="translate(1179 360.2) rotate(441.6)" dy=".34em" text-anchor="end">Greenwood</text></g>
+<g data-s="317"><circle class="hit" cx="1199.4" cy="387.8" r="11"/><circle cx="1199.4" cy="387.8" r="4.2"/><text transform="translate(1195.4 356.6) rotate(442.6)" dy=".34em" text-anchor="end">Wakefield</text></g>
+<g data-s="318"><circle class="hit" cx="1215.4" cy="385.8" r="11"/><circle cx="1215.4" cy="385.8" r="4.2"/><text transform="translate(1211.7 353.1) rotate(443.6)" dy=".34em" text-anchor="end">Reading</text></g>
+<g data-s="319"><circle class="hit" cx="1231.4" cy="384.2" r="11"/><circle cx="1231.4" cy="384.2" r="4.2"/><text transform="translate(1228 347.6) rotate(444.6)" dy=".34em" text-anchor="end">North Wilmington</text></g>
+<g data-s="320"><circle class="hit" cx="1247.5" cy="382.8" r="11"/><circle cx="1247.5" cy="382.8" r="4.2"/><text transform="translate(1244.4 342.6) rotate(445.6)" dy=".34em" text-anchor="end">Ballardvale</text></g>
+<g data-s="321"><circle class="hit" cx="1263.6" cy="381.7" r="11"/><circle cx="1263.6" cy="381.7" r="4.2"/><text transform="translate(1261.1 339.7) rotate(446.6)" dy=".34em" text-anchor="end">Andover</text></g>
+<g data-s="322"><circle class="hit" cx="1279.7" cy="380.9" r="11"/><circle cx="1279.7" cy="380.9" r="6.5"/><text transform="translate(1277.8 336) rotate(447.5)" dy=".34em" text-anchor="end" class="big">Lawrence</text></g>
+<g data-s="323"><circle class="hit" cx="1295.8" cy="380.3" r="11"/><circle cx="1295.8" cy="380.3" r="4.2"/><text transform="translate(1294.6 331.5) rotate(448.5)" dy=".34em" text-anchor="end">Bradford</text></g>
+<g data-s="324"><circle class="hit" cx="1311.9" cy="380" r="11"/><circle cx="1311.9" cy="380" r="6.5"/><text transform="translate(1311.5 330.8) rotate(449.5)" dy=".34em" text-anchor="end" class="big">Haverhill</text></g>
+</g><g id="ln">
+<path id="l0" fill="none" d="M1370.6 119.1A1202 1202 0 0 1 1594.1 149.7"/><text style="fill:#b45fd6"><textPath href="#l0" startOffset="50%" text-anchor="middle">Newburyport/Rockport</textPath></text>
+<path id="l19" fill="none" d="M1849.7 241A1202 1202 0 0 1 1958.7 301.7"/><text style="fill:#4d8dff"><textPath href="#l19" startOffset="50%" text-anchor="middle">Blue Line</textPath></text>
+<path id="l31" fill="none" d="M2058.9 371.9A1202 1202 0 0 1 2166.3 466.4"/><text style="fill:#aab6c2"><textPath href="#l31" startOffset="50%" text-anchor="middle">Silver Line</textPath></text>
+<path id="l40" fill="none" d="M2235.5 541.1A1202 1202 0 0 1 2311.3 640.1"/><text style="fill:#b45fd6"><textPath href="#l40" startOffset="50%" text-anchor="middle">Greenbush</textPath></text>
+<path id="l50" fill="none" d="M2376.9 747.5A1202 1202 0 0 1 2427 851.6"/><text style="fill:#b45fd6"><textPath href="#l50" startOffset="50%" text-anchor="middle">Kingston</textPath></text>
+<path id="l60" fill="none" d="M2461.1 942.4A1202 1202 0 0 1 2513.9 1180.6"/><text style="fill:#b45fd6"><textPath href="#l60" startOffset="50%" text-anchor="middle">Fall River/New Bedford</textPath></text>
+<path id="l76" fill="none" d="M2509.3 1542.8A1202 1202 0 0 0 2525.2 1427.6"/><text style="fill:#ff5a4d"><textPath href="#l76" startOffset="50%" text-anchor="middle">Red Line</textPath></text>
+<path id="l117" fill="none" d="M2075.7 2265A1202 1202 0 0 0 2169.6 2181.6"/><text style="fill:#b45fd6"><textPath href="#l117" startOffset="50%" text-anchor="middle">Fairmount</textPath></text>
+<path id="l126" fill="none" d="M1774.3 2441.5A1202 1202 0 0 0 1975.9 2336.8"/><text style="fill:#b45fd6"><textPath href="#l126" startOffset="50%" text-anchor="middle">Providence/Stoughton</textPath></text>
+<path id="l145" fill="none" d="M1353.9 2529.5A1202 1202 0 0 0 1543 2509.3"/><text style="fill:#b45fd6"><textPath href="#l145" startOffset="50%" text-anchor="middle">Franklin/Foxboro</textPath></text>
+<path id="l163" fill="none" d="M1010.9 2489.9A1202 1202 0 0 0 1115.5 2512.6"/><text style="fill:#b45fd6"><textPath href="#l163" startOffset="50%" text-anchor="middle">Needham</textPath></text>
+<path id="l175" fill="none" d="M655.6 2331.3A1202 1202 0 0 0 780.5 2403.1"/><text style="fill:#ff9a3c"><textPath href="#l175" startOffset="50%" text-anchor="middle">Orange Line</textPath></text>
+<path id="l195" fill="none" d="M304.1 1977.3A1202 1202 0 0 0 383.5 2086.2"/><text style="fill:#2fc46f"><textPath href="#l195" startOffset="50%" text-anchor="middle">Green Line</textPath></text>
+<path id="l266" fill="none" d="M276.6 723.2A1202 1202 0 0 1 406.5 538.7"/><text style="fill:#b45fd6"><textPath href="#l266" startOffset="50%" text-anchor="middle">Framingham/Worcester</textPath></text>
+<path id="l284" fill="none" d="M576.2 375.7A1202 1202 0 0 1 678.1 303.8"/><text style="fill:#b45fd6"><textPath href="#l284" startOffset="50%" text-anchor="middle">Fitchburg</textPath></text>
+<path id="l302" fill="none" d="M852.4 212.7A1202 1202 0 0 1 943.4 178.5"/><text style="fill:#b45fd6"><textPath href="#l302" startOffset="50%" text-anchor="middle">Lowell</textPath></text>
+<path id="l310" fill="none" d="M1104.1 137.5A1202 1202 0 0 1 1227.8 121.5"/><text style="fill:#b45fd6"><textPath href="#l310" startOffset="50%" text-anchor="middle">Haverhill</textPath></text>
+</g>
+<g id="vb"/><g id="vs"/><g id="vc"/>
+<g transform="translate(60 100)"><text id="h1">Connection wheel</text><text id="s1" class="s1" y="44">Waiting for live positions</text><text id="s2" class="s2" y="74"/></g>
+<g transform="translate(60 254)"><text id="dT"/><text id="d1" class="s1" y="40"/><text id="d2" class="s2" y="72"/><text id="d3" class="s2" y="104"/><text id="d4" class="s2" y="132"/></g>
+<g transform="translate(60 2338)"><rect x="6" y="-7" width="24" height="14" rx="7" fill="#ffc94d"/><text class="k" x="46" y="6">Train toward Boston</text></g>
+<g transform="translate(60 2374)"><rect x="6" y="-7" width="24" height="14" rx="7" fill="#a6f0ff"/><text class="k" x="46" y="6">Train away from Boston</text></g>
+<g transform="translate(60 2410)"><rect x="9" y="-5" width="18" height="10" rx="5" fill="#fff"/><text class="k" x="46" y="6">Subway train</text></g>
+<g transform="translate(60 2446)"><circle cx="18" r="5.5" fill="#ffd257"/><text class="k" x="46" y="6">Bus, on its way between stations</text></g>
+<g transform="translate(60 2482)"><circle cx="18" r="5.5" fill="none" stroke="#ffd257" stroke-width="2.4"/><text class="k" x="46" y="6">Bus past its last station</text></g>
+<g transform="translate(60 2518)"><path d="M2 0H34" stroke="#b45fd6" stroke-width="5" stroke-opacity=".6"/><text class="k" x="46" y="6">Longer bar, farther from Boston</text></g>
+<g transform="translate(60 2554)"><path d="M2 0H34" stroke="#fff" stroke-width="2.6" stroke-dasharray="3 7" stroke-linecap="round"/><text class="k" x="46" y="6">Same station on another line</text></g>
+<text class="k b" x="2230" y="2250">Live buses</text><text class="k b" x="2230" y="2390">Links only</text>
+<g class="ag" data-a="MBTA" tabindex="0" role="button" transform="translate(2230 2284)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#ffd257"/><text class="k" x="46" y="6">MBTA</text></g>
+<g class="ag" data-a="BAT" tabindex="0" role="button" transform="translate(2410 2284)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#ff9e4a"/><text class="k" x="46" y="6">BAT</text></g>
+<g class="ag" data-a="MART" tabindex="0" role="button" transform="translate(2230 2320)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#f0695f"/><text class="k" x="46" y="6">MART</text></g>
+<g class="ag" data-a="MeVa" tabindex="0" role="button" transform="translate(2230 2424)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#ffbe6e"/><text class="k" x="46" y="6">MeVa</text></g>
+<g class="ag" data-a="LRTA" tabindex="0" role="button" transform="translate(2410 2424)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#ff8a8a"/><text class="k" x="46" y="6">LRTA</text></g>
+<g class="ag" data-a="MWRTA" tabindex="0" role="button" transform="translate(2230 2460)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#5fe3b0"/><text class="k" x="46" y="6">MWRTA</text></g>
+<g class="ag" data-a="CATA" tabindex="0" role="button" transform="translate(2410 2460)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#7f9cff"/><text class="k" x="46" y="6">CATA</text></g>
+<g class="ag" data-a="GATRA" tabindex="0" role="button" transform="translate(2230 2496)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#4fd07a"/><text class="k" x="46" y="6">GATRA</text></g>
+<g class="ag" data-a="SRTA" tabindex="0" role="button" transform="translate(2410 2496)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#c3bdd1"/><text class="k" x="46" y="6">SRTA</text></g>
+<g class="ag" data-a="RIPTA" tabindex="0" role="button" transform="translate(2230 2532)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#62b9f5"/><text class="k" x="46" y="6">RIPTA</text></g>
+<g class="ag" data-a="WRTA" tabindex="0" role="button" transform="translate(2410 2532)"><rect x="0" y="-9" width="34" height="18" rx="9" fill="#d3ea6a"/><text class="k" x="46" y="6">WRTA</text></g>
+<script><![CDATA[
+(() => {
+// ---- settings
+const EVERY = 5000, EVERY_RTA = 10000; // refresh, ms
+const KEY = '';   // optional free MBTA key; without one the limit is 20 requests a minute per network
+const RELAY = ''; // optional address of your relay (see relay.js)
+const API = 'https://api-v3.mbta.com/', PASSIO = 'https://passio3.com/', RT = '/passioTransit/gtfs/realtime/vehiclePositions';
+const FEEDS = [{ a: 'BAT', url: PASSIO + 'brockton' + RT }, { a: 'MART', url: PASSIO + 'montachusett' + RT }]
+  .concat(RELAY ? ['MeVa', 'LRTA', 'GATRA', 'RIPTA', 'WRTA'].map(a => ({ a, url: RELAY.replace(/\/$/, '') + '/' + a.toLowerCase() })) : []);
+const M = {"C":1320.0,"R":940,"nodes":[["North Station",-87.61,42.36558,-71.06129,181,"CR"],["Chelsea",-86.63,42.39702,-71.04131,1,"CR"],["River Works",-85.64,42.44993,-70.96985,2,"CR"],["Lynn Interim",-84.66,42.46529,-70.94043,3,"CR"],["Swampscott",-83.68,42.47374,-70.92254,4,"CR"],["Salem",-82.69,42.52479,-70.89588,5,"CR"],["Beverly",-81.71,42.54728,-70.88543,6,"CR"],["North Beverly",-80.73,42.58378,-70.88385,7,"CR"],["Hamilton/Wenham",-79.75,42.60921,-70.8748,8,"CR"],["Ipswich",-78.76,42.67692,-70.84059,9,"CR"],["Rowley",-77.78,42.72684,-70.85903,10,"CR"],["Newburyport",-76.8,42.79784,-70.87797,11,"CR"],["Beverly",-75.06,42.54728,-70.88543,6,"CR"],["Montserrat",-74.08,42.56217,-70.86925,13,"CR"],["Beverly Farms",-73.1,42.56165,-70.8114,14,"CR"],["Manchester",-72.11,42.57369,-70.77009,15,"CR"],["West Gloucester",-71.13,42.61193,-70.70542,16,"CR"],["Gloucester",-70.15,42.6168,-70.66835,17,"CR"],["Rockport",-69.17,42.65549,-70.62705,18,"CR"],["Bowdoin",-66.28,42.36136,-71.06204,19,"BL"],["Government Center",-65.3,42.3597,-71.05921,20,"BL"],["State",-64.32,42.35898,-71.0576,21,"BL"],["Aquarium",-63.33,42.35978,-71.05165,22,"BL"],["Maverick",-62.35,42.36912,-71.03953,23,"BL"],["Airport",-61.37,42.37426,-71.03039,24,"BL"],["Wood Island",-60.39,42.37964,-71.02287,25,"BL"],["Orient Heights",-59.4,42.38687,-71.00474,26,"BL"],["Suffolk Downs",-58.42,42.3905,-70.99712,27,"BL"],["Beachmont",-57.44,42.39754,-70.99232,28,"BL"],["Revere Beach",-56.45,42.40784,-70.99253,29,"BL"],["Wonderland",-55.47,42.41342,-70.99165,30,"BL"],["South Station",-52.59,42.35227,-71.05524,85,"SL"],["Courthouse",-51.61,42.35245,-71.04685,32,"SL"],["World Trade Center",-50.62,42.34863,-71.04246,33,"SL"],["Silver Line Way",-49.64,42.34715,-71.03839,34,"SL"],["Airport",-48.66,42.37426,-71.03039,24,"SL"],["Eastern Avenue",-47.67,42.38837,-71.02386,36,"SL"],["Box District",-46.69,42.39405,-71.02836,37,"SL"],["Bellingham Square",-45.71,42.39544,-71.03388,38,"SL"],["Chelsea",-44.72,42.39702,-71.04131,1,"SL"],["South Station",-41.84,42.35227,-71.05524,85,"CR"],["JFK/UMass",-40.86,42.32068,-71.05239,88,"CR"],["Quincy Center",-39.88,42.25181,-71.00541,104,"CR"],["Weymouth Landing",-38.89,42.2215,-70.96815,43,"CR"],["East Weymouth",-37.91,42.2191,-70.9214,44,"CR"],["West Hingham",-36.93,42.23584,-70.90271,45,"CR"],["Nantasket Junction",-35.94,42.24496,-70.8692,46,"CR"],["Cohasset",-34.96,42.24421,-70.83753,47,"CR"],["North Scituate",-33.98,42.21953,-70.7886,48,"CR"],["Greenbush",-33.0,42.17878,-70.74664,49,"CR"],["South Station",-30.11,42.35227,-71.05524,85,"CR"],["JFK/UMass",-29.13,42.32068,-71.05239,88,"CR"],["Quincy Center",-28.15,42.25181,-71.00541,104,"CR"],["Braintree",-27.16,42.20785,-71.00114,106,"CR"],["South Weymouth",-26.18,42.15503,-70.9533,54,"CR"],["Abington",-25.2,42.10716,-70.9344,55,"CR"],["Whitman",-24.21,42.08275,-70.92341,56,"CR"],["Hanson",-23.23,42.04397,-70.88244,57,"CR"],["Halifax",-22.25,42.01474,-70.82426,58,"CR"],["Kingston",-21.27,41.97762,-70.72171,59,"CR"],["South Station",-18.38,42.35227,-71.05524,85,"CR"],["JFK/UMass",-17.4,42.32068,-71.05239,88,"CR"],["Quincy Center",-16.42,42.25181,-71.00541,104,"CR"],["Braintree",-15.43,42.20785,-71.00114,106,"CR"],["Holbrook/Randolph",-14.45,42.15634,-71.02737,64,"CR"],["Montello",-13.47,42.10656,-71.022,65,"CR"],["Brockton",-12.49,42.08466,-71.01653,66,"CR"],["Campello",-11.5,42.06095,-71.011,67,"CR"],["Bridgewater",-10.52,41.98492,-70.96537,68,"CR"],["Middleborough",-9.54,41.887,-70.92321,69,"CR"],["East Taunton",-8.55,41.8682,-71.06169,70,"CR"],["Church Street",-7.57,41.67431,-70.93932,71,"CR"],["New Bedford",-6.59,41.6437,-70.9252,72,"CR"],["East Taunton",-4.86,41.8682,-71.06169,70,"CR"],["Freetown",-3.87,41.77367,-71.09073,74,"CR"],["Fall River Depot",-2.89,41.71398,-71.15418,75,"CR"],["Alewife",-0.01,42.39583,-71.14129,76,"RL"],["Davis",0.98,42.39674,-71.12181,77,"RL"],["Porter",1.96,42.3884,-71.11915,78,"RL"],["Harvard",2.94,42.37336,-71.11896,79,"RL"],["Central",3.93,42.36549,-71.1038,80,"RL"],["Kendall/MIT",4.91,42.36249,-71.08618,81,"RL"],["Charles/MGH",5.89,42.36117,-71.07063,82,"RL"],["Park Street",6.87,42.35639,-71.06242,83,"RL"],["Downtown Crossing",7.86,42.35552,-71.06023,84,"RL"],["South Station",8.84,42.35227,-71.05524,85,"RL"],["Broadway",9.82,42.34262,-71.05697,86,"RL"],["Andrew",10.81,42.33015,-71.05765,87,"RL"],["JFK/UMass",11.79,42.32068,-71.05239,88,"RL"],["Savin Hill",12.77,42.31129,-71.05333,89,"RL"],["Fields Corner",13.75,42.30009,-71.06167,90,"RL"],["Shawmut",14.74,42.29313,-71.06574,91,"RL"],["Ashmont",15.72,42.28452,-71.06378,92,"RL"],["Ashmont",17.45,42.28452,-71.06378,92,"RL"],["Cedar Grove",18.44,42.27963,-71.06039,94,"RL"],["Butler",19.42,42.27243,-71.06252,95,"RL"],["Milton",20.4,42.27035,-71.06727,96,"RL"],["Central Avenue",21.38,42.27003,-71.07344,97,"RL"],["Valley Road",22.37,42.26835,-71.08134,98,"RL"],["Capen Street",23.35,42.26756,-71.08734,99,"RL"],["Mattapan",24.33,42.26762,-71.09249,100,"RL"],["JFK/UMass",26.07,42.32068,-71.05239,88,"RL"],["North Quincy",27.05,42.27528,-71.02958,102,"RL"],["Wollaston",28.03,42.26651,-71.02034,103,"RL"],["Quincy Center",29.02,42.25181,-71.00541,104,"RL"],["Quincy Adams",30.0,42.23339,-71.00715,105,"RL"],["Braintree",30.98,42.20785,-71.00114,106,"RL"],["Tufts Med Center (SL)",32.71,42.34991,-71.06368,107,"SL"],["Herald St (SL)",33.7,42.34558,-71.06485,108,"SL"],["E Berkeley St (SL)",34.68,42.34419,-71.06573,109,"SL"],["W Dedham St (SL)",35.66,42.3405,-71.07132,110,"SL"],["W Newton St (SL)",36.65,42.33879,-71.07382,111,"SL"],["Worcester St (SL)",37.63,42.33735,-71.07591,112,"SL"],["Massachusetts Ave (SL)",38.61,42.33634,-71.07707,113,"SL"],["Lenox St (SL)",39.59,42.33516,-71.07852,114,"SL"],["Melnea Cass Blvd (SL)",40.58,42.33239,-71.08127,115,"SL"],["Nubian",41.56,42.32954,-71.08398,116,"SL"],["South Station",44.44,42.35227,-71.05524,85,"CR"],["Newmarket",45.43,42.32742,-71.06567,118,"CR"],["Uphams Corner",46.41,42.31912,-71.06863,119,"CR"],["Four Corners/Geneva",47.39,42.30504,-71.07683,120,"CR"],["Talbot Avenue",48.38,42.29225,-71.07814,121,"CR"],["Morton Street",49.36,42.28099,-71.08548,122,"CR"],["Blue Hill Avenue",50.34,42.27147,-71.09578,123,"CR"],["Fairmount",51.32,42.25364,-71.11927,124,"CR"],["Readville",52.31,42.23841,-71.13325,125,"CR"],["South Station",55.19,42.35227,-71.05524,85,"CR"],["Back Bay",56.17,42.34735,-71.07573,187,"CR"],["Ruggles",57.16,42.33638,-71.08896,189,"CR"],["Forest Hills",58.14,42.30071,-71.11394,194,"CR"],["Hyde Park",59.12,42.25503,-71.12553,130,"CR"],["Readville",60.1,42.23841,-71.13325,125,"CR"],["Route 128",61.09,42.21031,-71.14713,132,"CR"],["Canton Junction",62.07,42.1632,-71.15376,133,"CR"],["Sharon",63.05,42.12455,-71.18447,134,"CR"],["Mansfield",64.04,42.03279,-71.21992,135,"CR"],["Attleboro",65.02,41.94074,-71.28509,136,"CR"],["South Attleboro",66.0,41.89794,-71.35462,137,"CR"],["Pawtucket/Central Falls",66.98,41.87876,-71.392,138,"CR"],["Providence",67.97,41.82929,-71.4133,139,"CR"],["TF Green Airport",68.95,41.7266,-71.44245,140,"CR"],["Wickford Junction",69.93,41.58129,-71.49115,141,"CR"],["Canton Junction",71.67,42.1632,-71.15376,133,"CR"],["Canton Center",72.65,42.15709,-71.14628,143,"CR"],["Stoughton",73.63,42.12408,-71.10363,144,"CR"],["South Station",76.52,42.35227,-71.05524,85,"CR"],["Back Bay",77.5,42.34735,-71.07573,187,"CR"],["Ruggles",78.48,42.33638,-71.08896,189,"CR"],["Forest Hills",79.46,42.30071,-71.11394,194,"CR"],["Hyde Park",80.45,42.25503,-71.12553,130,"CR"],["Readville",81.43,42.23841,-71.13325,125,"CR"],["Endicott",82.41,42.23325,-71.15865,151,"CR"],["Dedham Corporate Center",83.4,42.22708,-71.17425,152,"CR"],["Islington",84.38,42.22105,-71.18396,153,"CR"],["Norwood Depot",85.36,42.19686,-71.19669,154,"CR"],["Norwood Central",86.34,42.18877,-71.19966,155,"CR"],["Windsor Gardens",87.33,42.17213,-71.21937,156,"CR"],["Walpole",88.31,42.14548,-71.25779,157,"CR"],["Norfolk",89.29,42.12069,-71.32522,158,"CR"],["Franklin",90.28,42.08324,-71.3961,159,"CR"],["Forge Park/495",91.26,42.08994,-71.43902,160,"CR"],["Walpole",92.99,42.14548,-71.25779,157,"CR"],["Foxboro",93.97,42.0951,-71.26151,162,"CR"],["South Station",96.86,42.35227,-71.05524,85,"CR"],["Back Bay",97.84,42.34735,-71.07573,187,"CR"],["Ruggles",98.82,42.33638,-71.08896,189,"CR"],["Forest Hills",99.81,42.30071,-71.11394,194,"CR"],["Roslindale Village",100.79,42.28744,-71.13028,167,"CR"],["Bellevue",101.77,42.28659,-71.14556,168,"CR"],["Highland",102.76,42.28497,-71.15394,169,"CR"],["West Roxbury",103.74,42.28136,-71.16007,170,"CR"],["Hersey",104.72,42.27565,-71.21553,171,"CR"],["Needham Junction",105.7,42.27319,-71.23556,172,"CR"],["Needham Center",106.69,42.28077,-71.23769,173,"CR"],["Needham Heights",107.67,42.29344,-71.23603,174,"CR"],["Oak Grove",110.55,42.43668,-71.0711,175,"OL"],["Malden Center",111.54,42.42663,-71.07411,176,"OL"],["Wellington",112.52,42.40237,-71.07708,177,"OL"],["Assembly",113.5,42.39281,-71.07726,178,"OL"],["Sullivan Square",114.48,42.38397,-71.07699,179,"OL"],["Community College",115.47,42.37362,-71.06953,180,"OL"],["North Station",116.45,42.36558,-71.06129,181,"OL"],["Haymarket",117.43,42.36302,-71.05829,182,"OL"],["State",118.42,42.35898,-71.0576,21,"OL"],["Downtown Crossing",119.4,42.35552,-71.06023,84,"OL"],["Chinatown",120.38,42.35255,-71.06275,185,"OL"],["Tufts Medical Center",121.37,42.34966,-71.06392,186,"OL"],["Back Bay",122.35,42.34735,-71.07573,187,"OL"],["Massachusetts Avenue",123.33,42.34151,-71.08342,188,"OL"],["Ruggles",124.31,42.33638,-71.08896,189,"OL"],["Roxbury Crossing",125.3,42.3314,-71.09545,190,"OL"],["Jackson Square",126.28,42.3231,-71.09983,191,"OL"],["Stony Brook",127.26,42.31706,-71.10425,192,"OL"],["Green Street",128.25,42.31052,-71.10741,193,"OL"],["Forest Hills",129.23,42.30071,-71.11394,194,"OL"],["Medford/Tufts",132.11,42.40798,-71.11704,195,"GL"],["Ball Square",133.09,42.39989,-71.111,196,"GL"],["Magoun Square",134.08,42.39368,-71.10639,197,"GL"],["Gilman Square",135.06,42.38793,-71.09677,198,"GL"],["East Somerville",136.04,42.37947,-71.08662,199,"GL"],["Lechmere",137.03,42.37157,-71.07658,200,"GL"],["Science Park/West End",138.01,42.36666,-71.06767,201,"GL"],["North Station",138.99,42.36558,-71.06129,181,"GL"],["Haymarket",139.97,42.36302,-71.05829,182,"GL"],["Government Center",140.96,42.3597,-71.05921,20,"GL"],["Park Street",141.94,42.35639,-71.06242,83,"GL"],["Boylston",142.92,42.35302,-71.06459,206,"GL"],["Arlington",143.91,42.3519,-71.07089,207,"GL"],["Copley",144.89,42.34997,-71.07745,208,"GL"],["Prudential",145.87,42.34557,-71.0817,209,"GL"],["Symphony",146.86,42.34269,-71.08506,210,"GL"],["Northeastern University",147.84,42.3404,-71.08881,211,"GL"],["Museum of Fine Arts",148.82,42.33771,-71.09551,212,"GL"],["Longwood Medical Area",149.8,42.33596,-71.10005,213,"GL"],["Brigham Circle",150.79,42.33423,-71.10461,214,"GL"],["Fenwood Road",151.77,42.33371,-71.10573,215,"GL"],["Mission Park",152.75,42.3332,-71.10976,216,"GL"],["Riverway",153.74,42.33168,-71.11193,217,"GL"],["Back of the Hill",154.72,42.33014,-71.11131,218,"GL"],["Heath Street",155.7,42.32832,-71.11025,219,"GL"],["Lechmere",157.43,42.37157,-71.07658,200,"GL"],["Union Square",158.42,42.37736,-71.09476,221,"GL"],["Kenmore",160.15,42.34895,-71.09517,222,"GL"],["Fenway",161.13,42.3454,-71.10421,223,"GL"],["Longwood",162.12,42.3417,-71.10996,224,"GL"],["Brookline Village",163.1,42.33261,-71.11686,225,"GL"],["Brookline Hills",164.08,42.33132,-71.12668,226,"GL"],["Beaconsfield",165.06,42.33577,-71.14046,227,"GL"],["Reservoir",166.05,42.33509,-71.14876,228,"GL"],["Chestnut Hill",167.03,42.32675,-71.1647,229,"GL"],["Newton Centre",168.01,42.32944,-71.19241,230,"GL"],["Newton Highlands",169.0,42.32238,-71.20551,231,"GL"],["Eliot",169.98,42.31905,-71.21668,232,"GL"],["Waban",170.96,42.32585,-71.23061,233,"GL"],["Woodland",171.95,42.3329,-71.24336,234,"GL"],["Riverside",172.93,42.33735,-71.25268,235,"GL"],["Kenmore",174.66,42.34895,-71.09517,222,"GL"],["Saint Mary's Street",175.64,42.34597,-71.10735,237,"GL"],["Hawes Street",176.63,42.34491,-71.11114,238,"GL"],["Kent Street",177.61,42.34407,-71.1142,239,"GL"],["Saint Paul Street",178.59,42.34325,-71.11695,240,"GL"],["Coolidge Corner",179.58,42.34212,-71.12126,241,"GL"],["Summit Avenue",180.56,42.34111,-71.12561,242,"GL"],["Brandon Hall",181.54,42.34001,-71.1287,243,"GL"],["Washington Square",182.52,42.33939,-71.13533,244,"GL"],["Tappan Street",183.51,42.33846,-71.1387,245,"GL"],["Dean Road",184.49,42.33766,-71.14216,246,"GL"],["Englewood Avenue",185.47,42.3371,-71.14485,247,"GL"],["Cleveland Circle",186.46,42.33614,-71.14933,248,"GL"],["Kenmore",188.19,42.34895,-71.09517,222,"GL"],["Blandford Street",189.17,42.34929,-71.10026,250,"GL"],["Boston University East",190.16,42.34974,-71.10389,251,"GL"],["Boston University Central",191.14,42.35008,-71.10686,252,"GL"],["Amory Street",192.12,42.35099,-71.11475,253,"GL"],["Babcock Street",193.1,42.35162,-71.11992,254,"GL"],["Packard's Corner",194.09,42.35197,-71.12503,255,"GL"],["Harvard Avenue",195.07,42.35024,-71.13135,256,"GL"],["Griggs Street",196.05,42.34855,-71.13495,257,"GL"],["Allston Street",197.04,42.3487,-71.13796,258,"GL"],["Warren Street",198.02,42.34834,-71.14046,259,"GL"],["Washington Street",199.0,42.34386,-71.14285,260,"GL"],["Sutherland Road",199.98,42.34161,-71.1462,261,"GL"],["Chiswick Road",200.97,42.34081,-71.15071,262,"GL"],["Chestnut Hill Avenue",201.95,42.33817,-71.15316,263,"GL"],["South Street",202.93,42.3396,-71.15766,264,"GL"],["Boston College",203.92,42.34008,-71.16677,265,"GL"],["South Station",206.8,42.35227,-71.05524,85,"CR"],["Back Bay",207.78,42.34735,-71.07573,187,"CR"],["Lansdowne",208.76,42.34758,-71.09997,268,"CR"],["Boston Landing",209.75,42.35729,-71.13988,269,"CR"],["Newtonville",210.73,42.3517,-71.20541,270,"CR"],["West Newton",211.71,42.34788,-71.23053,271,"CR"],["Auburndale",212.7,42.34583,-71.25037,272,"CR"],["Wellesley Farms",213.68,42.32361,-71.27229,273,"CR"],["Wellesley Hills",214.66,42.31037,-71.27704,274,"CR"],["Wellesley Square",215.65,42.29753,-71.29417,275,"CR"],["Natick Center",216.63,42.28572,-71.34713,276,"CR"],["West Natick",217.61,42.28306,-71.3918,277,"CR"],["Framingham",218.59,42.27611,-71.42006,278,"CR"],["Ashland",219.58,42.26149,-71.48216,279,"CR"],["Southborough",220.56,42.26702,-71.52437,280,"CR"],["Westborough",221.54,42.26964,-71.64708,281,"CR"],["Grafton",222.53,42.2466,-71.68533,282,"CR"],["Worcester",223.51,42.26129,-71.79493,283,"CR"],["North Station",226.39,42.36558,-71.06129,181,"CR"],["Porter",227.37,42.3884,-71.11915,78,"CR"],["Belmont",228.36,42.3959,-71.17619,286,"CR"],["Waverley",229.34,42.3876,-71.19074,287,"CR"],["Waltham",230.32,42.3743,-71.23561,288,"CR"],["Brandeis/Roberts",231.31,42.3619,-71.26006,289,"CR"],["Kendal Green",232.29,42.37897,-71.28241,290,"CR"],["Silver Hill",233.27,42.39563,-71.30236,291,"CR"],["Lincoln",234.25,42.41364,-71.32551,292,"CR"],["Concord",235.24,42.45656,-71.35768,293,"CR"],["West Concord",236.22,42.45704,-71.39289,294,"CR"],["South Acton",237.2,42.46037,-71.45774,295,"CR"],["Littleton/Route 495",238.19,42.51924,-71.50264,296,"CR"],["Ayer",239.17,42.55907,-71.58848,297,"CR"],["Shirley",240.15,42.54509,-71.648,298,"CR"],["North Leominster",241.14,42.53902,-71.73919,299,"CR"],["Fitchburg",242.12,42.58072,-71.79261,300,"CR"],["Wachusett",243.1,42.55348,-71.84849,301,"CR"],["North Station",245.98,42.36558,-71.06129,181,"CR"],["West Medford",246.97,42.42178,-71.13334,303,"CR"],["Wedgemere",247.95,42.44495,-71.14017,304,"CR"],["Winchester Center",248.93,42.45109,-71.13783,305,"CR"],["Anderson/Woburn",249.92,42.51699,-71.14447,306,"CR"],["Wilmington",250.9,42.54662,-71.17433,307,"CR"],["North Billerica",251.88,42.59325,-71.281,308,"CR"],["Lowell",252.86,42.63535,-71.31454,309,"CR"],["North Station",255.75,42.36558,-71.06129,181,"CR"],["Malden Center",256.73,42.42663,-71.07411,176,"CR"],["Oak Grove",257.71,42.43668,-71.0711,175,"CR"],["Wyoming Hill",258.7,42.45173,-71.06938,313,"CR"],["Melrose/Cedar Park",259.68,42.45877,-71.06979,314,"CR"],["Melrose Highlands",260.66,42.46946,-71.0683,315,"CR"],["Greenwood",261.65,42.483,-71.06725,316,"CR"],["Wakefield",262.63,42.50213,-71.07557,317,"CR"],["Reading",263.61,42.52221,-71.10829,318,"CR"],["North Wilmington",264.59,42.57107,-71.16094,319,"CR"],["Ballardvale",265.58,42.62736,-71.15996,320,"CR"],["Andover",266.56,42.65834,-71.1445,321,"CR"],["Lawrence",267.54,42.70181,-71.15198,322,"CR"],["Bradford",268.53,42.76691,-71.08841,323,"CR"],["Haverhill",269.51,42.77347,-71.08624,324,"CR"]],"runs":[{"r":["CR-Newburyport"],"s":[0,1,2,3,4,5,6,7,8,9,10,11]},{"r":["CR-Newburyport"],"s":[12,13,14,15,16,17,18]},{"r":["Blue"],"s":[19,20,21,22,23,24,25,26,27,28,29,30]},{"r":["741","742","743","746"],"s":[31,32,33,34,35,36,37,38,39]},{"r":["CR-Greenbush"],"s":[40,41,42,43,44,45,46,47,48,49]},{"r":["CR-Kingston"],"s":[50,51,52,53,54,55,56,57,58,59]},{"r":["CR-NewBedford"],"s":[60,61,62,63,64,65,66,67,68,69,70,71,72]},{"r":["CR-NewBedford"],"s":[73,74,75]},{"r":["Red"],"s":[76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92]},{"r":["Mattapan"],"s":[93,94,95,96,97,98,99,100]},{"r":["Red"],"s":[101,102,103,104,105,106]},{"r":["749","751"],"s":[107,108,109,110,111,112,113,114,115,116]},{"r":["CR-Fairmount","CR-Franklin","CR-Providence"],"s":[117,118,119,120,121,122,123,124,125]},{"r":["CR-Providence","CR-Foxboro"],"s":[126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141]},{"r":["CR-Providence"],"s":[142,143,144]},{"r":["CR-Franklin","CR-Foxboro"],"s":[145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160]},{"r":["CR-Franklin","CR-Foxboro"],"s":[161,162]},{"r":["CR-Needham"],"s":[163,164,165,166,167,168,169,170,171,172,173,174]},{"r":["Orange"],"s":[175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194]},{"r":["Green-B","Green-C","Green-D","Green-E"],"s":[195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219]},{"r":["Green-D"],"s":[220,221]},{"r":["Green-D"],"s":[222,223,224,225,226,227,228,229,230,231,232,233,234,235]},{"r":["Green-C"],"s":[236,237,238,239,240,241,242,243,244,245,246,247,248]},{"r":["Green-B"],"s":[249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265]},{"r":["CR-Worcester"],"s":[266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283]},{"r":["CR-Fitchburg"],"s":[284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301]},{"r":["CR-Lowell","CR-Haverhill"],"s":[302,303,304,305,306,307,308,309]},{"r":["CR-Haverhill"],"s":[310,311,312,313,314,315,316,317,318,319,320,321,322,323,324]}],"met":{"MBTA:708":[212,189,115,113,112,87],"MBTA:1":[116,115,113,112,114,188,210,80,79],"MBTA:4":[34,33,85,22,181],"MBTA:7":[34,33,85,84],"MBTA:8":[222,250,268,223,213,212,189,116,115,114,113,112,111,110,118,88],"MBTA:9":[208,207,108,109,86],"MBTA:10":[207,208,187,110,111,118,87],"MBTA:11":[84,85,86],"MBTA:14":[167,116,190,191,219,218],"MBTA:15":[90,119,116,190,189],"MBTA:16":[194,120,87],"MBTA:17":[90,87],"MBTA:18":[87,89,90,91,92],"MBTA:19":[90,120,116,115,189,212,223,268,250,222],"MBTA:21":[194,122,92],"MBTA:22":[92,121,191,190,189],"MBTA:23":[92,120,116,190,189],"MBTA:24":[92,96,97,100,124],"MBTA:26":[92],"MBTA:28":[100,123,116,190,189],"MBTA:29":[100,123,191],"MBTA:30":[194,167,123,100],"MBTA:31":[194,123,100],"MBTA:32":[194,130,125],"MBTA:33":[100,130,125],"MBTA:34":[167,194],"MBTA:34E":[155,154,167,194],"MBTA:35":[170,169,168,167,194],"MBTA:36":[194,167,168,169,170],"MBTA:37":[170,169,168,167,194],"MBTA:38":[194,168],"MBTA:39":[187,207,208,209,210,188,211,212,213,215,214,216,217,218,219,194],"MBTA:40":[194,167],"MBTA:41":[191,190,116,119,88],"MBTA:42":[194,193,116],"MBTA:43":[189,206,83,84],"MBTA:44":[191,116,190,189],"MBTA:45":[116,190,189],"MBTA:47":[86,111,112,113,114,115,116,189,212,223,237,252,80],"MBTA:50":[194,167,130],"MBTA:51":[228,248,167,194],"MBTA:52":[230],"MBTA:55":[207,208,187,209,222],"MBTA:57":[256,255,254,253,252,251,250,268,222],"MBTA:59":[172,173,174,231,270],"MBTA:60":[226,225,217,216,223,268,250,222],"MBTA:61":[288],"MBTA:62":[76],"MBTA:64":[81,80,269],"MBTA:65":[260,244,245,243,225,217,216,213,212,189],"MBTA:66":[79,256,241,225,217,218,216,215,214,190,116],"MBTA:67":[76],"MBTA:68":[81,79],"MBTA:69":[200,79],"MBTA:70":[80,288],"MBTA:71":[79],"MBTA:73":[79,287],"MBTA:74":[286,79],"MBTA:75":[286,79],"MBTA:76":[76],"MBTA:77":[78,79],"MBTA:78":[79],"MBTA:80":[200,199,198,196,195,303],"MBTA:83":[78,80],"MBTA:85":[178,179,199,221,81,252,237,223,213,212,189],"MBTA:86":[228,248,263,264,79],"MBTA:87":[77,78,221,200],"MBTA:88":[77,198,199,200],"MBTA:89":[179,196,77],"MBTA:90":[77,198,179,178],"MBTA:91":[179,199,221,80],"MBTA:92":[84,21,20,182,181,179],"MBTA:93":[84,21,20,182,181,179],"MBTA:94":[303,195,77],"MBTA:95":[179,303],"MBTA:96":[195,77,78,79],"MBTA:97":[176,177],"MBTA:99":[177,176],"MBTA:100":[177],"MBTA:101":[176,179],"MBTA:104":[176,1,38,36,24],"MBTA:105":[179,176],"MBTA:106":[176,177],"MBTA:108":[177,176],"MBTA:109":[179,199,221,79],"MBTA:110":[30,29,177],"MBTA:111":[182,181,38],"MBTA:112":[25,36,38,1,177],"MBTA:114":[1,38,23],"MBTA:116":[30,37,38,23],"MBTA:119":[28],"MBTA:120":[23,25,26,27],"MBTA:121":[25,23],"MBTA:131":[176,175,313,315],"MBTA:132":[313,175,176],"MBTA:134":[177,305],"MBTA:137":[176,175,313,316,318],"MBTA:171":[116,115,87,24],"MBTA:201":[90],"MBTA:202":[90],"MBTA:210":[90,102,104],"MBTA:211":[102,103,104],"MBTA:215":[92,94,104],"MBTA:216":[104],"MBTA:217":[104,102,96,92],"MBTA:220":[104],"MBTA:222":[104],"MBTA:225":[104,43],"MBTA:226":[43,106],"MBTA:230":[104,105,106,65],"MBTA:236":[106,104],"MBTA:238":[104,105,64],"MBTA:240":[92,96,97],"MBTA:245":[100,104],"MBTA:350":[76],"MBTA:354":[21,20,19,182],"MBTA:411":[176,29,30],"MBTA:424":[30],"MBTA:426":[182,20],"MBTA:428":[181,182,20],"MBTA:430":[176],"MBTA:436":[3],"MBTA:439":[30],"MBTA:441":[3,30],"MBTA:442":[30,3],"MBTA:450":[182,20,5],"MBTA:451":[7,5],"MBTA:455":[30,3,4,5],"MBTA:456":[3,5],"MBTA:465":[5],"MBTA:501":[84,186,206,107,207,208,187],"MBTA:504":[84,186,206,107,207,208,187],"MBTA:505":[84,288],"MBTA:553":[270,271,288,289],"MBTA:554":[270,271,288,287],"MBTA:556":[270,288],"MBTA:558":[235,272,288],"MBTA:712":[26],"MBTA:713":[26],"MBTA:716":[143,100],"BAT:2933":[66,65],"BAT:2934":[66,67],"BAT:2936":[66],"BAT:2940":[66,67],"BAT:2935":[66],"BAT:2938":[66],"BAT:2939":[66],"BAT:2941":[66],"BAT:18785":[66,65],"BAT:3219":[67,66,65,97,96,92],"BAT:2937":[66],"BAT:2946":[66,144],"BAT:2947":[55],"CATA:3240":[9],"CATA:2851":[18],"CATA:2856":[17],"CATA:2843":[17],"CATA:2844":[18,17],"CATA:2842":[17],"CATA:2846":[17],"CATA:77118":[17],"CATA:2847":[16],"CATA:3241":[13,6],"CATA:2848":[18],"CATA:18720":[18,17,13,6],"GATRA:SAIL":[59],"GATRA:Downtown Middleborough Shuttle":[69],"GATRA:Link 4":[69],"GATRA:12":[136],"GATRA:10":[136],"GATRA:8":[70],"GATRA:Wareham-New Bedford Connection":[72],"GATRA:15":[136],"GATRA:11":[137],"GATRA:16":[137,136],"GATRA:Liberty Link":[59],"GATRA:18":[136],"GATRA:Medway T Shuttle":[158],"GATRA:Freedom Link":[59],"LRTA:13":[309,308],"LRTA:12":[309,307],"LRTA:11":[309],"LRTA:10":[309],"LRTA:9":[309],"LRTA:8":[309],"LRTA:7":[309],"LRTA:3":[309,308],"LRTA:2":[309],"LRTA:21":[307],"LRTA:17":[309],"LRTA:16":[309],"LRTA:6":[309],"LRTA:5":[309],"LRTA:20":[309],"LRTA:19":[309],"LRTA:15":[309],"LRTA:14":[309],"LRTA:1":[309],"LRTA:18":[309],"MeVa:6169":[324],"MeVa:6173":[324],"MeVa:6174":[11],"MeVa:6175":[11],"MeVa:6163":[324],"MeVa:6164":[321],"MeVa:6172":[322],"MeVa:6178":[322],"MeVa:6180":[322],"MeVa:6182":[322],"MeVa:6473":[11,324,323,322],"MeVa:6162":[324],"MeVa:6165":[324],"MeVa:6985":[322],"MeVa:6183":[322],"MeVa:6813":[322],"MeVa:6177":[322],"MeVa:6168":[322,323,324],"MeVa:6184":[322,309],"MeVa:6185":[322],"MeVa:6179":[322],"MeVa:6181":[322],"MeVa:6167":[322,324],"MeVa:6186":[322,321],"MWRTA:6669a8fc-6fa2-4959-aea5-b1b8a40c7f1b":[279,278,277,276],"MWRTA:9d0b248e-a1e2-42fa-b56c-59e1a0b06d2a":[280],"MWRTA:74caf639-8ef0-4fbb-a43d-937c64a2cbe9":[276],"MWRTA:d7fc97f4-7f70-4295-b0a2-bee5c929f6cc":[280],"MWRTA:b0f3d1a8-9f11-460f-bc0b-1f1f43aaa07f":[276],"MWRTA:02195524-43ae-4cce-8a3b-639c47a4426c":[274],"MWRTA:1ce3e707-cdce-4906-b930-5b892e4a7e81":[278],"MWRTA:702adbfa-4a1f-405f-9ca6-71095facefb2":[234,275],"MWRTA:c9149e2b-751a-470b-a38a-139f34a0a3b4":[278],"MWRTA:f198190d-b9b7-49c7-b2b6-c2f9afc9180e":[276,277],"MWRTA:2e41b12d-8054-4d2f-98ea-1331502603f2":[278,279],"MWRTA:b7149c40-0fe9-4fc7-95db-2e1f0293e02b":[280],"MWRTA:a9ad3c1c-a987-4aef-8e30-19f96a2eeb8b":[278],"MWRTA:51420336-03fa-4cc4-bf5d-4fa6c7801132":[278],"MWRTA:2cfefb55-b86d-438c-842e-02fde3e70ff7":[277],"MWRTA:d26c5468-334b-4576-a992-ad9524be5ffe":[274,277],"MWRTA:4eceeb5e-96e7-4848-864f-72707123db6f":[278],"MWRTA:e31357b8-5010-4876-bac0-2cab5b3f6b3d":[276],"MWRTA:cf281568-c8f1-4f63-916b-017fdee6a284":[278],"MART:6101":[301,300],"MART:2721":[299,300],"MART:2725":[300],"MART:2727":[300],"MART:77004":[296],"MART:18787":[300,283],"MART:77348":[297,296,294],"MART:2723":[299,300],"MART:2726":[300],"MART:2731":[301,300],"MART:2722":[300],"MART:2724":[300],"MART:3510":[300,296],"SRTA:102":[75],"SRTA:114":[75],"SRTA:202":[72],"SRTA:204":[72],"SRTA:211":[72],"SRTA:WARE":[72],"SRTA:299":[72],"SRTA:9X":[72],"RIPTA:1":[138,137],"RIPTA:24":[139],"RIPTA:32":[139],"RIPTA:34":[139],"RIPTA:35":[137,139],"RIPTA:54":[139],"RIPTA:61":[139],"RIPTA:3":[139],"RIPTA:4":[139],"RIPTA:7":[139],"RIPTA:9":[139],"RIPTA:10":[139],"RIPTA:11":[138,139],"RIPTA:12":[139],"RIPTA:14":[141,140,139],"RIPTA:20":[140],"RIPTA:21":[139],"RIPTA:27":[139],"RIPTA:30":[139],"RIPTA:50":[139],"RIPTA:51":[139],"RIPTA:55":[139],"RIPTA:56":[139],"RIPTA:57":[139],"RIPTA:58":[139],"RIPTA:59":[139],"RIPTA:60":[139],"RIPTA:65":[139,141],"RIPTA:66":[141,140,139],"RIPTA:71":[138],"RIPTA:72":[138,139],"RIPTA:73":[138],"RIPTA:75":[138],"RIPTA:76":[138],"RIPTA:78":[138,139],"RIPTA:80":[138],"RIPTA:95":[139],"WRTA:5":[283],"WRTA:2":[283],"WRTA:825":[283],"WRTA:16":[283],"WRTA:29":[283],"WRTA:6":[283],"WRTA:30":[283],"WRTA:31":[283],"WRTA:23":[283],"WRTA:24":[283],"WRTA:33":[283],"WRTA:11":[283],"WRTA:27":[283],"WRTA:19":[283],"WRTA:42":[283],"WRTA:12":[283],"WRTA:14":[283],"WRTA:1":[283],"WRTA:15":[283],"WRTA:3":[283],"WRTA:7":[283],"WRTA:26":[283],"WRTA:4":[283]},"miles":[0,3,8,9,11,14,16,18,20,25,27,32,16,17,19,21,25,27,30,0,0,0,0,1,2,2,3,4,4,5,5,0,1,1,1,2,3,3,3,3,0,3,8,11,12,12,12,14,17,20,0,3,8,11,15,18,20,24,27,31,0,3,8,11,14,18,19,21,26,33,34,48,50,34,40,45,5,4,4,3,2,1,1,0,0,0,1,2,3,3,4,5,5,5,5,6,6,6,6,6,7,3,6,7,8,9,11,1,1,1,1,2,2,2,2,2,2,0,2,3,4,5,6,6,8,9,0,1,2,5,8,9,11,14,17,24,31,35,37,41,48,58,14,15,16,0,1,2,5,8,9,10,11,11,13,14,15,18,21,26,27,18,21,0,1,2,5,6,7,7,7,10,11,11,10,5,5,3,3,2,1,0,0,0,0,0,1,1,2,2,3,3,4,4,5,5,4,3,3,2,1,1,0,0,0,0,1,1,1,2,2,2,2,3,3,3,3,3,3,3,1,2,2,3,3,4,4,4,5,6,7,8,9,9,10,10,2,3,3,3,3,3,4,4,4,4,5,5,5,2,2,2,3,3,3,3,4,4,4,4,4,5,5,5,5,6,0,1,2,4,8,9,10,11,12,13,16,18,19,23,25,31,33,38,0,4,7,7,9,10,12,13,14,17,18,22,25,30,33,37,41,43,0,6,7,8,12,14,20,23,0,5,5,6,7,8,9,10,12,16,19,21,24,28,29]};
+const root = document.currentScript ? document.currentScript.ownerSVGElement : document.documentElement;
+const NS = 'http://www.w3.org/2000/svg', $ = s => root.querySelector(s), $$ = s => [...root.querySelectorAll(s)];
+const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (p) p.append(e); return e; };
+const set = (id, t) => { const e = $('#' + id); if (e.textContent !== t) e.textContent = t; };
+
+// ---- the wheel
+const km = (la, lo) => [(lo + 71.0583) * 111.32 * Math.cos(42.3 * Math.PI / 180), (la - 42.3589) * 111];
+const N = M.nodes.map(([name, a, la, lo, home, k], i) => ({ i, name, a, g: km(la, lo), home, k, miles: M.miles[i] })), HOMES = N.filter(n => n.home === n.i);
+const xy = (a, r) => [M.C + r * Math.cos(a * Math.PI / 180), M.C + r * Math.sin(a * Math.PI / 180)], RI = M.R - 14;
+const curve = (i, j) => { const a = N[i].a, d = ((N[j].a - a + 540) % 360) - 180; return [xy(a, RI), xy(a + d / 2, M.R * Math.max(.04, 1 - Math.abs(d) / 78)), xy(N[j].a, RI)]; };
+const along = (a, b, X, Y) => { const dx = b[0] - a[0], dy = b[1] - a[1], t = Math.max(0, Math.min(1, ((X - a[0]) * dx + (Y - a[1]) * dy) / (dx * dx + dy * dy || 1))); return [t, Math.hypot(a[0] + dx * t - X, a[1] + dy * t - Y)]; };
+const RUN = {}; for (const r of M.runs) for (const k of r.r) (RUN[k] ||= []).push(r.s);
+// trains and Silver Line: around the rim, between the two stations they are really between
+function onRim(route, la, lo) {
+  const [X, Y] = km(la, lo); let b = null;
+  (RUN[route] || []).forEach((s, n) => { for (let i = 1; i < s.length; i++) { const [t, d] = along(N[s[i - 1]].g, N[s[i]].g, X, Y); if (!b || d + n * .02 < b.d) b = { d: d + n * .02, a: N[s[i - 1]].a + (N[s[i]].a - N[s[i - 1]].a) * t }; } });
+  return b && b.a;
+}
+// buses: along the curve between the two stations they are between, or just inside the rim beyond the last one
+function onLink(key, la, lo) {
+  const [X, Y] = km(la, lo), s = M.met[key] || []; let b = null;
+  for (let i = 1; i < s.length; i++) { const [t, d] = along(N[s[i - 1]].g, N[s[i]].g, X, Y); if (!b || d < b.d) b = { d, t, i }; }
+  if (b && !((b.i === 1 && b.t === 0) || (b.i === s.length - 1 && b.t === 1)) || (b && b.d < .4)) {
+    const [p, c, q] = curve(s[b.i - 1], s[b.i]), t = b.t, u = 1 - t; return [u * u * p[0] + 2 * u * t * c[0] + t * t * q[0], u * u * p[1] + 2 * u * t * c[1] + t * t * q[1], false];
+  }
+  let n = null; for (const h of s.length ? s.map(i => N[i]) : HOMES) { const d = Math.hypot(h.g[0] - X, h.g[1] - Y); if (!n || d < n.d) n = { d, h }; }
+  return [...xy(n.h.a, RI - 12 - 66 * Math.min(1, n.d / 8)), true];
+}
+
+// ---- drawing
+const live = new Map(), color = {}; $$('.ag').forEach(g => color[g.dataset.a] = g.querySelector('rect').getAttribute('fill'));
+const paths = new Map($$('#bus path').map(p => [p.dataset.r, p])), groups = $$('#st g');
+let sel = null, lit = null;
+function move(t, cls, layer, make) {
+  const o = live.get(t.id); let g = o?.g; const jump = !o || Math.hypot(o.x - t.x, o.y - t.y) > 160;
+  if (g && o.kind !== t.kind) { g.remove(); g = null; } if (!g) { g = el('g', { 'data-id': t.id }, $(layer)); make(g); }
+  g.setAttribute('class', 'v ' + cls + (jump ? ' jump' : '') + (sel?.v === t.id ? ' on' : '') + (lit?.has(t.key) ? ' hi' : ''));
+  g.style.transform = `translate(${t.x.toFixed(1)}px,${t.y.toFixed(1)}px)`; t.g = g; live.set(t.id, t); return g;
+}
+function drawBus(t) {
+  const [x, y, past] = onLink(t.key, t.lat, t.lon); t.x = x; t.y = y;
+  const g = move(t, 'bus' + (past ? ' past' : ''), '#vb', g => { el('circle', { class: 'hit', r: 10 }, g); el('circle', { class: 'd', r: 5 }, g); el('text', { y: 2.8 }, g); el('circle', { class: 'pick', r: 11 }, g); });
+  g.style.color = color[t.a]; g.children[1].setAttribute('fill', color[t.a]); g.children[2].textContent = t.short;
+}
+function drawRail(t) {
+  const a = onRim(t.route, t.lat, t.lon); if (a == null) return false; [t.x, t.y] = xy(a, M.R); t.ang = a;
+  const cr = t.kind === 'cr';
+  const g = move(t, cr ? 'train ' + (t.out ? 'out' : 'in') : 'sub', cr ? '#vc' : '#vs', g => { el('circle', { class: 'hit', r: 15 }, g); const s = cr ? [26, 15] : [17, 10]; el('rect', { x: -s[0] / 2, y: -s[1] / 2, width: s[0], height: s[1], rx: s[1] / 2 }, g); el('circle', { class: 'pick', r: cr ? 19 : 14 }, g); if (cr) { el('text', {}, g); g.setAttribute('tabindex', 0); g.setAttribute('role', 'button'); } });
+  g.children[1].setAttribute('transform', `rotate(${(a + 90).toFixed(1)})`);
+  if (cr) { const f = ((a % 360) + 360) % 360, l = f > 90 && f < 270, [x, y] = xy(a, M.R - 25), e = g.children[3]; e.textContent = t.num; e.setAttribute('text-anchor', l ? 'start' : 'end'); e.setAttribute('transform', `translate(${(x - t.x).toFixed(1)} ${(y - t.y).toFixed(1)}) rotate(${(l ? f + 180 : f).toFixed(1)})`); e.setAttribute('dy', '.35em'); g.setAttribute('aria-label', 'Train ' + t.num); }
+  return true;
+}
+const prune = (keep, src) => { for (const [id, t] of live) if (t.src === src && !keep.has(id)) { t.g.remove(); live.delete(id); if (sel?.v === id) pick(null); } };
+
+// ---- details
+const trips = new Map(), stops = new Map(); let asked = '';
+const LONG = { Red: 'Red Line', Orange: 'Orange Line', Blue: 'Blue Line', Mattapan: 'Mattapan Line', 'Green-B': 'Green Line B', 'Green-C': 'Green Line C', 'Green-D': 'Green Line D', 'Green-E': 'Green Line E', 741: 'Silver Line SL1', 742: 'Silver Line SL2', 743: 'Silver Line SL3', 746: 'Silver Line Way', 749: 'Silver Line SL5', 751: 'Silver Line SL4' };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : w === 'bus' ? 'es' : 's'}`, isLive = a => a === 'MBTA' || FEEDS.some(f => f.a === a);
+const running = f => { let n = 0; for (const t of live.values()) if (t.kind === 'bus' && f(t)) n++; return n; };
+const through = h => Object.keys(M.met).filter(k => M.met[k].includes(h));
+function pick(s) {
+  sel = s; lit = null; $('#xfer').replaceChildren(); const t = s?.v && live.get(s.v), h = s?.st;
+  if (h != null) lit = new Set(through(h)); else if (s?.r) lit = new Set([s.r]); else if (s?.a) lit = new Set([...paths.keys()].filter(k => k.startsWith(s.a + ':'))); else if (t?.kind === 'bus' && paths.has(t.key)) lit = new Set([t.key]);
+  root.classList.toggle('foc', !!lit);
+  const reach = new Set(); if (lit) for (const k of lit) for (const i of M.met[k] || []) reach.add(i);
+  if (h != null) { reach.add(h); for (const n of N) if (n.home === h && n.i !== h) { const [p, c, q] = curve(h, n.i); el('path', { d: `M${p}Q${c} ${q}` }, $('#xfer')); } }
+  for (const p of paths.values()) p.classList.toggle('hi', !!lit?.has(p.dataset.r));
+  groups.forEach((g, i) => { g.classList.toggle('hi', reach.has(i) || (h != null && N[i].home === h)); g.classList.toggle('me', i === h); });
+  for (const g of $$('.ag')) g.classList.toggle('on', s?.a === g.dataset.a);
+  for (const [id, v] of live) { v.g.classList.toggle('on', id === s?.v); v.g.classList.toggle('hi', !!lit?.has(v.key)); }
+  detail(reach.size - (h != null ? 1 : 0));
+}
+let reached = 0;
+const wrap = (list, n) => { const out = ['']; for (const w of list) { const l = out.length - 1; if ((out[l] + ' ' + w).length > n && out[l]) out.push(w); else out[l] += (out[l] ? ', ' : '') + w; } return out; };
+function detail(r = reached) {
+  reached = r; let a = '', L = []; const t = sel?.v && live.get(sel.v);
+  if (t) {
+    const p = paths.get(t.key), tr = trips.get(t.trip) || {}, st = stops.get(t.stop);
+    a = t.kind === 'cr' ? 'Train ' + t.num : LONG[t.route] || (/^Shuttle/.test(t.route || '') ? 'Shuttle bus' : p ? 'Route ' + p.dataset.n : t.a + ' bus');
+    L = [tr.headsign ? 'To ' + tr.headsign : p?.dataset.l || (t.a !== 'MBTA' ? 'Bus ' + t.label : ''), st ? ({ STOPPED_AT: 'At ', INCOMING_AT: 'Arriving at ' }[t.status] || 'Next stop ') + st : '', t.stopped || t.speed == null ? '' : Math.round(t.speed * 2.23694) + ' mph'];
+    if (t.src === 'mbta' && ((t.trip && !trips.has(t.trip)) || (t.stop && !stops.has(t.stop))) && asked !== t.trip + t.stop) more(t);
+  } else if (sel?.st != null) {
+    const n = N[sel.st], ks = [...lit], names = [...new Set(ks.map(k => paths.get(k).dataset.n))].sort((x, y) => (parseInt(x) || 9999) - (parseInt(y) || 9999) || (x < y ? -1 : 1)), rows = wrap(names, 40);
+    a = n.name; L = [n.miles < 2 ? 'In the center of Boston' : n.miles + ' miles from Boston', ks.length ? `${plural(ks.length, 'bus route')}, ${plural(r, 'station')} without a transfer` : 'No bus routes stop close by', ...rows.slice(0, 2)]; if (rows.length > 2) L[3] += ' and more';
+  } else if (sel?.r) { const p = paths.get(sel.r), g = sel.r.split(':')[0]; a = 'Route ' + p.dataset.n; L = [p.dataset.l || g, `${g}, meets ${plural(r, 'station')}`, isLive(g) ? plural(running(t => t.key === sel.r), 'bus') + ' running' : 'No live positions']; }
+  else if (sel?.a) { a = sel.a; L = [`${plural(lit.size, 'route')} meeting ${plural(r, 'station')}`, isLive(sel.a) ? plural(running(t => t.a === sel.a), 'bus') + ' running' : 'No live positions']; }
+  else L = ['Tap a station to see where its buses go'];
+  set('dT', a); for (let i = 0; i < 4; i++) set('d' + (i + 1), L[i] || '');
+}
+async function more(t) {
+  asked = t.trip + t.stop;
+  try { const j = await (await fetch(API + 'vehicles/' + encodeURIComponent(t.vid) + '?include=trip,stop&fields[trip]=headsign&fields[stop]=name' + (KEY && '&api_key=' + KEY))).json(); for (const i of j.included || []) (i.type === 'trip' ? trips : stops).set(i.id, i.type === 'trip' ? i.attributes : i.attributes.name); detail(); } catch { asked = ''; }
+}
+
+// ---- feeds
+const clock = ms => new Date(ms).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', second: '2-digit', timeZone: 'America/New_York' });
+let last = 0, failed = 0, timer, timer2;
+const summary = () => { let b = 0, r = 0; for (const t of live.values()) t.kind === 'bus' ? b++ : r++; set('s1', `${plural(b, 'bus')} and ${plural(r, 'train')}`); set('s2', 'Updated ' + clock(last)); };
+async function mbta() {
+  clearTimeout(timer); let wait = EVERY;
+  if (!document.hidden) try {
+    const r = await fetch(API + 'vehicles?filter[route_type]=0,1,2,3&fields[vehicle]=latitude,longitude,direction_id,current_status,speed,label' + (KEY && '&api_key=' + KEY), { signal: AbortSignal.timeout(15000) });
+    if (!r.ok) throw Object.assign(new Error(), { code: r.status });
+    const j = await r.json(), keep = new Set();
+    for (const v of j.data) {
+      const a = v.attributes, L = v.relationships, route = L.route?.data?.id; if (!route || !a.latitude || !a.longitude) continue;
+      const t = { id: 'm' + v.id, vid: v.id, src: 'mbta', a: 'MBTA', route, key: 'MBTA:' + route, lat: a.latitude, lon: a.longitude, out: a.direction_id === 0, status: a.current_status, stopped: a.current_status === 'STOPPED_AT', speed: a.speed, label: a.label || v.id, trip: L.trip?.data?.id || '', stop: L.stop?.data?.id || '' };
+      if (RUN[route]) { t.kind = route.startsWith('CR-') ? 'cr' : 'sub'; t.num = /-(\d{3,4})$/.exec(t.trip)?.[1] || t.label; if (drawRail(t)) keep.add(t.id); }
+      else if (!route.startsWith('CR-')) { t.kind = 'bus'; t.short = paths.get(t.key)?.dataset.n || (/^Shuttle/.test(route) ? 'S' : ''); drawBus(t); keep.add(t.id); }
+    }
+    prune(keep, 'mbta'); last = Date.now(); failed = 0; summary(); detail();
+  } catch (e) { failed++; wait = e.code === 429 ? 20000 : Math.min(30000, EVERY * failed); set('s1', e.code === 429 ? 'MBTA limit reached, retrying shortly' : 'Can’t reach the MBTA, retrying'); set('s2', last ? 'Last update ' + clock(last) : ''); }
+  timer = setTimeout(mbta, wait);
+}
+// GTFS-realtime is a small binary format; this reads just the vehicle positions out of it
+function readPb(buf) {
+  const D = new DataView(buf), T = new TextDecoder(), out = [];
+  const fields = (s, e) => { const f = {}; let i = s; const vi = () => { let r = 0, m = 1, b; do { b = D.getUint8(i++); r += (b & 127) * m; m *= 128; } while (b & 128); return r; };
+    while (i < e) { const k = vi(), n = Math.floor(k / 8), w = k & 7; let v; if (w === 0) v = vi(); else if (w === 2) { const l = vi(); v = [i, i + l]; i += l; } else if (w === 5) { v = D.getFloat32(i, true); i += 4; } else { v = D.getFloat64(i, true); i += 8; } (f[n] ||= []).push(v); } return f; };
+  const str = r => r ? T.decode(new Uint8Array(buf, r[0], r[1] - r[0])) : '';
+  for (const r of fields(0, buf.byteLength)[2] || []) {
+    const v = fields(...r)[4]?.[0]; if (!v) continue; const f = fields(...v), p = f[2] && fields(...f[2][0]); if (!p) continue;
+    const t = f[1] ? fields(...f[1][0]) : {}, d = f[8] ? fields(...f[8][0]) : {};
+    out.push({ position: { latitude: p[1]?.[0], longitude: p[2]?.[0], speed: p[5]?.[0] }, trip: { route_id: str(t[5]?.[0]) }, vehicle: { id: str(d[1]?.[0]), label: str(d[2]?.[0]) }, timestamp: f[5]?.[0] });
+  }
+  return out;
+}
+async function rta() {
+  clearTimeout(timer2);
+  if (!document.hidden) await Promise.all(FEEDS.map(async f => { try {
+    const r = await fetch(f.url, { signal: AbortSignal.timeout(9000) }); if (!r.ok) return; const keep = new Set(), now = Date.now() / 1000;
+    for (const v of readPb(await r.arrayBuffer())) { const p = v.position; if (!p.latitude || (v.timestamp && now - v.timestamp > 600)) continue;
+      const key = f.a + ':' + v.trip.route_id, id = v.vehicle.id || v.vehicle.label, t = { id: f.a + id, src: f.a, a: f.a, kind: 'bus', key, lat: p.latitude, lon: p.longitude, speed: p.speed, label: v.vehicle.label || id, short: paths.get(key)?.dataset.n || '' }; drawBus(t); keep.add(t.id); }
+    prune(keep, f.a); if (last) summary(); detail();
+  } catch { /* one agency being down leaves the others running */ } }));
+  timer2 = setTimeout(rta, EVERY_RTA);
+}
+
+// ---- tapping, zooming
+let dragged = false;
+root.addEventListener('click', e => {
+  if (dragged) return; const h = s => e.target.closest(s), v = h('[data-id]'), r = h('#bus path'), a = h('.ag'), st = h('#st g');
+  if (v) pick(sel?.v === v.dataset.id ? null : { v: v.dataset.id }); else if (r) pick({ r: r.dataset.r }); else if (a) pick(sel?.a === a.dataset.a ? null : { a: a.dataset.a }); else if (st) { const i = N[+st.dataset.s].home; pick(sel?.st === i ? null : { st: i }); } else pick(null);
+});
+root.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('[role=button]')) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent('click', { bubbles: true })); } if (e.key === 'Escape') pick(null); });
+const near = () => root.classList.toggle('near', (root.getScreenCTM()?.a || 1) * (window.visualViewport?.scale || 1) > 1.15);
+const box = root.viewBox.baseVal, full = [box.x, box.y, box.width, box.height]; let raf;
+const view = (x, y, w) => { w = Math.max(full[2] / 12, Math.min(full[2], w)); const h = w * full[3] / full[2]; const nx = Math.max(0, Math.min(full[2] - w, x)), ny = Math.max(0, Math.min(full[3] - h, y)); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { root.setAttribute('viewBox', `${nx} ${ny} ${w} ${h}`); near(); }); };
+const spot = e => { const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(root.getScreenCTM().inverse()); return [p.x, p.y]; };
+const own = window.top === window && document.documentElement === root;
+root.addEventListener('wheel', e => { if (!own && !e.ctrlKey) return; e.preventDefault(); const [x, y] = spot(e), k = Math.exp(Math.max(-60, Math.min(60, e.deltaY)) * (e.ctrlKey ? .012 : .0035)), w = Math.max(full[2] / 12, Math.min(full[2], box.width * k)), f = w / box.width; view(x - (x - box.x) * f, y - (y - box.y) * f, w); }, { passive: false });
+let grab = null;
+root.addEventListener('pointerdown', e => { dragged = false; if (e.pointerType === 'mouse' && box.width < full[2]) grab = [e.clientX, e.clientY, box.x, box.y]; });
+addEventListener('pointermove', e => { if (!grab) return; const s = root.getScreenCTM().a, dx = e.clientX - grab[0], dy = e.clientY - grab[1]; if (Math.hypot(dx, dy) > 4) dragged = true; if (dragged) view(grab[2] - dx / s, grab[3] - dy / s, box.width); });
+addEventListener('pointerup', () => { grab = null; });
+addEventListener('resize', near); window.visualViewport?.addEventListener('resize', near); near();
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - last > EVERY) { mbta(); rta(); } });
+mbta(); rta(); detail();
+})();
+]]></script>
+</svg>
